@@ -1,5 +1,9 @@
+from features.ocr.queries.NormalizeSuryaTextQuery import NormalizeSuryaTextQuery
+
+
 class TextEntry:
     def __init__(self, text: str, confidence: float, bbox: list):
-        self.text = text
+        self.original_text = text
+        self.text = NormalizeSuryaTextQuery.execute(text)
         self.confidence = confidence
         self.bbox = bbox
