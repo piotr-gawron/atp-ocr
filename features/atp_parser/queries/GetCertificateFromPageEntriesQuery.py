@@ -1,0 +1,10 @@
+from features.atp_parser.dtos.Certificate import Certificate
+from features.ocr.dtos.PageEntry import PageEntry
+from features.tuv_parser.queries.GetTuvCertificateFromPageEntriesQuery import GetTuvCertificateFromPageEntriesQuery
+
+
+class GetCertificateFromPageEntriesQuery:
+    @staticmethod
+    def execute(pages: list[PageEntry]) -> Certificate | None:
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(pages=pages)
+        return certificate

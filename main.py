@@ -1,11 +1,11 @@
 import json
 import sys
 
-from surya.recognition import RecognitionPredictor
 from surya.detection import DetectionPredictor
 from surya.foundation import FoundationPredictor
+from surya.recognition import RecognitionPredictor
 
-from features.atp_parser.queries.GetTuvCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
+from features.atp_parser.queries.GetCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
 from features.ocr.queries.GetPageEntriesForPdfFileQuery import GetPageEntriesForPdfFileQuery
 from utils.CustomEncoder import CustomEncoder
 

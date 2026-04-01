@@ -1,8 +1,8 @@
 from features.atp_parser.dtos.CertificateTest import CertificateTest
-from features.atp_parser.queries.GetTuvTestingStationFromTextEntriesQuery import GetTuvTestingStationFromTextEntriesQuery
 from features.ocr.dtos.TextEntry import TextEntry
 from features.ocr.queries.GetBestMatchingTextEntryFromEntriesQuery import GetBestMatchingTextEntryFromEntriesQuery
 from features.ocr.queries.GetTextEntryToTheRightOfQuery import GetTextEntryToTheRightOfQuery
+from features.tuv_parser.queries.GetTuvTestingStationFromTextEntriesQuery import GetTuvTestingStationFromTextEntriesQuery
 
 
 class GetTuvTestsFromTextEntriesQuery:

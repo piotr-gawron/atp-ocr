@@ -1,19 +1,19 @@
 import json
 import unittest
 
-from features.atp_parser.queries.GetTuvCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
 from features.ocr.dtos.PageEntry import PageEntry
 from features.ocr.dtos.TextEntry import TextEntry
+from features.tuv_parser.queries.GetTuvCertificateFromPageEntriesQuery import GetTuvCertificateFromPageEntriesQuery
 
 
-class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
+class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
     def test_get_number(self):
         with open('test-data/TUV36-37300294.json', 'r', encoding='utf-8') as f:
             data = json.load(f)
 
         page_entries = self.deserializeJson(data)
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
 
         self.assertEqual("TÜV 36-37300294", certificate.number)
         self.assertEqual("TÜV SÜD Industrie Service GmbH, ATP-INCERT-Stelle", certificate.issuing_authority)
@@ -32,7 +32,7 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         page_entries = self.deserializeJson(data)
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
         self.assertIsNotNone(certificate.refrigeration_unit)
         self.assertEqual(3, len(certificate.refrigeration_unit.power))
 
@@ -42,7 +42,7 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         page_entries = self.deserializeJson(data)
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
         self.assertEqual(3, len(certificate.tests))
         self.assertEqual("TÜV SÜD Industrie Service GmbH", certificate.tests[2].testing_station)
 
@@ -54,7 +54,7 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         page_entries = self.deserializeJson(data)
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
         self.assertIsNotNone(certificate.refrigeration_unit)
         self.assertEqual("SLXi 300", certificate.refrigeration_unit.type)
 
@@ -64,7 +64,7 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         page_entries = self.deserializeJson(data)
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
         self.assertIsNone(certificate)
 
     @staticmethod

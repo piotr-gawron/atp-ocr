@@ -3,15 +3,14 @@ import os
 import tempfile
 
 import uvicorn
+from dotenv import load_dotenv
 from fastapi import FastAPI, UploadFile, File, HTTPException, Security
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-from dotenv import load_dotenv
-
-from surya.recognition import RecognitionPredictor
 from surya.detection import DetectionPredictor
 from surya.foundation import FoundationPredictor
+from surya.recognition import RecognitionPredictor
 
-from features.atp_parser.queries.GetTuvCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
+from features.atp_parser.queries.GetCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
 from features.ocr.queries.GetPageEntriesForPdfFileQuery import GetPageEntriesForPdfFileQuery
 from utils.CustomEncoder import CustomEncoder
 
@@ -33,8 +32,8 @@ def verify_token(credentials: HTTPAuthorizationCredentials = Security(bearer)):
 
 @app.post("/ocr/api/certificate")
 async def parse_certificate(
-    file: UploadFile = File(...),
-    credentials: HTTPAuthorizationCredentials = Security(bearer),
+        file: UploadFile = File(...),
+        credentials: HTTPAuthorizationCredentials = Security(bearer),
 ):
     verify_token(credentials)
 
@@ -44,6 +43,10 @@ async def parse_certificate(
     try:
         page_entries = GetPageEntriesForPdfFileQuery.execute(tmp_path)
         certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+
+        if certificate is None:
+            raise HTTPException(status_code=400, detail="File does not match any template")
+
         return json.loads(json.dumps(certificate, cls=CustomEncoder, ensure_ascii=False))
     finally:
         os.unlink(tmp_path)
