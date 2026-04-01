@@ -58,6 +58,15 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertIsNotNone(certificate.refrigeration_unit)
         self.assertEqual("SLXi 300", certificate.refrigeration_unit.type)
 
+    def test_not_tuv_to_return_none(self):
+        with open('test-data/empty.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
+        self.assertIsNone(certificate)
+
     @staticmethod
     def deserializeJson(data) -> list[PageEntry]:
         page_entries = [

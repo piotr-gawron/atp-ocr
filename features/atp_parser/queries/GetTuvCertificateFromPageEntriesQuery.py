@@ -1,4 +1,4 @@
-from features.atp_parser.exceptions.InvalidCertificateFileException import InvalidCertificateFileException
+from features.atp_parser.dtos.Certificate import Certificate
 from features.atp_parser.queries.GetTuvAssignedByFromTextEntriesQuery import GetTuvAssignedByFromTextEntriesQuery
 from features.atp_parser.queries.GetTuvCertificateNumberFromTextEntriesQuery import GetTuvCertificateNumberFromTextEntriesQuery
 from features.atp_parser.queries.GetTuvClazzFromTextEntriesQuery import GetTuvClazzFromTextEntriesQuery
@@ -10,18 +10,20 @@ from features.atp_parser.queries.GetTuvRefrigerationUnitFromTextEntriesQuery imp
 from features.atp_parser.queries.GetTuvTestsFromTextEntriesQuery import GetTuvTestsFromTextEntriesQuery
 from features.atp_parser.queries.GetTuvValidUntilFromTextEntriesQuery import GetTuvValidUntilFromTextEntriesQuery
 from features.atp_parser.queries.GetTuvVinFromTextEntriesQuery import GetTuvVinFromTextEntriesQuery
+from features.atp_parser.queries.IsTuvCertificateDataPresentQuery import IsTuvCertificateDataPresentQuery
 from features.ocr.dtos.PageEntry import PageEntry
-
-from features.atp_parser.dtos.Certificate import Certificate
 
 
 class GetCertificateFromPageEntriesQuery:
     @staticmethod
-    def execute(pages: list[PageEntry]) -> Certificate:
+    def execute(pages: list[PageEntry]) -> Certificate | None:
         if len(pages) != 1:
-            raise InvalidCertificateFileException("Invalid number of pages in the cert: " + str(len(pages)))
+            return None
 
         page = pages[0]
+
+        if not IsTuvCertificateDataPresentQuery.execute(page.page_entries):
+            return None
 
         number = GetTuvCertificateNumberFromTextEntriesQuery.execute(page.page_entries)
         issuing_authority = GetTuvIssuingAuthorityFromTextEntriesQuery.execute(page.page_entries)

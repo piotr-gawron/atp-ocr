@@ -10,6 +10,6 @@ class GetTuvDateFromTextEntriesQuery:
                 return page_entry.text.split(":")[1].strip()
 
         label_entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'Am / On:')
-        if label_entry is not None:
+        if label_entry is not None and ":" in label_entry.text:
             return label_entry.text.split(":")[1]
         return None
