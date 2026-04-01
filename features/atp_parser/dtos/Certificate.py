@@ -1,11 +1,20 @@
+from enum import Enum
+
 from features.atp_parser.dtos.CertificateTest import CertificateTest
 from features.atp_parser.dtos.RefrigerationUnit import RefrigerationUnit
+
+
+class DocumentType(str, Enum):
+    TUV = "TUV"
+    DNV = "DNV"
+    LT = "LT"
+    KRA = "KRA"
 
 
 class Certificate:
     def __init__(
             self,
-            document_type: str,
+            document_type: DocumentType,
             number: str = "",
             vin: str = "",
             assigned_by: str = "",
