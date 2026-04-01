@@ -55,7 +55,8 @@ dmypy.json
 pyrightconfig.json
 
 # Environments
-*.env
+.env
+.env.local
 *.env.local
 
 # OS
