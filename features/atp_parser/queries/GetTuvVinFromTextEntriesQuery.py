@@ -1,10 +1,5 @@
-from features.atp_parser.exceptions.InvalidCertificateFileException import InvalidCertificateFileException
-from features.atp_parser.queries.GetBestMatchingTextEntryFromEntriesQuery import GetBestMatchingTextEntryFromEntriesQuery
-from features.atp_parser.queries.GetTextEntryToTheRightOfQuery import GetTextEntryToTheRightOfQuery
-from features.ocr.dtos.PageEntry import PageEntry
-
-from features.atp_parser.dtos.Certificate import Certificate
 from features.ocr.dtos.TextEntry import TextEntry
+from features.ocr.queries.GetBestMatchingTextEntryFromEntriesQuery import GetBestMatchingTextEntryFromEntriesQuery
 
 
 class GetTuvVinFromTextEntriesQuery:

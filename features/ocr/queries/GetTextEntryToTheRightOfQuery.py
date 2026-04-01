@@ -1,8 +1,3 @@
-from features.atp_parser.exceptions.InvalidCertificateFileException import InvalidCertificateFileException
-from features.atp_parser.queries.GetLevenshteinDistanceQuery import GetLevenshteinDistanceQuery
-from features.ocr.dtos.PageEntry import PageEntry
-
-from features.atp_parser.dtos.Certificate import Certificate
 from features.ocr.dtos.TextEntry import TextEntry
 
 
