@@ -5,6 +5,7 @@ from features.atp_parser.dtos.RefrigerationUnit import RefrigerationUnit
 class Certificate:
     def __init__(
             self,
+            document_type: str,
             number: str = "",
             vin: str = "",
             assigned_by: str = "",
@@ -15,7 +16,7 @@ class Certificate:
             k_coefficient: str = "",
             valid_until: str = "",
             date: str = "",
-            refrigeration_unit: RefrigerationUnit = None
+            refrigeration_unit: RefrigerationUnit = None,
     ):
         self.number = number
         self.vin = vin
@@ -31,6 +32,7 @@ class Certificate:
         else:
             self.tests = tests
         self.refrigeration_unit = refrigeration_unit
+        self.document_type = document_type
 
     def to_dict(self):
         return {

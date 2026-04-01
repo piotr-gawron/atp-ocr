@@ -64,25 +64,3 @@ class GetCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertIsNotNone(certificate.refrigeration_unit)
         self.assertEqual(3, len(certificate.refrigeration_unit.power))
         print(json.dumps(certificate, cls=CustomEncoder, ensure_ascii=False, indent=2))
-
-    def test_xxx(self):
-        with open('test-data/TUV36-37300817.json', 'r', encoding='utf-8') as f:
-            data = json.load(f)
-
-        page_entries = [
-            PageEntry(
-                page_number=page['page_number'],
-                page_entries=[
-                    TextEntry(
-                        text=entry['text'],
-                        confidence=entry['confidence'],
-                        bbox=entry['bbox']
-                    )
-                    for entry in page['page_entries']
-                ]
-            )
-            for page in data
-        ]
-
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
-        print(json.dumps(certificate, cls=CustomEncoder, ensure_ascii=False, indent=2))

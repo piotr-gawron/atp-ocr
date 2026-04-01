@@ -44,5 +44,6 @@ class GetCertificateFromPageEntriesQuery:
                            k_coefficient=k_coefficient,
                            valid_until=valid_until,
                            date=date,
-                           refrigeration_unit=refrigeration_unit
+                           refrigeration_unit=refrigeration_unit,
+                           document_type="TUV",
                            )
