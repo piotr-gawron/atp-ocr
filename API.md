@@ -41,5 +41,38 @@ curl -X POST http://localhost:8000/ocr/api/certificate \
   -F "file=@certificate.pdf"
 ```
 
+**Response body:**
+```json
+{
+  "number": "string",
+  "vin": "string",
+  "assigned_by": "string",
+  "insulated_box": "string",
+  "issuing_authority": "string",
+  "class": "string",
+  "k_coefficient": "string",
+  "valid_until": "string",
+  "date": "string",
+  "document_type": "string",
+  "tests": [
+    {
+      "testing_station": "string",
+      "report_number": "string"
+    }
+  ],
+  "refrigeration_unit": {
+    "type": "string",
+    "serial_number": "string",
+    "power": [
+      {
+        "temperature": "string",
+        "power": "string"
+      }
+    ]
+  }
+}
+```
+
 **Errors:**
+- `400` — File does not match any template
 - `401` — Invalid or missing API key

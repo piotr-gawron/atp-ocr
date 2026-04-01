@@ -47,4 +47,5 @@ class Certificate:
             "valid_until": self.valid_until,
             "date": self.date,
             "refrigeration_unit": self.refrigeration_unit.to_dict() if self.refrigeration_unit is not None else None,
+            "document_type": self.document_type
         }
