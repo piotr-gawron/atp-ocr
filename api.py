@@ -31,7 +31,7 @@ def verify_token(credentials: HTTPAuthorizationCredentials = Security(bearer)):
         raise HTTPException(status_code=401, detail="Invalid or missing API key")
 
 
-@app.post("/certificate")
+@app.post("/ocr/api/certificate")
 async def parse_certificate(
     file: UploadFile = File(...),
     credentials: HTTPAuthorizationCredentials = Security(bearer),

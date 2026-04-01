@@ -21,17 +21,7 @@ Starts FastAPI server on `http://0.0.0.0:8000`.
 
 ## API
 
-### POST /certificate
-
-Upload a PDF and receive parsed certificate JSON.
-
-**Auth:** Bearer token — set `API_KEY` in `.env`.
-
-```bash
-curl -X POST http://localhost:8000/certificate \
-  -H "Authorization: Bearer your-secret-key-here" \
-  -F "file=@certificate.pdf"
-```
+See [API.md](API.md).
 
 ## Environment
 
