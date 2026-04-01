@@ -1,0 +1,48 @@
+from features.atp_parser.exceptions.InvalidCertificateFileException import InvalidCertificateFileException
+from features.atp_parser.queries.GetTuvAssignedByFromTextEntriesQuery import GetTuvAssignedByFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvCertificateNumberFromTextEntriesQuery import GetTuvCertificateNumberFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvClazzFromTextEntriesQuery import GetTuvClazzFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvDateFromTextEntriesQuery import GetTuvDateFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvInsulatedBoxFromTextEntriesQuery import GetTuvInsulatedBoxFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvIssuingAuthorityFromTextEntriesQuery import GetTuvIssuingAuthorityFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvKCoefficientFromTextEntriesQuery import GetTuvKCoefficientFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvRefrigerationUnitFromTextEntriesQuery import GetTuvRefrigerationUnitFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvTestsFromTextEntriesQuery import GetTuvTestsFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvValidUntilFromTextEntriesQuery import GetTuvValidUntilFromTextEntriesQuery
+from features.atp_parser.queries.GetTuvVinFromTextEntriesQuery import GetTuvVinFromTextEntriesQuery
+from features.ocr.dtos.PageEntry import PageEntry
+
+from features.atp_parser.dtos.Certificate import Certificate
+
+
+class GetCertificateFromPageEntriesQuery:
+    @staticmethod
+    def execute(pages: list[PageEntry]) -> Certificate:
+        if len(pages) != 1:
+            raise InvalidCertificateFileException("Invalid number of pages in the cert: " + str(len(pages)))
+
+        page = pages[0]
+
+        number = GetTuvCertificateNumberFromTextEntriesQuery.execute(page.page_entries)
+        issuing_authority = GetTuvIssuingAuthorityFromTextEntriesQuery.execute(page.page_entries)
+        vin = GetTuvVinFromTextEntriesQuery.execute(page.page_entries)
+        clazz = GetTuvClazzFromTextEntriesQuery.execute(page.page_entries)
+        assigned_by = GetTuvAssignedByFromTextEntriesQuery.execute(page.page_entries)
+        insulated_box = GetTuvInsulatedBoxFromTextEntriesQuery.execute(page.page_entries)
+        k_coefficient = GetTuvKCoefficientFromTextEntriesQuery.execute(page.page_entries)
+        valid_until = GetTuvValidUntilFromTextEntriesQuery.execute(page.page_entries)
+        date = GetTuvDateFromTextEntriesQuery.execute(page.page_entries)
+        tests = GetTuvTestsFromTextEntriesQuery.execute(page.page_entries)
+        refrigeration_unit = GetTuvRefrigerationUnitFromTextEntriesQuery.execute(page.page_entries)
+        return Certificate(number=number,
+                           issuing_authority=issuing_authority,
+                           vin=vin,
+                           clazz=clazz,
+                           assigned_by=assigned_by,
+                           insulated_box=insulated_box,
+                           tests=tests,
+                           k_coefficient=k_coefficient,
+                           valid_until=valid_until,
+                           date=date,
+                           refrigeration_unit=refrigeration_unit
+                           )

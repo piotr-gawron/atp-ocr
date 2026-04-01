@@ -1,0 +1,48 @@
+from features.atp_parser.dtos.CertificateTest import CertificateTest
+from features.atp_parser.dtos.RefrigerationUnit import RefrigerationUnit
+
+
+class Certificate:
+    def __init__(
+            self,
+            number: str = "",
+            vin: str = "",
+            assigned_by: str = "",
+            insulated_box: str = "",
+            issuing_authority: str = "",
+            clazz: str = "",
+            tests: list[CertificateTest] = None,
+            k_coefficient: str = "",
+            valid_until: str = "",
+            date: str = "",
+            refrigeration_unit: RefrigerationUnit = None
+    ):
+        self.number = number
+        self.vin = vin
+        self.assigned_by = assigned_by
+        self.insulated_box = insulated_box
+        self.issuing_authority = issuing_authority
+        self.clazz = clazz
+        self.k_coefficient = k_coefficient
+        self.valid_until = valid_until
+        self.date = date
+        if tests is None:
+            self.tests = []
+        else:
+            self.tests = tests
+        self.refrigeration_unit = refrigeration_unit
+
+    def to_dict(self):
+        return {
+            "number": self.number,
+            "vin": self.vin,
+            "assigned_by": self.assigned_by,
+            "insulated_box": self.insulated_box,
+            "issuing_authority": self.issuing_authority,
+            "class": self.clazz,
+            "tests": [test.to_dict() for test in self.tests],
+            "k_coefficient": self.k_coefficient,
+            "valid_until": self.valid_until,
+            "date": self.date,
+            "refrigeration_unit": self.refrigeration_unit.to_dict() if self.refrigeration_unit is not None else None,
+        }
