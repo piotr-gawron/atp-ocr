@@ -4,6 +4,7 @@ import os
 import tempfile
 
 from dotenv import load_dotenv
+
 load_dotenv()
 
 import uvicorn
@@ -51,6 +52,9 @@ async def parse_certificate(
         app_logger.info(f"OCR started for {tmp_path}")
         page_entries = GetPageEntriesForPdfFileQuery.execute(tmp_path)
         app_logger.info(f"OCR complete: {len(page_entries)} page(s)")
+        if len(page_entries) > 2:
+            app_logger.warning("POST /ocr/api/certificate - File contains too many pages")
+            raise HTTPException(status_code=400, detail="File contains too many pages: " + str(len(page_entries)))
 
         certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
         app_logger.info(f"Parsing complete: certificate={'found' if certificate else 'not found'}")
