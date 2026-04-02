@@ -23,6 +23,11 @@ RecognitionPredictor(f)"
 
 COPY . .
 
+RUN mkdir -p /app/logs
+
+RUN apt-get update
+RUN apt-get install -y procps
+
 EXPOSE 8000
 
 CMD ["python", "api.py"]

@@ -76,4 +76,4 @@ curl -X POST http://localhost:8000/ocr/api/certificate \
 **Errors:**
 - `400` — File does not match any template
 - `401` — Invalid or missing API key
-- `504` — Processing timed out (limit: 10 minutes)
+- `500` — Processing failed (error detail included)
