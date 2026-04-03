@@ -1,0 +1,1762 @@
+[
+  {
+    "page_number": 0,
+    "page_entries": [
+      {
+        "text": "DNV",
+        "confidence": 0.9520376175642014,
+        "bbox": [
+          2052.0,
+          344.0,
+          2286.0,
+          392.0
+        ]
+      },
+      {
+        "text": "Beförderungsmittel mit / Equipment",
+        "confidence": 0.9888196869028939,
+        "bbox": [
+          1028.0,
+          448.0,
+          1551.0,
+          484.0
+        ]
+      },
+      {
+        "text": "Kältemaschine und",
+        "confidence": 0.9972228188263742,
+        "bbox": [
+          1717.0,
+          542.0,
+          1931.0,
+          571.0
+        ]
+      },
+      {
+        "text": "Kakemaschine",
+        "confidence": 0.9844064116477966,
+        "bbox": [
+          1315.0,
+          576.0,
+          1481.0,
+          605.0
+        ]
+      },
+      {
+        "text": "Neizanlage",
+        "confidence": 0.985295913436196,
+        "bbox": [
+          1756.0,
+          577.0,
+          1890.0,
+          607.0
+        ]
+      },
+      {
+        "text": "Heizanlage",
+        "confidence": 0.9375421567396685,
+        "bbox": [
+          1530.0,
+          590.0,
+          1674.0,
+          631.0
+        ]
+      },
+      {
+        "text": "Wärmedämmung",
+        "confidence": 0.9947611506168659,
+        "bbox": [
+          837.0,
+          593.0,
+          1032.0,
+          622.0
+        ]
+      },
+      {
+        "text": "Kältespeicher",
+        "confidence": 0.9832603718553271,
+        "bbox": [
+          1086.0,
+          592.0,
+          1246.0,
+          624.0
+        ]
+      },
+      {
+        "text": "Mehr Temp.-System",
+        "confidence": 0.97600488599978,
+        "bbox": [
+          1968.0,
+          593.0,
+          2200.0,
+          627.0
+        ]
+      },
+      {
+        "text": "GL-25 2214 710",
+        "confidence": 0.9966264478862286,
+        "bbox": [
+          537.0,
+          603.0,
+          816.0,
+          640.0
+        ]
+      },
+      {
+        "text": "mechanically",
+        "confidence": 0.9901542846973126,
+        "bbox": [
+          1320.0,
+          611.0,
+          1473.0,
+          641.0
+        ]
+      },
+      {
+        "text": "mechanically",
+        "confidence": 0.9925260085325974,
+        "bbox": [
+          1746.0,
+          614.0,
+          1897.0,
+          639.0
+        ]
+      },
+      {
+        "text": "refrigerated",
+        "confidence": 0.9896436012708224,
+        "bbox": [
+          1098.0,
+          626.0,
+          1228.0,
+          659.0
+        ]
+      },
+      {
+        "text": "multi-temperature",
+        "confidence": 0.9972266554832458,
+        "bbox": [
+          1982.0,
+          628.0,
+          2184.0,
+          658.0
+        ]
+      },
+      {
+        "text": "insulated",
+        "confidence": 0.9930650770664216,
+        "bbox": [
+          879.0,
+          629.0,
+          988.0,
+          655.0
+        ]
+      },
+      {
+        "text": "healed",
+        "confidence": 0.9863907950265067,
+        "bbox": [
+          1559.0,
+          629.0,
+          1636.0,
+          657.0
+        ]
+      },
+      {
+        "text": "refrigerated",
+        "confidence": 0.9901966865246112,
+        "bbox": [
+          1330.0,
+          645.0,
+          1464.0,
+          678.0
+        ]
+      },
+      {
+        "text": "refrigerated and",
+        "confidence": 0.9981713129414452,
+        "bbox": [
+          1731.0,
+          647.0,
+          1906.0,
+          675.0
+        ]
+      },
+      {
+        "text": "heated",
+        "confidence": 0.9847989763532367,
+        "bbox": [
+          1780.0,
+          681.0,
+          1863.0,
+          707.0
+        ]
+      },
+      {
+        "text": "Bescheinigung / Certificate",
+        "confidence": 0.9870535916295545,
+        "bbox": [
+          1090.0,
+          771.0,
+          1483.0,
+          804.0
+        ]
+      },
+      {
+        "text": "ausgestellt entsprechend dem Übereinkommen über internationale Beförderungen leicht verderblicher Lebensmittel und über die besonderen Beförderungsmittel, die für diese",
+        "confidence": 0.9999333073111142,
+        "bbox": [
+          286.0,
+          863.0,
+          2173.0,
+          893.0
+        ]
+      },
+      {
+        "text": "Beförderungen zu verwenden sind (ATP) / Issued pursuant to the Agreement on the International Carriage of Perishable Foodstuffs and on the Special Equipment to be used for such",
+        "confidence": 0.9979332929916596,
+        "bbox": [
+          291.0,
+          897.0,
+          2254.0,
+          927.0
+        ]
+      },
+      {
+        "text": "Carriage (ATP)",
+        "confidence": 0.9895144328474998,
+        "bbox": [
+          289.0,
+          932.0,
+          463.0,
+          961.0
+        ]
+      },
+      {
+        "text": "1. Ausstellende Behörde",
+        "confidence": 0.9786611342430115,
+        "bbox": [
+          289.0,
+          979.0,
+          597.0,
+          1008.0
+        ]
+      },
+      {
+        "text": "DNV SE, ATP-Certification, Brooktorkai 18, 20457 Hamburg /D",
+        "confidence": 0.9986329489066953,
+        "bbox": [
+          1032.0,
+          979.0,
+          1935.0,
+          1014.0
+        ]
+      },
+      {
+        "text": "/ Issuing Authority",
+        "confidence": 0.9809591514723641,
+        "bbox": [
+          308.0,
+          1023.0,
+          514.0,
+          1052.0
+        ]
+      },
+      {
+        "text": "Sattelanhänger / semi trailer",
+        "confidence": 0.9976514693229429,
+        "bbox": [
+          1034.0,
+          1063.0,
+          1455.0,
+          1100.0
+        ]
+      },
+      {
+        "text": "Beförderungsmittel",
+        "confidence": 0.9757111966609955,
+        "bbox": [
+          286.0,
+          1065.0,
+          556.0,
+          1095.0
+        ]
+      },
+      {
+        "text": "/ equipment",
+        "confidence": 0.9607926332033597,
+        "bbox": [
+          308.0,
+          1110.0,
+          450.0,
+          1137.0
+        ]
+      },
+      {
+        "text": "Zulassungsnummer",
+        "confidence": 0.9732083595461316,
+        "bbox": [
+          286.0,
+          1151.0,
+          573.0,
+          1183.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.72111776471138,
+        "bbox": [
+          1034.0,
+          1161.0,
+          1051.0,
+          1174.0
+        ]
+      },
+      {
+        "text": "/ registration no",
+        "confidence": 0.9797844698554591,
+        "bbox": [
+          310.0,
+          1196.0,
+          488.0,
+          1222.0
+        ]
+      },
+      {
+        "text": "WSM000004SV022962",
+        "confidence": 0.9881340892691362,
+        "bbox": [
+          1034.0,
+          1235.0,
+          1362.0,
+          1265.0
+        ]
+      },
+      {
+        "text": "Fahrzeugidentifikationsnummer",
+        "confidence": 0.9936626116434734,
+        "bbox": [
+          310.0,
+          1236.0,
+          703.0,
+          1268.0
+        ]
+      },
+      {
+        "text": "/ vehicle identification number",
+        "confidence": 0.9935075333624175,
+        "bbox": [
+          310.0,
+          1277.0,
+          643.0,
+          1304.0
+        ]
+      },
+      {
+        "text": "Schmitz Cargobull AG /D",
+        "confidence": 0.9954533100128173,
+        "bbox": [
+          1032.0,
+          1317.0,
+          1406.0,
+          1353.0
+        ]
+      },
+      {
+        "text": "Zugewiesen von",
+        "confidence": 0.9967362396419048,
+        "bbox": [
+          308.0,
+          1320.0,
+          522.0,
+          1353.0
+        ]
+      },
+      {
+        "text": "/ alloted by",
+        "confidence": 0.9894783241408212,
+        "bbox": [
+          310.0,
+          1364.0,
+          442.0,
+          1393.0
+        ]
+      },
+      {
+        "text": "61345156, SCB, SKO 24/L - 13.4 FP 65, 04/2025",
+        "confidence": 0.9990298697289001,
+        "bbox": [
+          1032.0,
+          1403.0,
+          1719.0,
+          1438.0
+        ]
+      },
+      {
+        "text": "Unterscheidungsnummer, Marke, Modell, Baujahr",
+        "confidence": 0.9996368174857282,
+        "bbox": [
+          308.0,
+          1405.0,
+          926.0,
+          1437.0
+        ]
+      },
+      {
+        "text": "/ insulated box: serial number, mark, model, month/year of",
+        "confidence": 0.995529580116272,
+        "bbox": [
+          310.0,
+          1445.0,
+          952.0,
+          1475.0
+        ]
+      },
+      {
+        "text": "manufacturer",
+        "confidence": 0.9897954372259287,
+        "bbox": [
+          308.0,
+          1479.0,
+          463.0,
+          1505.0
+        ]
+      },
+      {
+        "text": "Eigentümer/Verfügungsberechtigter",
+        "confidence": 0.9753716329358658,
+        "bbox": [
+          284.0,
+          1515.0,
+          765.0,
+          1549.0
+        ]
+      },
+      {
+        "text": "EWT Truck & Trailer, Handels GmbH, Marktgasse 6, 6330 KUFSTEIN,",
+        "confidence": 0.9982664603453416,
+        "bbox": [
+          1034.0,
+          1514.0,
+          2035.0,
+          1553.0
+        ]
+      },
+      {
+        "text": "/ Owner or operated by",
+        "confidence": 0.9936334441105524,
+        "bbox": [
+          308.0,
+          1557.0,
+          571.0,
+          1586.0
+        ]
+      },
+      {
+        "text": "ÖSTERREICH",
+        "confidence": 0.9821142554283142,
+        "bbox": [
+          1034.0,
+          1559.0,
+          1245.0,
+          1591.0
+        ]
+      },
+      {
+        "text": "Vorgeführt durch",
+        "confidence": 0.9772580564022064,
+        "bbox": [
+          286.0,
+          1601.0,
+          533.0,
+          1634.0
+        ]
+      },
+      {
+        "text": "Schmitz Cargobull AG /D",
+        "confidence": 0.997579300403595,
+        "bbox": [
+          1034.0,
+          1603.0,
+          1406.0,
+          1637.0
+        ]
+      },
+      {
+        "text": "/ submitted by",
+        "confidence": 0.9825331047177315,
+        "bbox": [
+          306.0,
+          1643.0,
+          476.0,
+          1672.0
+        ]
+      },
+      {
+        "text": "Wird anerkannt als",
+        "confidence": 0.9763860294693395,
+        "bbox": [
+          286.0,
+          1686.0,
+          556.0,
+          1714.0
+        ]
+      },
+      {
+        "text": "Beförderungsmittel mit verstärkter Wärmedämmung IR",
+        "confidence": 0.9985136985778809,
+        "bbox": [
+          1034.0,
+          1688.0,
+          1840.0,
+          1722.0
+        ]
+      },
+      {
+        "text": "equipment with heavy insulation IR",
+        "confidence": 0.9994873172707028,
+        "bbox": [
+          1032.0,
+          1727.0,
+          1421.0,
+          1756.0
+        ]
+      },
+      {
+        "text": "/ is approved as",
+        "confidence": 0.9645890759097205,
+        "bbox": [
+          303.0,
+          1729.0,
+          495.0,
+          1757.0
+        ]
+      },
+      {
+        "text": "6.1 mit einer oder mehreren kälte- oder wärmeerzeugenden Anlage(n), die / with one er more thermal appliances which is (are)",
+        "confidence": 0.9911911151711903,
+        "bbox": [
+          286.0,
+          1770.0,
+          1770.0,
+          1804.0
+        ]
+      },
+      {
+        "text": "6.1.1 unabhängig / independent 6.1.2 abhängig / net independent",
+        "confidence": 0.9778515118819017,
+        "bbox": [
+          286.0,
+          1818.0,
+          1119.0,
+          1852.0
+        ]
+      },
+      {
+        "text": "6.1.3 abnohmbar / removable",
+        "confidence": 0.9768554403864104,
+        "bbox": [
+          1117.0,
+          1818.0,
+          1508.0,
+          1848.0
+        ]
+      },
+      {
+        "text": "6.1.4 nicht abnehmbar ist/sind. / not removable",
+        "confidence": 0.9760898205698753,
+        "bbox": [
+          1504.0,
+          1817.0,
+          2069.0,
+          1847.0
+        ]
+      },
+      {
+        "text": "7. Grundlage der Ausstellung der Bescheinigung / Basis of issue of certificate.",
+        "confidence": 0.9972682882238317,
+        "bbox": [
+          284.0,
+          1923.0,
+          1202.0,
+          1956.0
+        ]
+      },
+      {
+        "text": "7.1 Diese Bescheinigung wird ausgestellt aufgrund / This certificate is issued on the basis of",
+        "confidence": 0.9983748036126295,
+        "bbox": [
+          284.0,
+          1972.0,
+          1364.0,
+          2004.0
+        ]
+      },
+      {
+        "text": "7.1.1 der Prüfung des Beförderungsmittels / tests of the equipment",
+        "confidence": 0.9935554730541566,
+        "bbox": [
+          286.0,
+          2018.0,
+          1075.0,
+          2056.0
+        ]
+      },
+      {
+        "text": "7.1.2 der Übereinstimmung mit einem geprüften Muster / conformity with a reference item of equipment",
+        "confidence": 0.9987058937549591,
+        "bbox": [
+          284.0,
+          2058.0,
+          1485.0,
+          2091.0
+        ]
+      },
+      {
+        "text": "7.1.3 einer wiederkehrenden Prüfung / a periodie inspection",
+        "confidence": 0.9946152362667147,
+        "bbox": [
+          286.0,
+          2093.0,
+          990.0,
+          2130.0
+        ]
+      },
+      {
+        "text": "7.2 Anzugeben sind 7.2.1 die Prüfstelle / Specify the testing station DNV GL SE, ATP-Certification, 20457 Hamburg /D",
+        "confidence": 0.998122970431538,
+        "bbox": [
+          284.0,
+          2145.0,
+          1721.0,
+          2179.0
+        ]
+      },
+      {
+        "text": "7.2.2 die Art der Prüfung",
+        "confidence": 0.9964443842569987,
+        "bbox": [
+          284.0,
+          2228.0,
+          599.0,
+          2260.0
+        ]
+      },
+      {
+        "text": "1. Wirksamkeit der Wärmedämmung",
+        "confidence": 0.9875918915777495,
+        "bbox": [
+          1034.0,
+          2227.0,
+          1570.0,
+          2261.0
+        ]
+      },
+      {
+        "text": "the nature of the tests",
+        "confidence": 0.9996755623817444,
+        "bbox": [
+          303.0,
+          2268.0,
+          554.0,
+          2295.0
+        ]
+      },
+      {
+        "text": "/ Measurement of insulating capacity",
+        "confidence": 0.9965901939492476,
+        "bbox": [
+          1032.0,
+          2268.0,
+          1440.0,
+          2297.0
+        ]
+      },
+      {
+        "text": "/ the number(s) of the report(s)",
+        "confidence": 0.985225638922523,
+        "bbox": [
+          1032.0,
+          2416.0,
+          1377.0,
+          2448.0
+        ]
+      },
+      {
+        "text": "7.2.3 die Nummer(n) des(r) Prüfberichts(e)",
+        "confidence": 0.9945146631110798,
+        "bbox": [
+          284.0,
+          2418.0,
+          818.0,
+          2451.0
+        ]
+      },
+      {
+        "text": "1. GL 252214 CORR1, 2025-03-19",
+        "confidence": 0.9974269699305296,
+        "bbox": [
+          308.0,
+          2462.0,
+          794.0,
+          2496.0
+        ]
+      },
+      {
+        "text": "7.2.4 der k-Wert/ the k-coefficient",
+        "confidence": 0.9860338278718896,
+        "bbox": [
+          284.0,
+          2532.0,
+          682.0,
+          2562.0
+        ]
+      },
+      {
+        "text": "0,38 W/m2.°C",
+        "confidence": 0.9915600419044495,
+        "bbox": [
+          1032.0,
+          2532.0,
+          1236.0,
+          2567.0
+        ]
+      },
+      {
+        "text": "7.2.6 Luftwechsel / air changes per hour",
+        "confidence": 0.9973371852011907,
+        "bbox": [
+          284.0,
+          2597.0,
+          760.0,
+          2630.0
+        ]
+      },
+      {
+        "text": "S1820E",
+        "confidence": 0.9327791929244995,
+        "bbox": [
+          284.0,
+          2704.0,
+          461.0,
+          2744.0
+        ]
+      },
+      {
+        "text": "Seite 1 von 2 / page 1 of 2",
+        "confidence": 0.994464265889135,
+        "bbox": [
+          1102.0,
+          2801.0,
+          1474.0,
+          2837.0
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 1,
+    "page_entries": [
+      {
+        "text": "DNV",
+        "confidence": 0.9209034442901611,
+        "bbox": [
+          2061.0,
+          376.0,
+          2299.0,
+          426.0
+        ]
+      },
+      {
+        "text": "Seite 2 von 2 der Bescheinigung D GL-252214710 / page 2 of 2 of certificate D GL-252214710",
+        "confidence": 0.9988687563201656,
+        "bbox": [
+          786.0,
+          456.0,
+          1814.0,
+          490.0
+        ]
+      },
+      {
+        "text": "7.3 Anzahl der Öffnungen und besonderen Einrichtungen / number of openings and special equipment",
+        "confidence": 0.9993508330413273,
+        "bbox": [
+          301.0,
+          532.0,
+          1495.0,
+          569.0
+        ]
+      },
+      {
+        "text": "7.3.1 Anzahl der Türen",
+        "confidence": 0.9976886436343193,
+        "bbox": [
+          301.0,
+          596.0,
+          592.0,
+          626.0
+        ]
+      },
+      {
+        "text": "Hecktür / rear door",
+        "confidence": 0.9952724689529056,
+        "bbox": [
+          626.0,
+          596.0,
+          858.0,
+          629.0
+        ]
+      },
+      {
+        "text": "double wing door",
+        "confidence": 0.9983959462907579,
+        "bbox": [
+          877.0,
+          596.0,
+          1149.0,
+          633.0
+        ]
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 0.999294286188872,
+        "bbox": [
+          1355.0,
+          596.0,
+          1614.0,
+          632.0
+        ]
+      },
+      {
+        "text": "with roller shutter: -",
+        "confidence": 0.9998646328846613,
+        "bbox": [
+          1829.0,
+          596.0,
+          2097.0,
+          629.0
+        ]
+      },
+      {
+        "text": "/ number of doors",
+        "confidence": 0.9893448666522378,
+        "bbox": [
+          361.0,
+          645.0,
+          563.0,
+          673.0
+        ]
+      },
+      {
+        "text": "0 -",
+        "confidence": 0.9738399982452393,
+        "bbox": [
+          1098.0,
+          701.0,
+          1177.0,
+          738.0
+        ]
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 0.9997795431510262,
+        "bbox": [
+          1938.0,
+          702.0,
+          2197.0,
+          739.0
+        ]
+      },
+      {
+        "text": "Seitentür links",
+        "confidence": 0.9972236822633183,
+        "bbox": [
+          626.0,
+          702.0,
+          813.0,
+          734.0
+        ]
+      },
+      {
+        "text": "/ side door(s) left",
+        "confidence": 0.9916781328973316,
+        "bbox": [
+          862.0,
+          704.0,
+          1058.0,
+          737.0
+        ]
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 0.9997604152430659,
+        "bbox": [
+          1935.0,
+          754.0,
+          2197.0,
+          789.0
+        ]
+      },
+      {
+        "text": "Seitentür rechts",
+        "confidence": 0.9965835213661194,
+        "bbox": [
+          626.0,
+          755.0,
+          832.0,
+          784.0
+        ]
+      },
+      {
+        "text": "0 -",
+        "confidence": 0.97536301612854,
+        "bbox": [
+          1098.0,
+          756.0,
+          1177.0,
+          786.0
+        ]
+      },
+      {
+        "text": "/ side door(s) right",
+        "confidence": 0.9931133524938063,
+        "bbox": [
+          860.0,
+          757.0,
+          1068.0,
+          789.0
+        ]
+      },
+      {
+        "text": "75 x 365",
+        "confidence": 0.9785434663295746,
+        "bbox": [
+          867.0,
+          807.0,
+          1000.0,
+          841.0
+        ]
+      },
+      {
+        "text": "7.3.2 Lüftungsklappen",
+        "confidence": 0.9945774000623951,
+        "bbox": [
+          301.0,
+          808.0,
+          584.0,
+          844.0
+        ]
+      },
+      {
+        "text": "vorn / front",
+        "confidence": 0.9816288266863141,
+        "bbox": [
+          629.0,
+          808.0,
+          790.0,
+          841.0
+        ]
+      },
+      {
+        "text": "1",
+        "confidence": 0.9902984201908112,
+        "bbox": [
+          816.0,
+          811.0,
+          850.0,
+          836.0
+        ]
+      },
+      {
+        "text": "/vents",
+        "confidence": 0.7196082174777985,
+        "bbox": [
+          359.0,
+          859.0,
+          444.0,
+          886.0
+        ]
+      },
+      {
+        "text": "75 x 365",
+        "confidence": 0.9852406144142151,
+        "bbox": [
+          859.0,
+          859.0,
+          1000.0,
+          895.0
+        ]
+      },
+      {
+        "text": "1",
+        "confidence": 0.990946352481842,
+        "bbox": [
+          813.0,
+          861.0,
+          854.0,
+          891.0
+        ]
+      },
+      {
+        "text": "hinten / rear",
+        "confidence": 0.9942074577013652,
+        "bbox": [
+          624.0,
+          862.0,
+          782.0,
+          892.0
+        ]
+      },
+      {
+        "text": "7.3.3 Fleischaufhängevorrichtungen / hanging meat equipment",
+        "confidence": 0.9975496403506545,
+        "bbox": [
+          301.0,
+          912.0,
+          1062.0,
+          947.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.4597238376736641,
+        "bbox": [
+          1083.0,
+          915.0,
+          1126.0,
+          940.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.8204657137393951,
+        "bbox": [
+          1123.0,
+          915.0,
+          1172.0,
+          942.0
+        ]
+      },
+      {
+        "text": "7.3.4 Sonstiges / others",
+        "confidence": 0.9946750975572146,
+        "bbox": [
+          301.0,
+          974.0,
+          599.0,
+          1010.0
+        ]
+      },
+      {
+        "text": "<math>\\overline{\\mathbf{v}}</math>",
+        "confidence": 0.26271637357198274,
+        "bbox": [
+          1090.0,
+          1052.0,
+          1126.0,
+          1085.0
+        ]
+      },
+      {
+        "text": "Lampen / lights",
+        "confidence": 0.9971550703048706,
+        "bbox": [
+          633.0,
+          1052.0,
+          835.0,
+          1089.0
+        ]
+      },
+      {
+        "text": "Anzahl / number: 5",
+        "confidence": 0.9976173788309097,
+        "bbox": [
+          1145.0,
+          1052.0,
+          1389.0,
+          1084.0
+        ]
+      },
+      {
+        "text": "aufgesetzt / affixed: -",
+        "confidence": 0.9968043160438538,
+        "bbox": [
+          1462.0,
+          1053.0,
+          1753.0,
+          1087.0
+        ]
+      },
+      {
+        "text": "Doppelstock / double deck",
+        "confidence": 0.9986483984523349,
+        "bbox": [
+          632.0,
+          1107.0,
+          971.0,
+          1144.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.7380653619766235,
+        "bbox": [
+          1094.0,
+          1110.0,
+          1122.0,
+          1137.0
+        ]
+      },
+      {
+        "text": "Anzahl / number: 0",
+        "confidence": 0.9972374975681305,
+        "bbox": [
+          1149.0,
+          1109.0,
+          1389.0,
+          1139.0
+        ]
+      },
+      {
+        "text": "Ladebordwand / lifting platform",
+        "confidence": 0.9989266937429254,
+        "bbox": [
+          633.0,
+          1164.0,
+          1022.0,
+          1199.0
+        ]
+      },
+      {
+        "text": "•",
+        "confidence": 0.6491749137639999,
+        "bbox": [
+          1100.0,
+          1168.0,
+          1124.0,
+          1194.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.834706723690033,
+        "bbox": [
+          1143.0,
+          1173.0,
+          1168.0,
+          1190.0
+        ]
+      },
+      {
+        "text": "<math>\n  \\sqrt{\\phantom{a}}\n</math>",
+        "confidence": 0.2446194291114807,
+        "bbox": [
+          1092.0,
+          1221.0,
+          1128.0,
+          1251.0
+        ]
+      },
+      {
+        "text": "Anzahl / number: 2",
+        "confidence": 0.9972107440233231,
+        "bbox": [
+          1143.0,
+          1220.0,
+          1389.0,
+          1250.0
+        ]
+      },
+      {
+        "text": "Bodenmulden / wheel gaps",
+        "confidence": 0.9980095074726985,
+        "bbox": [
+          633.0,
+          1221.0,
+          975.0,
+          1254.0
+        ]
+      },
+      {
+        "text": "Luftkanal / air duct",
+        "confidence": 0.9959145323796705,
+        "bbox": [
+          635.0,
+          1271.0,
+          871.0,
+          1303.0
+        ]
+      },
+      {
+        "text": "1850 x 9000",
+        "confidence": 0.9937458405127892,
+        "bbox": [
+          1094.0,
+          1273.0,
+          1258.0,
+          1303.0
+        ]
+      },
+      {
+        "text": "Ladungssicherung / load securing",
+        "confidence": 0.998819466899423,
+        "bbox": [
+          635.0,
+          1325.0,
+          1056.0,
+          1360.0
+        ]
+      },
+      {
+        "text": "Anzahl / number: 0",
+        "confidence": 0.997627267241478,
+        "bbox": [
+          1144.0,
+          1324.0,
+          1392.0,
+          1357.0
+        ]
+      },
+      {
+        "text": "Aufgesetzt / affixed",
+        "confidence": 0.9977078139781952,
+        "bbox": [
+          1462.0,
+          1325.0,
+          1706.0,
+          1359.0
+        ]
+      },
+      {
+        "text": "Horizontal:",
+        "confidence": 0.9921525029035715,
+        "bbox": [
+          1780.0,
+          1325.0,
+          1927.0,
+          1358.0
+        ]
+      },
+      {
+        "text": "Vertical:",
+        "confidence": 0.9956530711867593,
+        "bbox": [
+          2027.0,
+          1325.0,
+          2139.0,
+          1358.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.624412789940834,
+        "bbox": [
+          1978.0,
+          1330.0,
+          2006.0,
+          1352.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.57504802942276,
+        "bbox": [
+          1098.0,
+          1334.0,
+          1117.0,
+          1352.0
+        ]
+      },
+      {
+        "text": "•",
+        "confidence": 0.5224178433418274,
+        "bbox": [
+          1740.0,
+          1335.0,
+          1763.0,
+          1352.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.7134887278079987,
+        "bbox": [
+          2241.0,
+          1338.0,
+          2261.0,
+          1350.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.8204865157604218,
+        "bbox": [
+          1094.0,
+          1387.0,
+          1119.0,
+          1404.0
+        ]
+      },
+      {
+        "text": "fest / fixed:",
+        "confidence": 0.9970886468887329,
+        "bbox": [
+          1145.0,
+          1431.0,
+          1294.0,
+          1464.0
+        ]
+      },
+      {
+        "text": "verschiebbar /",
+        "confidence": 0.99897775426507,
+        "bbox": [
+          1442.0,
+          1431.0,
+          1621.0,
+          1463.0
+        ]
+      },
+      {
+        "text": "klappbar /",
+        "confidence": 0.9960743536551794,
+        "bbox": [
+          1734.0,
+          1431.0,
+          1865.0,
+          1466.0
+        ]
+      },
+      {
+        "text": "Anzahl /",
+        "confidence": 0.9931237101554871,
+        "bbox": [
+          2027.0,
+          1431.0,
+          2139.0,
+          1464.0
+        ]
+      },
+      {
+        "text": "Trennwand quer / partition wall",
+        "confidence": 0.9976237651073572,
+        "bbox": [
+          635.0,
+          1431.0,
+          1024.0,
+          1466.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.8112680613994598,
+        "bbox": [
+          1978.0,
+          1438.0,
+          2008.0,
+          1458.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.3626333922147751,
+        "bbox": [
+          1096.0,
+          1439.0,
+          1122.0,
+          1459.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.7711512446403503,
+        "bbox": [
+          1394.0,
+          1441.0,
+          1417.0,
+          1457.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.808279424905777,
+        "bbox": [
+          2258.0,
+          1444.0,
+          2278.0,
+          1456.0
+        ]
+      },
+      {
+        "text": "foldable:",
+        "confidence": 0.9985351833430204,
+        "bbox": [
+          1736.0,
+          1470.0,
+          1850.0,
+          1502.0
+        ]
+      },
+      {
+        "text": "moveable:",
+        "confidence": 0.9987865469672463,
+        "bbox": [
+          1440.0,
+          1472.0,
+          1578.0,
+          1502.0
+        ]
+      },
+      {
+        "text": "number:",
+        "confidence": 0.9979311558935378,
+        "bbox": [
+          2027.0,
+          1472.0,
+          2142.0,
+          1502.0
+        ]
+      },
+      {
+        "text": "transverse:",
+        "confidence": 0.998190292945275,
+        "bbox": [
+          635.0,
+          1475.0,
+          779.0,
+          1502.0
+        ]
+      },
+      {
+        "text": "fest / fixed:",
+        "confidence": 0.9975070516268413,
+        "bbox": [
+          1142.0,
+          1521.0,
+          1295.0,
+          1556.0
+        ]
+      },
+      {
+        "text": "Trennwand längs / partition wall",
+        "confidence": 0.9987184773473179,
+        "bbox": [
+          634.0,
+          1521.0,
+          1035.0,
+          1559.0
+        ]
+      },
+      {
+        "text": "Anzahl / number:",
+        "confidence": 0.9979024231433868,
+        "bbox": [
+          1736.0,
+          1523.0,
+          1959.0,
+          1556.0
+        ]
+      },
+      {
+        "text": "verschiebbar /",
+        "confidence": 0.9983518831431866,
+        "bbox": [
+          1442.0,
+          1524.0,
+          1621.0,
+          1554.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.5994478315114975,
+        "bbox": [
+          1096.0,
+          1529.0,
+          1122.0,
+          1551.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.7153295874595642,
+        "bbox": [
+          1976.0,
+          1531.0,
+          1995.0,
+          1547.0
+        ]
+      },
+      {
+        "text": ".",
+        "confidence": 0.8424618542194366,
+        "bbox": [
+          1394.0,
+          1533.0,
+          1411.0,
+          1547.0
+        ]
+      },
+      {
+        "text": "longitudinal:",
+        "confidence": 0.9940627137819926,
+        "bbox": [
+          633.0,
+          1561.0,
+          792.0,
+          1597.0
+        ]
+      },
+      {
+        "text": "moveable:",
+        "confidence": 0.9989519336006858,
+        "bbox": [
+          1440.0,
+          1563.0,
+          1578.0,
+          1593.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.8127844333648682,
+        "bbox": [
+          1094.0,
+          1625.0,
+          1117.0,
+          1640.0
+        ]
+      },
+      {
+        "text": "Hinweis / note:",
+        "confidence": 0.9945942934821633,
+        "bbox": [
+          633.0,
+          1669.0,
+          822.0,
+          1701.0
+        ]
+      },
+      {
+        "text": "-",
+        "confidence": 0.7766764760017395,
+        "bbox": [
+          1094.0,
+          1680.0,
+          1117.0,
+          1696.0
+        ]
+      },
+      {
+        "text": "8. Diese Bescheinigung gilt bis zum 04/2031",
+        "confidence": 0.9897301885816786,
+        "bbox": [
+          299.0,
+          1821.0,
+          873.0,
+          1857.0
+        ]
+      },
+      {
+        "text": "/ this certificate is vaild until",
+        "confidence": 0.9938055396080017,
+        "bbox": [
+          342.0,
+          1866.0,
+          648.0,
+          1894.0
+        ]
+      },
+      {
+        "text": "8.1 unter dem Vorbehalt, dass",
+        "confidence": 0.9961538468637774,
+        "bbox": [
+          299.0,
+          1913.0,
+          684.0,
+          1946.0
+        ]
+      },
+      {
+        "text": "/ provided that",
+        "confidence": 0.9862067594247705,
+        "bbox": [
+          342.0,
+          1956.0,
+          512.0,
+          1985.0
+        ]
+      },
+      {
+        "text": "8.1.1 der wärmegedämmte Kasten und ggf. die kälte- oder wärmeerzeugende Anlage in gutem Betriebszustand gehalten wird; und",
+        "confidence": 0.9989641510671184,
+        "bbox": [
+          299.0,
+          2001.0,
+          1893.0,
+          2035.0
+        ]
+      },
+      {
+        "text": "/ the insulated body and, where applicable, the thermal appliance is maintained in good condition; and",
+        "confidence": 0.998692294726005,
+        "bbox": [
+          340.0,
+          2043.0,
+          1449.0,
+          2076.0
+        ]
+      },
+      {
+        "text": "8.1.2 keine wesentlichen Änderungen an den kälte- oder wärmeerzeugenden Anlagen vorgenommen werden.",
+        "confidence": 0.9989592391665619,
+        "bbox": [
+          299.0,
+          2088.0,
+          1642.0,
+          2123.0
+        ]
+      },
+      {
+        "text": "/ no material alteration is made to the thermal appliances",
+        "confidence": 0.9979436020056407,
+        "bbox": [
+          342.0,
+          2131.0,
+          966.0,
+          2163.0
+        ]
+      },
+      {
+        "text": "9. Ausgestellt durch / Done by",
+        "confidence": 0.9956407006829977,
+        "bbox": [
+          299.0,
+          2279.0,
+          669.0,
+          2312.0
+        ]
+      },
+      {
+        "text": "DNV SE",
+        "confidence": 0.9471999034285545,
+        "bbox": [
+          582.0,
+          2337.0,
+          692.0,
+          2367.0
+        ]
+      },
+      {
+        "text": "Die zuständige Behörde/the competent authority",
+        "confidence": 0.9880234797795614,
+        "bbox": [
+          1659.0,
+          2339.0,
+          2265.0,
+          2375.0
+        ]
+      },
+      {
+        "text": "Brooktorkai 18, 20457 Hamburg / Germany",
+        "confidence": 0.9988690265795079,
+        "bbox": [
+          369.0,
+          2375.0,
+          907.0,
+          2412.0
+        ]
+      },
+      {
+        "text": "DNV SE ATP-Certification",
+        "confidence": 0.9807620094372675,
+        "bbox": [
+          1776.0,
+          2380.0,
+          2148.0,
+          2416.0
+        ]
+      },
+      {
+        "text": "Phone: +49 40 36149-0",
+        "confidence": 0.9982519097950148,
+        "bbox": [
+          486.0,
+          2415.0,
+          788.0,
+          2447.0
+        ]
+      },
+      {
+        "text": "E-Mail: atp@dnv.com, www.atp-pruefstelle.de",
+        "confidence": 0.9985830439461603,
+        "bbox": [
+          352.0,
+          2453.0,
+          924.0,
+          2485.0
+        ]
+      },
+      {
+        "text": "Sabour",
+        "confidence": 0.9683784331594195,
+        "bbox": [
+          1904.0,
+          2541.0,
+          2020.0,
+          2576.0
+        ]
+      },
+      {
+        "text": "10. Datum/on 2025-04-22",
+        "confidence": 0.9818028330802917,
+        "bbox": [
+          310.0,
+          2542.0,
+          696.0,
+          2576.0
+        ]
+      },
+      {
+        "text": "Name der befugten Person/ Officer name",
+        "confidence": 0.8571101531386376,
+        "bbox": [
+          1712.0,
+          2583.0,
+          2207.0,
+          2618.0
+        ]
+      },
+      {
+        "text": "REV4_BS 18/06/2024",
+        "confidence": 0.996329203248024,
+        "bbox": [
+          340.0,
+          2660.0,
+          622.0,
+          2694.0
+        ]
+      },
+      {
+        "text": "TRANSPOOTE CONTINUES.",
+        "confidence": 0.5640741819920747,
+        "bbox": [
+          1114.0,
+          2690.0,
+          1356.0,
+          2885.0
+        ]
+      },
+      {
+        "text": "ATP AGREEMENT",
+        "confidence": 0.9872721274693806,
+        "bbox": [
+          1204.0,
+          2916.0,
+          1400.0,
+          2941.0
+        ]
+      }
+    ]
+  }
+]

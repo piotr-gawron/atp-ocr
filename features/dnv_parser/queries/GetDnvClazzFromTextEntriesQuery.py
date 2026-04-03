@@ -10,6 +10,4 @@ class GetDnvClazzFromTextEntriesQuery:
         text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
         if text_entry is None:
             return None
-        if "Klasse " in text_entry.text:
-            return text_entry.text.split("Klasse ")[1].strip()
-        return None
+        return text_entry.text.split(' ')[-1].strip()

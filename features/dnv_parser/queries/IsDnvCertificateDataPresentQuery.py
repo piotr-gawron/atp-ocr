@@ -6,7 +6,7 @@ from features.ocr.queries.GetLevenshteinDistanceQuery import GetLevenshteinDista
 class IsDnvCertificateDataPresentQuery:
     @staticmethod
     def execute(page_entries: list[TextEntry]) -> bool:
-        entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'HACCP-Zertifizierung von Ferroplast Aufbauten')
-        if entry is not None and GetLevenshteinDistanceQuery.execute(entry.text, 'HACCP-Zertifizierung von Ferroplast Aufbauten') < 6:
+        entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'DNV SE ATP-Certification')
+        if entry is not None and GetLevenshteinDistanceQuery.execute(entry.text, 'DNV SE ATP-Certification') < 6:
             return True
         return False
