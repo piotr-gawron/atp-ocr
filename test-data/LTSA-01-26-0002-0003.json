@@ -1,0 +1,977 @@
+[
+  {
+    "page_number": 0,
+    "page_entries": [
+      {
+        "text": "LIETUVOS TRANSPORTO SAUGOS ADMINISTRACIJA",
+        "confidence": 0.9953768863234409,
+        "bbox": [
+          543.0,
+          117.0,
+          1919.0,
+          181.0
+        ]
+      },
+      {
+        "text": "LITHUANIAN TRANSPORT SAFETY ADMINISTRATION",
+        "confidence": 0.9955463951284235,
+        "bbox": [
+          700.0,
+          187.0,
+          1765.0,
+          233.0
+        ]
+      },
+      {
+        "text": "IZOLIUOTŲ TRANSPORTO PRIEMONIŲ, TRANSPORTO PRIEMONIŲ-ŠALDYTUVŲ, MECHANINIŲ TRANSPORTO",
+        "confidence": 0.9991549787850216,
+        "bbox": [
+          172.0,
+          285.0,
+          2300.0,
+          348.0
+        ]
+      },
+      {
+        "text": "PRIEMONIŲ-REFRIŽERATORIŲ IR APŠILDOMŲ TRANSPORTO PRIEMONIŲ, NAUDOJAMŲ GREITAI GENDANČIŲ",
+        "confidence": 0.997778064079499,
+        "bbox": [
+          174.0,
+          331.0,
+          2298.0,
+          399.0
+        ]
+      },
+      {
+        "text": "MAISTO PRODUKTŲ TARPTAUTINIAMS GABENIMAMS SAUSUMOS KELIAIS, SERTIFIKATAS",
+        "confidence": 0.9988522634312913,
+        "bbox": [
+          355.0,
+          385.0,
+          2112.0,
+          446.0
+        ]
+      },
+      {
+        "text": "CERTIFICATE FOR INSULATED, REFRIGERATED, MECHANICALLY REFRIGERATED OR HEATED EQUIPMENT USED FOR",
+        "confidence": 0.9994554654839113,
+        "bbox": [
+          174.0,
+          451.0,
+          2300.0,
+          511.0
+        ]
+      },
+      {
+        "text": "THE INTERNATIONAL CARRIAGE OF PERISHABLE FOODSTUFFS BY LAND",
+        "confidence": 0.998926185193609,
+        "bbox": [
+          572.0,
+          506.0,
+          1901.0,
+          555.0
+        ]
+      },
+      {
+        "text": "LTSA-01-26/0002-0003",
+        "confidence": 0.9965255829420957,
+        "bbox": [
+          514.0,
+          637.0,
+          1119.0,
+          693.0
+        ]
+      },
+      {
+        "text": "Transporto priemonė / Equipment",
+        "confidence": 0.9938286723512592,
+        "bbox": [
+          1149.0,
+          717.0,
+          1671.0,
+          752.0
+        ]
+      },
+      {
+        "text": "WARIATEMPERATURE",
+        "confidence": 0.9567001847659841,
+        "bbox": [
+          1969.0,
+          766.0,
+          2278.0,
+          802.0
+        ]
+      },
+      {
+        "text": "MECHANINIC DEEDLED ATODILIC",
+        "confidence": 0.8687465992467157,
+        "bbox": [
+          1434.0,
+          773.0,
+          1874.0,
+          798.0
+        ]
+      },
+      {
+        "text": "APŠILDOMA",
+        "confidence": 0.9022574045441367,
+        "bbox": [
+          1170.0,
+          780.0,
+          1354.0,
+          806.0
+        ]
+      },
+      {
+        "text": "APPOPULATION OF",
+        "confidence": 0.8170855729018941,
+        "bbox": [
+          869.0,
+          786.0,
+          1034.0,
+          796.0
+        ]
+      },
+      {
+        "text": "SALDYTUWAS",
+        "confidence": 0.947248328815807,
+        "bbox": [
+          493.0,
+          786.0,
+          691.0,
+          814.0
+        ]
+      },
+      {
+        "text": "IZOLIUOTA",
+        "confidence": 0.9484991192817688,
+        "bbox": [
+          224.0,
+          791.0,
+          381.0,
+          816.0
+        ]
+      },
+      {
+        "text": "WITH THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY",
+        "confidence": 0.9526814554285791,
+        "bbox": [
+          858.0,
+          797.0,
+          1040.0,
+          810.0
+        ]
+      },
+      {
+        "text": "IR APŠILDOMA",
+        "confidence": 0.7663291948182243,
+        "bbox": [
+          1548.0,
+          808.0,
+          1758.0,
+          835.0
+        ]
+      },
+      {
+        "text": "REFRIŽERATORIUS",
+        "confidence": 0.9777299575507641,
+        "bbox": [
+          817.0,
+          817.0,
+          1077.0,
+          846.0
+        ]
+      },
+      {
+        "text": "MECHANICALLY DEEDICED ATED.",
+        "confidence": 0.9700303283231012,
+        "bbox": [
+          1423.0,
+          847.0,
+          1880.0,
+          869.0
+        ]
+      },
+      {
+        "text": "MINISTER SENTENCE OF CHARLES",
+        "confidence": 0.4547552982966105,
+        "bbox": [
+          1948.0,
+          852.0,
+          2287.0,
+          869.0
+        ]
+      },
+      {
+        "text": "MECHANICALLY",
+        "confidence": 0.9865324909870441,
+        "bbox": [
+          838.0,
+          858.0,
+          1079.0,
+          874.0
+        ]
+      },
+      {
+        "text": "HEATED",
+        "confidence": 0.9268115162849426,
+        "bbox": [
+          1199.0,
+          857.0,
+          1325.0,
+          879.0
+        ]
+      },
+      {
+        "text": "INSULATED",
+        "confidence": 0.9564455032348633,
+        "bbox": [
+          218.0,
+          863.0,
+          381.0,
+          889.0
+        ]
+      },
+      {
+        "text": "REPRESENTATION",
+        "confidence": 0.7250702798366546,
+        "bbox": [
+          483.0,
+          863.0,
+          708.0,
+          887.0
+        ]
+      },
+      {
+        "text": "AND HEATED",
+        "confidence": 0.9828304400046667,
+        "bbox": [
+          1558.0,
+          884.0,
+          1744.0,
+          910.0
+        ]
+      },
+      {
+        "text": "REFRICERATED.",
+        "confidence": 0.9658309817314148,
+        "bbox": [
+          840.0,
+          892.0,
+          1063.0,
+          917.0
+        ]
+      },
+      {
+        "text": "CERTIFICATE ATP SERTIFIKATAS",
+        "confidence": 0.9956214447816213,
+        "bbox": [
+          719.0,
+          993.0,
+          1758.0,
+          1084.0
+        ]
+      },
+      {
+        "text": "išduotas pagal Susitarimą dėl greitai gendančių maisto produktų tarptautinio gabenimo ir kitokiam gabenimui naudojamų specialių",
+        "confidence": 0.9997689132542573,
+        "bbox": [
+          556.0,
+          1082.0,
+          2265.0,
+          1137.0
+        ]
+      },
+      {
+        "text": "transporto priemonių (ATP)",
+        "confidence": 0.9995425811835698,
+        "bbox": [
+          1220.0,
+          1129.0,
+          1592.0,
+          1165.0
+        ]
+      },
+      {
+        "text": "issued pursuant to the Agreement on the international Carriage of Perishable Foodstuffs and on the Special",
+        "confidence": 0.999940429020811,
+        "bbox": [
+          888.0,
+          1159.0,
+          1934.0,
+          1197.0
+        ]
+      },
+      {
+        "text": "Equipment be used for such Carriage (ATR)",
+        "confidence": 0.9957606224126594,
+        "bbox": [
+          1191.0,
+          1196.0,
+          1628.0,
+          1221.0
+        ]
+      },
+      {
+        "text": "Lietuvos transporto saugos administracija, Vilnius, Lithuania",
+        "confidence": 0.9995036929372757,
+        "bbox": [
+          1060.0,
+          1236.0,
+          2011.0,
+          1273.0
+        ]
+      },
+      {
+        "text": "1. Sertifikatą išduodanti įstaiga / Issuing authority",
+        "confidence": 0.981427876515822,
+        "bbox": [
+          317.0,
+          1250.0,
+          918.0,
+          1279.0
+        ]
+      },
+      {
+        "text": "kėbulas / body",
+        "confidence": 0.9878964573144913,
+        "bbox": [
+          838.0,
+          1283.0,
+          1080.0,
+          1319.0
+        ]
+      },
+      {
+        "text": "2. Transporto priemone / Equipment",
+        "confidence": 0.9925469309091568,
+        "bbox": [
+          315.0,
+          1295.0,
+          761.0,
+          1325.0
+        ]
+      },
+      {
+        "text": "Transporto priemonės identifikavimo numeris / Vehicle identification number WSM000005TB016669",
+        "confidence": 0.9936222139157747,
+        "bbox": [
+          1126.0,
+          1323.0,
+          2415.0,
+          1364.0
+        ]
+      },
+      {
+        "text": "3. Valstybinio numerio ženklai / Registration number",
+        "confidence": 0.9905034071869321,
+        "bbox": [
+          317.0,
+          1337.0,
+          952.0,
+          1372.0
+        ]
+      },
+      {
+        "text": "SCHMITZ CARGOBULL BALTIC, UAB",
+        "confidence": 0.9909770469511708,
+        "bbox": [
+          781.0,
+          1376.0,
+          1367.0,
+          1413.0
+        ]
+      },
+      {
+        "text": "Išduotas (kieno) / alloted by",
+        "confidence": 0.9955415321934608,
+        "bbox": [
+          373.0,
+          1386.0,
+          722.0,
+          1415.0
+        ]
+      },
+      {
+        "text": "Izoliuoto kėbulo: markė, modelis, serijos numeris, mėnuo ir pagaminimo metai / Isulated box: mark, model, serial number, month and year of manufacture",
+        "confidence": 0.9961916353357466,
+        "bbox": [
+          374.0,
+          1415.0,
+          2153.0,
+          1464.0
+        ]
+      },
+      {
+        "text": "SCHMITZ Cargobull, SKO 24/L - FP60 COOL V7 FD, WSM000005TB016669, 2026/01",
+        "confidence": 0.9961784108479818,
+        "bbox": [
+          508.0,
+          1468.0,
+          1786.0,
+          1514.0
+        ]
+      },
+      {
+        "text": "4. Savininkas arba valdytojas / Owner or operated by 147290255 SCHMITZ CARGOBULL BALTIC, UAB",
+        "confidence": 0.9950038765339141,
+        "bbox": [
+          317.0,
+          1520.0,
+          1740.0,
+          1560.0
+        ]
+      },
+      {
+        "text": "5. Pateikęs asmuo / Submitted by SCHMITZ CARGOBULL BALTIC, UAB",
+        "confidence": 0.9803882576525211,
+        "bbox": [
+          317.0,
+          1565.0,
+          1356.0,
+          1606.0
+        ]
+      },
+      {
+        "text": "6. Yra patvirtinta kaip / Is approved as IR",
+        "confidence": 0.9954288800557455,
+        "bbox": [
+          317.0,
+          1616.0,
+          828.0,
+          1650.0
+        ]
+      },
+      {
+        "text": "6.1. Su vienu ar daugiau šiluminių įrenginių, kuris (-rie) yra / With one or more thermal appliances which is (are):",
+        "confidence": 0.9980249122037725,
+        "bbox": [
+          373.0,
+          1656.0,
+          1690.0,
+          1695.0
+        ]
+      },
+      {
+        "text": "-6.1.1. autonominiai / independent",
+        "confidence": 0.9734248022238413,
+        "bbox": [
+          419.0,
+          1708.0,
+          858.0,
+          1737.0
+        ]
+      },
+      {
+        "text": "-6.1.2. neautonominiai / not independent",
+        "confidence": 0.9813904889992305,
+        "bbox": [
+          425.0,
+          1754.0,
+          918.0,
+          1782.0
+        ]
+      },
+      {
+        "text": "6.1.3. nuimami / removable",
+        "confidence": 0.984752499631473,
+        "bbox": [
+          429.0,
+          1799.0,
+          771.0,
+          1826.0
+        ]
+      },
+      {
+        "text": "6.1.4. nenuimami / not removable",
+        "confidence": 0.9797030336716596,
+        "bbox": [
+          408.0,
+          1845.0,
+          856.0,
+          1872.0
+        ]
+      },
+      {
+        "text": "7. Kuo remiantis sertifikatas išduotas / Basis of issue of certificate",
+        "confidence": 0.9947422511047788,
+        "bbox": [
+          317.0,
+          1888.0,
+          1098.0,
+          1915.0
+        ]
+      },
+      {
+        "text": "7.1. Sis sertifikatas išduotas, remiantis / This certificate is issued on the basis of:",
+        "confidence": 0.9905684275573559,
+        "bbox": [
+          375.0,
+          1933.0,
+          1296.0,
+          1963.0
+        ]
+      },
+      {
+        "text": "7.1.1. transporto priemonés patikrinimais / tests of the equipment",
+        "confidence": 0.9796927742221776,
+        "bbox": [
+          435.0,
+          1977.0,
+          1224.0,
+          2010.0
+        ]
+      },
+      {
+        "text": "7.1.2. transporto priemonés atitiktimi nustatytam pavyzdžiui / conformity with a reference item of equipment",
+        "confidence": 0.9907162189483643,
+        "bbox": [
+          432.0,
+          2015.0,
+          1707.0,
+          2057.0
+        ]
+      },
+      {
+        "text": "7.1.3. periodine kontrole/ a periodic inspection",
+        "confidence": 0.9860532236099243,
+        "bbox": [
+          435.0,
+          2068.0,
+          1009.0,
+          2098.0
+        ]
+      },
+      {
+        "text": "7.2. Nurodykite / Specify:",
+        "confidence": 0.9825977257319859,
+        "bbox": [
+          375.0,
+          2116.0,
+          697.0,
+          2145.0
+        ]
+      },
+      {
+        "text": "7.2.1. bandymo stotį / the testing station UAB MAŠINŲ BANDYMO STOTIS",
+        "confidence": 0.9912189773150852,
+        "bbox": [
+          435.0,
+          2158.0,
+          1444.0,
+          2190.0
+        ]
+      },
+      {
+        "text": "7.2.2. patikrinimo pobūdį / the nature of the tests izoterminės savybės / insulating capacity",
+        "confidence": 0.9927845383945264,
+        "bbox": [
+          433.0,
+          2221.0,
+          1587.0,
+          2250.0
+        ]
+      },
+      {
+        "text": "7.2.3. ataskaitos (-ų) numerį (-ius) / the number(s) of the report(s)",
+        "confidence": 0.9820594237723821,
+        "bbox": [
+          433.0,
+          2281.0,
+          1203.0,
+          2313.0
+        ]
+      },
+      {
+        "text": "159-2023, 2023-11-28",
+        "confidence": 0.9915271543321156,
+        "bbox": [
+          1236.0,
+          2283.0,
+          1570.0,
+          2313.0
+        ]
+      },
+      {
+        "text": "7.2.4. K koeficienta / the K coefficient",
+        "confidence": 0.9911879045622689,
+        "bbox": [
+          435.0,
+          2327.0,
+          899.0,
+          2356.0
+        ]
+      },
+      {
+        "text": "0,361 W/m2K",
+        "confidence": 0.8877112498650184,
+        "bbox": [
+          941.0,
+          2330.0,
+          1151.0,
+          2358.0
+        ]
+      },
+      {
+        "text": "7.2.5. naudingą šaldymo galią, esant išorinei temperatūrai 30 °C ir vidaus temperatūrai / the effective refrigerating capacity at an outside temperature of 30 °C and an inside",
+        "confidence": 0.9942592109664011,
+        "bbox": [
+          432.0,
+          2352.0,
+          2403.0,
+          2411.0
+        ]
+      },
+      {
+        "text": "temperature",
+        "confidence": 0.9913733651240667,
+        "bbox": [
+          435.0,
+          2412.0,
+          559.0,
+          2432.0
+        ]
+      },
+      {
+        "text": "Garintuvas 3 /",
+        "confidence": 0.9852299019694328,
+        "bbox": [
+          1847.0,
+          2437.0,
+          2035.0,
+          2465.0
+        ]
+      },
+      {
+        "text": "Garintuvas 2/",
+        "confidence": 0.9777209719022115,
+        "bbox": [
+          1465.0,
+          2440.0,
+          1655.0,
+          2467.0
+        ]
+      },
+      {
+        "text": "Garintuvas 1/",
+        "confidence": 0.9871640960375468,
+        "bbox": [
+          1081.0,
+          2445.0,
+          1263.0,
+          2471.0
+        ]
+      },
+      {
+        "text": "Minimali šaldymo galia /",
+        "confidence": 0.997805464726228,
+        "bbox": [
+          623.0,
+          2446.0,
+          957.0,
+          2476.0
+        ]
+      },
+      {
+        "text": "Evaporator 3",
+        "confidence": 0.963495922940118,
+        "bbox": [
+          1876.0,
+          2470.0,
+          2008.0,
+          2496.0
+        ]
+      },
+      {
+        "text": "Evaporator 2",
+        "confidence": 0.9696868870939527,
+        "bbox": [
+          1492.0,
+          2473.0,
+          1628.0,
+          2499.0
+        ]
+      },
+      {
+        "text": "Evaporator 1",
+        "confidence": 0.9649226793221065,
+        "bbox": [
+          1108.0,
+          2477.0,
+          1240.0,
+          2502.0
+        ]
+      },
+      {
+        "text": "Nominal capacity",
+        "confidence": 0.984629342953364,
+        "bbox": [
+          697.0,
+          2480.0,
+          879.0,
+          2506.0
+        ]
+      },
+      {
+        "text": "7.3. Angų ir specialių įrenginių skaičius / Number of openings and special equipment:",
+        "confidence": 0.9959331408314321,
+        "bbox": [
+          375.0,
+          2675.0,
+          1360.0,
+          2711.0
+        ]
+      },
+      {
+        "text": "Soniniy dury / side door(s)",
+        "confidence": 0.9675799382144007,
+        "bbox": [
+          2043.0,
+          2711.0,
+          2355.0,
+          2740.0
+        ]
+      },
+      {
+        "text": "galinių durų / rear doors",
+        "confidence": 0.994579244543005,
+        "bbox": [
+          951.0,
+          2721.0,
+          1242.0,
+          2750.0
+        ]
+      },
+      {
+        "text": "7.3.1. dury skaičius / number of doors",
+        "confidence": 0.9906246587634087,
+        "bbox": [
+          435.0,
+          2723.0,
+          887.0,
+          2752.0
+        ]
+      },
+      {
+        "text": "7.3.2. ventiliacijos angų skaičius / number of vents",
+        "confidence": 0.9966476592752669,
+        "bbox": [
+          435.0,
+          2768.0,
+          1056.0,
+          2800.0
+        ]
+      },
+      {
+        "text": "7.3.3. mėsos sukabinimo įranga / hanging meat equipment",
+        "confidence": 0.9970667707292658,
+        "bbox": [
+          435.0,
+          2812.0,
+          1125.0,
+          2846.0
+        ]
+      },
+      {
+        "text": "7.4. Kita / Others Roller shooter \"Siebau Cargo-Tor 60\"",
+        "confidence": 0.9898824618573774,
+        "bbox": [
+          375.0,
+          2858.0,
+          1201.0,
+          2888.0
+        ]
+      },
+      {
+        "text": "8. Sertifikatas galioja iki / This certificate is valid until 01/2032",
+        "confidence": 0.996537984257013,
+        "bbox": [
+          317.0,
+          2901.0,
+          1113.0,
+          2938.0
+        ]
+      },
+      {
+        "text": "8.1. Jei / Provided that",
+        "confidence": 0.9956519970527062,
+        "bbox": [
+          375.0,
+          2950.0,
+          638.0,
+          2979.0
+        ]
+      },
+      {
+        "text": "8.1.1. izoliacinis kėbulas ir šiluminis įrenginys, kai taikytina, yra techniškai tvarkingas (-i) / the insulated body and where applicable, the thermal appliance is maintained in",
+        "confidence": 0.7349260787169138,
+        "bbox": [
+          434.0,
+          2971.0,
+          2425.0,
+          3019.0
+        ]
+      },
+      {
+        "text": "good condition",
+        "confidence": 0.9946444928646088,
+        "bbox": [
+          433.0,
+          3022.0,
+          592.0,
+          3046.0
+        ]
+      },
+      {
+        "text": "KLIENTŲ",
+        "confidence": 0.752546913921833,
+        "bbox": [
+          1880.0,
+          3036.0,
+          2043.0,
+          3071.0
+        ]
+      },
+      {
+        "text": "8.1.2. Siluminiuose prietaisuose esminių pakeitimų nėra / no material alteration is made to the thermal appliance.",
+        "confidence": 0.9956746738532494,
+        "bbox": [
+          432.0,
+          3043.0,
+          1730.0,
+          3083.0
+        ]
+      },
+      {
+        "text": "TARNAVIMO",
+        "confidence": 0.97547367811203,
+        "bbox": [
+          1892.0,
+          3076.0,
+          2086.0,
+          3105.0
+        ]
+      },
+      {
+        "text": "9. Išduota / Done by",
+        "confidence": 0.9887694120407104,
+        "bbox": [
+          317.0,
+          3090.0,
+          565.0,
+          3118.0
+        ]
+      },
+      {
+        "text": "Kompetentinga istaiga The competent authority ES",
+        "confidence": 0.9070084527134895,
+        "bbox": [
+          1459.0,
+          3114.0,
+          2074.0,
+          3147.0
+        ]
+      },
+      {
+        "text": "Lietuvos transporto saugos administracija",
+        "confidence": 0.9978265540544377,
+        "bbox": [
+          749.0,
+          3121.0,
+          1349.0,
+          3153.0
+        ]
+      },
+      {
+        "text": "Lietuvos transporto/saugos administracija / NTAS",
+        "confidence": 0.9826605236530304,
+        "bbox": [
+          1464.0,
+          3148.0,
+          2118.0,
+          3187.0
+        ]
+      },
+      {
+        "text": "Švitrigailos g. 42, LT-03209 Vilnius",
+        "confidence": 0.9946266648016477,
+        "bbox": [
+          780.0,
+          3157.0,
+          1271.0,
+          3189.0
+        ]
+      },
+      {
+        "text": "Lithuanian Transport Safety Administration",
+        "confidence": 0.9949510192329233,
+        "bbox": [
+          1525.0,
+          3191.0,
+          1956.0,
+          3220.0
+        ]
+      },
+      {
+        "text": "Tel. +370 5 278 5601, faks: +370 5 213 2270",
+        "confidence": 0.9977491127120124,
+        "bbox": [
+          748.0,
+          3192.0,
+          1358.0,
+          3227.0
+        ]
+      },
+      {
+        "text": "Atsakingas asmuo už ATP / R sponsible for the ATP",
+        "confidence": 0.9844890190105812,
+        "bbox": [
+          1440.0,
+          3224.0,
+          2054.0,
+          3259.0
+        ]
+      },
+      {
+        "text": "Santa Rogačiovienė",
+        "confidence": 0.9905828237533569,
+        "bbox": [
+          1539.0,
+          3261.0,
+          1862.0,
+          3297.0
+        ]
+      },
+      {
+        "text": "039557026-01-07",
+        "confidence": 0.9212062060832977,
+        "bbox": [
+          352.0,
+          3286.0,
+          775.0,
+          3346.0
+        ]
+      },
+      {
+        "text": "Nr.",
+        "confidence": 0.9528603076934814,
+        "bbox": [
+          233.0,
+          3301.0,
+          330.0,
+          3343.0
+        ]
+      },
+      {
+        "text": "2021 UAB „LODVILA“ 00978-A3 (vardas, pavardė, parašas / Officer name signatūre) SAU",
+        "confidence": 0.971471109460382,
+        "bbox": [
+          1078.0,
+          3297.0,
+          2026.0,
+          3374.0
+        ]
+      }
+    ]
+  }
+]
