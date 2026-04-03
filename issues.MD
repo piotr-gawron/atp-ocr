@@ -1,4 +1,3 @@
-* TUV36-37300817 - last testing station contains two lines (one was omitted)
-* TUV36-37300849 - second testing station contains two lines (one was omitted)
-* TUV36-37300854 - second testing station contains two lines (one was omitted)
-* TUV36-37300845 - second testing station contains two lines (one was omitted)
+* what to do with missing pages in DNV: GL-20 1992 5676
+* where is refrigeration unit model/serial number?
+* 

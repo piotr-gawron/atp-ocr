@@ -21,7 +21,7 @@ class GetTuvRefrigerationUnitFromTextEntriesQuery:
             for temperature in range(10, -41, -5):
                 temp_str = str(temperature) + '°C'
                 label_temperature = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, temp_str)
-                if label_temperature is not None and label_temperature.text == temp_str:
+                if label_temperature is not None and label_temperature.text.replace(" ", "") == temp_str.replace(" ", ""):
                     power_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_temperature)
                     power_entries.append(PowerEntry(temperature=temp_str, power=power_entry.text))
 

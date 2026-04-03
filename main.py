@@ -18,10 +18,10 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         pdf_path = sys.argv[1]
     else:
-        pdf_path = "/home/gawi/Downloads/atp/tuv/0TV050212-37300817.pdf"
+        pdf_path = "/home/gawi/Downloads/atp/dnv/2SV022961.pdf"
 
     print(f"Path: {pdf_path}')")
     page_entries = GetPageEntriesForPdfFileQuery.execute(pdf_path)
     certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
-    # print(json.dumps(page_entries, cls=CustomEncoder, ensure_ascii=False, indent=2))
+    print(json.dumps(page_entries, cls=CustomEncoder, ensure_ascii=False, indent=2))
     print(json.dumps(certificate, cls=CustomEncoder, ensure_ascii=False, indent=2))

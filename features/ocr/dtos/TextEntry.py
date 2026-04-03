@@ -7,3 +7,11 @@ class TextEntry:
         self.text = NormalizeSuryaTextQuery.execute(text)
         self.confidence = confidence
         self.bbox = bbox
+
+    def to_dict(self) -> dict:
+        return {
+            "original_text": self.original_text,
+            "text": self.text,
+            "confidence": self.confidence,
+            "bbox": self.bbox
+        }
