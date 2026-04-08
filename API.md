@@ -51,8 +51,8 @@ curl -X POST http://localhost:8000/ocr/api/certificate \
   "issuing_authority": "string",
   "class": "string",
   "k_coefficient": "string",
-  "valid_until": "string",
-  "date": "string",
+  "valid_until": "string",  // format: MM.YYYY
+  "date": "string",         // format: DD.MM.YYYY
   "document_type": "TUV" | "DNV" | "LT" | "KRA",
   "tests": [
     {

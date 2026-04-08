@@ -23,8 +23,8 @@ class Certificate:
             clazz: str = "",
             tests: list[CertificateTest] = None,
             k_coefficient: str = "",
-            valid_until: str = "",
-            date: str = "",
+            valid_until: str = "",  # string in format MM.YYYY
+            date: str = "",  # string in format DD.MM.YYYY
             refrigeration_unit: RefrigerationUnit = None,
     ):
         self.number = number
