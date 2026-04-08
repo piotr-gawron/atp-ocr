@@ -26,11 +26,13 @@ class Certificate:
             valid_until: str = "",  # string in format MM.YYYY
             date: str = "",  # string in format DD.MM.YYYY
             refrigeration_unit: RefrigerationUnit = None,
+            insulated_box_production_date: str = "",  # string in format MM.YYYY
     ):
         self.number = number
         self.vin = vin
         self.assigned_by = assigned_by
         self.insulated_box = insulated_box
+        self.insulated_box_production_date = insulated_box_production_date
         self.issuing_authority = issuing_authority
         self.clazz = clazz
         self.k_coefficient = k_coefficient
@@ -49,6 +51,7 @@ class Certificate:
             "vin": self.vin,
             "assigned_by": self.assigned_by,
             "insulated_box": self.insulated_box,
+            "insulated_box_production_date": self.insulated_box_production_date,
             "issuing_authority": self.issuing_authority,
             "class": self.clazz,
             "tests": [test.to_dict() for test in self.tests],

@@ -48,6 +48,7 @@ curl -X POST http://localhost:8000/ocr/api/certificate \
   "vin": "string",
   "assigned_by": "string",
   "insulated_box": "string",
+  "insulated_box_production_date": "string",  // format: MM.YYYY
   "issuing_authority": "string",
   "class": "string",
   "k_coefficient": "string",

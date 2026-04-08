@@ -4,6 +4,7 @@ from features.dnv_parser.queries.GetDnvCertificateNumberFromTextEntriesQuery imp
 from features.dnv_parser.queries.GetDnvClazzFromTextEntriesQuery import GetDnvClazzFromTextEntriesQuery
 from features.dnv_parser.queries.GetDnvDateFromTextEntriesQuery import GetDnvDateFromTextEntriesQuery
 from features.dnv_parser.queries.GetDnvInsulatedBoxFromTextEntriesQuery import GetDnvInsulatedBoxFromTextEntriesQuery
+from features.dnv_parser.queries.GetDnvInsulatedBoxProductionDateFromTextEntriesQuery import GetDnvInsulatedBoxProductionDateFromTextEntriesQuery
 from features.dnv_parser.queries.GetDnvIssuingAuthorityFromTextEntriesQuery import GetDnvIssuingAuthorityFromTextEntriesQuery
 from features.dnv_parser.queries.GetDnvKCoefficientFromTextEntriesQuery import GetDnvKCoefficientFromTextEntriesQuery
 from features.dnv_parser.queries.GetDnvRefrigerationUnitFromTextEntriesQuery import GetDnvRefrigerationUnitFromTextEntriesQuery
@@ -38,6 +39,7 @@ class GetDnvCertificateFromPageEntriesQuery:
         clazz = GetDnvClazzFromTextEntriesQuery.execute(pages[0].page_entries)
         assigned_by = GetDnvAssignedByFromTextEntriesQuery.execute(pages[0].page_entries)
         insulated_box = GetDnvInsulatedBoxFromTextEntriesQuery.execute(pages[0].page_entries)
+        insulated_box_production_date = GetDnvInsulatedBoxProductionDateFromTextEntriesQuery.execute(pages[0].page_entries)
         k_coefficient = GetDnvKCoefficientFromTextEntriesQuery.execute(pages[0].page_entries)
         valid_until = GetDnvValidUntilFromTextEntriesQuery.execute(pages[0].page_entries)
         date = GetDnvDateFromTextEntriesQuery.execute(pages[0].page_entries)
@@ -49,6 +51,7 @@ class GetDnvCertificateFromPageEntriesQuery:
                            clazz=clazz,
                            assigned_by=assigned_by,
                            insulated_box=insulated_box,
+                           insulated_box_production_date=insulated_box_production_date,
                            tests=tests,
                            k_coefficient=k_coefficient,
                            valid_until=valid_until,

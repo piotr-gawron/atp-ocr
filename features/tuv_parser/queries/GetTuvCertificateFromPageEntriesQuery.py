@@ -4,6 +4,7 @@ from features.tuv_parser.queries.GetTuvCertificateNumberFromTextEntriesQuery imp
 from features.tuv_parser.queries.GetTuvClazzFromTextEntriesQuery import GetTuvClazzFromTextEntriesQuery
 from features.tuv_parser.queries.GetTuvDateFromTextEntriesQuery import GetTuvDateFromTextEntriesQuery
 from features.tuv_parser.queries.GetTuvInsulatedBoxFromTextEntriesQuery import GetTuvInsulatedBoxFromTextEntriesQuery
+from features.tuv_parser.queries.GetTuvInsulatedBoxProductionDateFromTextEntriesQuery import GetTuvInsulatedBoxProductionDateFromTextEntriesQuery
 from features.tuv_parser.queries.GetTuvIssuingAuthorityFromTextEntriesQuery import GetTuvIssuingAuthorityFromTextEntriesQuery
 from features.tuv_parser.queries.GetTuvKCoefficientFromTextEntriesQuery import GetTuvKCoefficientFromTextEntriesQuery
 from features.tuv_parser.queries.GetTuvRefrigerationUnitFromTextEntriesQuery import GetTuvRefrigerationUnitFromTextEntriesQuery
@@ -31,6 +32,7 @@ class GetTuvCertificateFromPageEntriesQuery:
         clazz = GetTuvClazzFromTextEntriesQuery.execute(page.page_entries)
         assigned_by = GetTuvAssignedByFromTextEntriesQuery.execute(page.page_entries)
         insulated_box = GetTuvInsulatedBoxFromTextEntriesQuery.execute(page.page_entries)
+        insulated_box_production_date = GetTuvInsulatedBoxProductionDateFromTextEntriesQuery.execute(page.page_entries)
         k_coefficient = GetTuvKCoefficientFromTextEntriesQuery.execute(page.page_entries)
         valid_until = GetTuvValidUntilFromTextEntriesQuery.execute(page.page_entries)
         date = GetTuvDateFromTextEntriesQuery.execute(page.page_entries)
@@ -42,6 +44,7 @@ class GetTuvCertificateFromPageEntriesQuery:
                            clazz=clazz,
                            assigned_by=assigned_by,
                            insulated_box=insulated_box,
+                           insulated_box_production_date=insulated_box_production_date,
                            tests=tests,
                            k_coefficient=k_coefficient,
                            valid_until=valid_until,
