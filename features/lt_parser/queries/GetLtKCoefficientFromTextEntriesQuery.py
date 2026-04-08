@@ -1,3 +1,4 @@
+from features.atp_parser.queries.ParseKCoefficientFromTextQuery import ParseKCoefficientFromTextQuery
 from features.ocr.dtos.TextEntry import TextEntry
 from features.ocr.queries.GetBestMatchingTextEntryFromEntriesQuery import GetBestMatchingTextEntryFromEntriesQuery
 from features.ocr.queries.GetTextEntryToTheRightOfQuery import GetTextEntryToTheRightOfQuery
@@ -10,8 +11,4 @@ class GetLtKCoefficientFromTextEntriesQuery:
         text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
         if text_entry is None:
             return None
-        coefficient = text_entry.text
-        if ' ' in coefficient:
-            coefficient = coefficient.split(' ')[0].strip()
-        coefficient = coefficient.replace(',', '.')
-        return coefficient
+        return ParseKCoefficientFromTextQuery.execute(text_entry.text)
