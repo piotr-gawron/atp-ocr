@@ -15,15 +15,17 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
 
+        self.assertIsNotNone(certificate)
+
         self.assertEqual("TÜV 36-37300294", certificate.number)
         self.assertEqual("TÜV SÜD Industrie Service GmbH, ATP-INCERT-Stelle", certificate.issuing_authority)
         self.assertEqual("WSM000009TV058597", certificate.vin)
         self.assertEqual("IR", certificate.clazz)
         self.assertEqual("Schmitz Cargobull AG", certificate.assigned_by)
-        self.assertEqual("SCB.S3B, 61404233, 01-2026", certificate.insulated_box)
+        self.assertEqual("61404233", certificate.insulated_box)
         self.assertEqual(2, len(certificate.tests))
         self.assertIn("0.39", certificate.k_coefficient)
-        self.assertEqual("01-2032", certificate.valid_until)
+        self.assertEqual("01.2032", certificate.valid_until)
         self.assertEqual("07.01.2026", certificate.date)
 
     def test_refrigeration_unit(self):

@@ -10,4 +10,11 @@ class GetTuvInsulatedBoxFromTextEntriesQuery:
         text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
         if text_entry is None:
             return None
-        return text_entry.text
+
+        result = text_entry.text
+        if "," in result:
+            parts = result.split(",")
+            if len(parts) >= 2:
+                result = parts[1].strip()
+
+        return result
