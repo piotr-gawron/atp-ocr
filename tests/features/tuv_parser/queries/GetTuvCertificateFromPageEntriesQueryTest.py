@@ -28,6 +28,18 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("01.2032", certificate.valid_until)
         self.assertEqual("07.01.2026", certificate.date)
 
+    def test_vin_in_separate_text(self):
+        with open('test-data/TUV36-37300847.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
+
+        self.assertIsNotNone(certificate)
+
+        self.assertEqual("WSM000007TV068352", certificate.vin)
+
     def test_refrigeration_unit(self):
         with open('test-data/TUV36-37300817.json', 'r', encoding='utf-8') as f:
             data = json.load(f)
