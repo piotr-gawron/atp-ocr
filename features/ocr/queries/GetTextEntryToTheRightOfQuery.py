@@ -8,7 +8,7 @@ class GetTextEntryToTheRightOfQuery:
         result_cover = 0
 
         original_entry_min_y = original_entry.bbox[1]
-        original_entry_max_x = original_entry.bbox[2]
+        original_entry_max_x = (original_entry.bbox[0] + original_entry.bbox[2]) / 2
         original_entry_max_y = original_entry.bbox[3]
         for page_entry in page_entries:
             page_entry_min_x = page_entry.bbox[0]

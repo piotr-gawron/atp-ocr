@@ -50,6 +50,7 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
 
         self.assertIsNotNone(certificate)
         self.assertIsNone(certificate.refrigeration_unit)
+        self.assertEqual("WSM00000XTV060648", certificate.vin)
 
     def test_refrigeration_unit(self):
         with open('test-data/TUV36-37300817.json', 'r', encoding='utf-8') as f:
