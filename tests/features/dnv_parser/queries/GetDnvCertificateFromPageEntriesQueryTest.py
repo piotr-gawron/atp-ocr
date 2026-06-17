@@ -82,3 +82,23 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
             for page in data
         ]
         return page_entries
+
+    def test_get_3_pages_cert(self):
+        with open('test-data/GL-23 2154 562.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetDnvCertificateFromPageEntriesQuery.execute(page_entries)
+
+        self.assertEqual("GL-23 2154 562", certificate.number)
+        self.assertEqual("DNV SE, ATP-Certification, Brooktorkai 18, 20457 Hamburg /D", certificate.issuing_authority)
+        self.assertEqual("WSM000003TV081910", certificate.vin)
+        self.assertEqual("FRC", certificate.clazz)
+        self.assertEqual("Schmitz Cargobull AG /D", certificate.assigned_by)
+        self.assertEqual("61436753, SCB, SKO 24/L - 13.4 FP 65, 05/2026", certificate.insulated_box)
+        self.assertEqual(1, len(certificate.tests))
+        self.assertIn("0.37", certificate.k_coefficient)
+        self.assertEqual("05/2032", certificate.valid_until)
+        self.assertEqual("2026-05-08", certificate.date)
+        self.assertIsNotNone(certificate.refrigeration_unit)

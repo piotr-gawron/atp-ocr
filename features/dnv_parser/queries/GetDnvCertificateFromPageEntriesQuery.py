@@ -18,7 +18,7 @@ from features.ocr.dtos.PageEntry import PageEntry
 class GetDnvCertificateFromPageEntriesQuery:
     @staticmethod
     def execute(pages: list[PageEntry]) -> Certificate | None:
-        if len(pages) != 2:
+        if len(pages) != 2 and len(pages) != 3:
             return None
 
         page_entries = pages[0].page_entries
