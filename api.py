@@ -3,6 +3,7 @@ import logging
 import os
 import tempfile
 
+import fitz
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -49,12 +50,16 @@ async def parse_certificate(
         tmp.write(await file.read())
         tmp_path = tmp.name
     try:
+        app_logger.info(f"Parsing started for {tmp_path}")
+        with fitz.open(tmp_path) as doc:
+            page_count = doc.page_count
+        if page_count > 3:
+            app_logger.warning("POST /ocr/api/certificate - File contains too many pages")
+            raise HTTPException(status_code=400, detail="File contains too many pages: " + str(page_count))
+
         app_logger.info(f"OCR started for {tmp_path}")
         page_entries = GetPageEntriesForPdfFileQuery.execute(tmp_path)
         app_logger.info(f"OCR complete: {len(page_entries)} page(s)")
-        if len(page_entries) > 3:
-            app_logger.warning("POST /ocr/api/certificate - File contains too many pages")
-            raise HTTPException(status_code=400, detail="File contains too many pages: " + str(len(page_entries)))
 
         certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
         app_logger.info(f"Parsing complete: certificate={'found' if certificate else 'not found'}")
