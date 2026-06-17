@@ -28,6 +28,7 @@ class GetLtCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("UAB MAŠINŲ BANDYMO STOTIS", certificate.tests[0].testing_station)
         self.assertEqual("159-2023, 2023-11-28", certificate.tests[0].report_number)
         self.assertIsNone(certificate.refrigeration_unit)
+        self.assertEqual("2026-01-07", certificate.date)
 
     def test_not_lt_to_return_none(self):
         with open('test-data/empty.json', 'r', encoding='utf-8') as f:
