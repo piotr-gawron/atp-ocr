@@ -102,3 +102,23 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("05/2032", certificate.valid_until)
         self.assertEqual("2026-05-08", certificate.date)
         self.assertIsNotNone(certificate.refrigeration_unit)
+
+    def test_get_DNV_GL_station(self):
+        with open('test-data/GL-17 1864 9000.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetDnvCertificateFromPageEntriesQuery.execute(page_entries)
+
+        self.assertEqual("GL-17 1864 9000", certificate.number)
+        self.assertEqual("DNV GL SE, ATP-Certification, Brooktorkai 18, 20457 Hamburg /D", certificate.issuing_authority)
+        self.assertEqual("WSM0000005310262", certificate.vin)
+        self.assertEqual("IR", certificate.clazz)
+        self.assertEqual("Schmitz Cargobull AG /D", certificate.assigned_by)
+        self.assertEqual("5310262, SCB, SKO 24/L - 13.4 FP 65, 03/2023", certificate.insulated_box)
+        self.assertEqual(1, len(certificate.tests))
+        self.assertIn("0.345", certificate.k_coefficient)
+        self.assertEqual("03/2029", certificate.valid_until)
+        self.assertEqual("2023-03-29", certificate.date)
+        self.assertIsNone(certificate.refrigeration_unit)

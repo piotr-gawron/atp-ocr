@@ -9,4 +9,10 @@ class IsDnvCertificateDataPresentQuery:
         entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'DNV SE ATP-Certification')
         if entry is not None and GetLevenshteinDistanceQuery.execute(entry.text, 'DNV SE ATP-Certification') < 6:
             return True
+        entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'DNV GL SE ATP-Certification')
+        if entry is not None and GetLevenshteinDistanceQuery.execute(entry.text, 'DNV GL SE ATP-Certification') < 6:
+            return True
+        entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'E-Mail: atp@dnv.com, www.atp-pruefstelle.de')
+        if entry is not None and GetLevenshteinDistanceQuery.execute(entry.text, 'E-Mail: atp@dnv.com, www.atp-pruefstelle.de') < 6:
+            return True
         return False
