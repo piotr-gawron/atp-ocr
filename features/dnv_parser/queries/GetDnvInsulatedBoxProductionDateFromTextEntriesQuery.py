@@ -7,7 +7,9 @@ class GetDnvInsulatedBoxProductionDateFromTextEntriesQuery:
     @staticmethod
     def execute(page_entries: list[TextEntry]) -> str | None:
         label_entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'Unterscheidungsnummer, Marke, Modell, Baujahr')
-        text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
-        if text_entry is None:
-            return None
-        return text_entry.text
+        if label_entry is not None:
+            text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
+            if text_entry is None:
+                return None
+            return text_entry.text
+        return None

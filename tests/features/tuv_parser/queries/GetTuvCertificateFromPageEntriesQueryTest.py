@@ -131,3 +131,4 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertIn("0.39", certificate.k_coefficient)
         self.assertEqual("03.2031", certificate.valid_until)
         self.assertEqual("10.03.2025", certificate.date)
+        self.assertEqual("03.2025", certificate.insulated_box_production_date)
