@@ -14,8 +14,7 @@ class GetTextEntriesToTheBottomOfQuery:
             page_entry_min_x = page_entry.bbox[0]
             page_entry_min_y = page_entry.bbox[1]
             page_entry_max_x = page_entry.bbox[2]
-
-            if page_entry_min_y > original_entry_min_y and page_entry_min_x < original_entry_max_x and page_entry_max_x > original_entry_min_x:
+            if page_entry_min_y > original_entry_min_y:
                 result.append(page_entry)
 
         return result
