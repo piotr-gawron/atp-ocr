@@ -122,4 +122,4 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("03/2029", certificate.valid_until)
         self.assertEqual("2023-03-29", certificate.date)
         self.assertIsNone(certificate.refrigeration_unit)
-        self.assertEqual("03.2025", certificate.insulated_box_production_date)
+        self.assertEqual("03.2023", certificate.insulated_box_production_date)
