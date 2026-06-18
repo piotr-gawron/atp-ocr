@@ -3,6 +3,7 @@ from features.atp_parser.dtos.RefrigerationUnit import RefrigerationUnit
 from features.ocr.dtos.TextEntry import TextEntry
 from features.ocr.queries.GetBestMatchingPrefixTextEntryFromEntriesQuery import GetBestMatchingPrefixTextEntryFromEntriesQuery
 from features.ocr.queries.GetBestMatchingTextEntryFromEntriesQuery import GetBestMatchingTextEntryFromEntriesQuery
+from features.ocr.queries.GetLevenshteinDistanceQuery import GetLevenshteinDistanceQuery
 from features.ocr.queries.GetTextEntriesToTheBottomOfQuery import GetTextEntriesToTheBottomOfQuery
 from features.ocr.queries.GetTextEntryToTheRightOfQuery import GetTextEntryToTheRightOfQuery
 
@@ -25,7 +26,10 @@ class GetDnvRefrigerationUnitFromTextEntriesQuery:
             text_entries = GetTextEntriesToTheBottomOfQuery.execute(page_entries, number_label)
             text_entry = None
             for entry in text_entries:
-                if entry.text.startswith("7."):
+                if (entry.text.startswith("7.")
+                        or entry.text.startswith("6.")
+                        or GetLevenshteinDistanceQuery.execute(
+                            entry.text, "Grundlage der Ausstellung der Bescheinigung / Basis of issue of certificate.") < 6):
                     break
                 else:
                     text_entry = entry

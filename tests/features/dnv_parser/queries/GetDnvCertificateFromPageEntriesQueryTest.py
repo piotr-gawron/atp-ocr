@@ -6,7 +6,7 @@ from features.ocr.dtos.PageEntry import PageEntry
 from features.ocr.dtos.TextEntry import TextEntry
 
 
-class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
+class GetDnvCertificateFromPageEntriesQueryTest(unittest.TestCase):
     def test_get_number(self):
         with open('test-data/GL-25 2214 710.json', 'r', encoding='utf-8') as f:
             data = json.load(f)
