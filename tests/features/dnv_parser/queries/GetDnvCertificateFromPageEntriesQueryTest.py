@@ -97,11 +97,15 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("FRC", certificate.clazz)
         self.assertEqual("Schmitz Cargobull AG /D", certificate.assigned_by)
         self.assertEqual("61436753", certificate.insulated_box)
-        self.assertEqual(1, len(certificate.tests))
+        self.assertEqual(3, len(certificate.tests))
+        self.assertEqual("GL 232154 CORR1, 2025-03-24", certificate.tests[0].report_number)
+        self.assertEqual("MR145 Rev2, R.V.T.C. /UK, 2020-06-04", certificate.tests[1].report_number)
+        self.assertEqual("1128TS Rev4, TÜV Süd /D, 2022-05-03", certificate.tests[2].report_number)
         self.assertIn("0.37", certificate.k_coefficient)
         self.assertEqual("05/2032", certificate.valid_until)
         self.assertEqual("2026-05-08", certificate.date)
         self.assertIsNotNone(certificate.refrigeration_unit)
+        self.assertEqual("GLW1546345", certificate.refrigeration_unit.serial_number)
 
     def test_get_DNV_GL_station(self):
         with open('test-data/GL-17 1864 9000.json', 'r', encoding='utf-8') as f:
