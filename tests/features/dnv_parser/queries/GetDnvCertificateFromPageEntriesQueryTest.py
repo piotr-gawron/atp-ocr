@@ -148,3 +148,24 @@ class GetDnvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertIsNone(certificate.refrigeration_unit)
         self.assertEqual("05.2026", certificate.insulated_box_production_date)
         self.assertEqual(1, len(certificate.tests))
+
+    def test_get_empty_serial_number(self):
+        with open('test-data/GL-26 2254 111.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetDnvCertificateFromPageEntriesQuery.execute(page_entries)
+
+        self.assertEqual("GL-26 2254 111", certificate.number)
+        self.assertEqual("DNV SE, ATP-Certification, Brooktorkai 18, 20457 Hamburg /D", certificate.issuing_authority)
+        self.assertEqual("WSM000004TV080040", certificate.vin)
+        self.assertEqual("IR", certificate.clazz)
+        self.assertEqual("Schmitz Cargobull AG /D", certificate.assigned_by)
+        self.assertEqual("61434710", certificate.insulated_box)
+        self.assertIn("0.39", certificate.k_coefficient)
+        self.assertEqual("05/2032", certificate.valid_until)
+        self.assertEqual("2026-05-27", certificate.date)
+        self.assertIsNone(certificate.refrigeration_unit)
+        self.assertEqual("05.2026", certificate.insulated_box_production_date)
+        self.assertEqual(1, len(certificate.tests))
