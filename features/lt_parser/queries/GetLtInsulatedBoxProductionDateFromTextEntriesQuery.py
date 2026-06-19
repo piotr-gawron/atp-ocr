@@ -6,8 +6,12 @@ from features.ocr.queries.GetTextEntryToTheBottomOfQuery import GetTextEntryToTh
 class GetLtInsulatedBoxProductionDateFromTextEntriesQuery:
     @staticmethod
     def execute(page_entries: list[TextEntry]) -> str | None:
-        label_entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'Izoliuoto kėbulo: markė, modelis, serijos numeris, mėnuo ir pagaminimo metai / Isulated box: mark, model, serial number, month and year of manufacture')
-        text_entry = GetTextEntryToTheBottomOfQuery.execute(page_entries, label_entry)
-        if text_entry is None:
-            return None
-        return text_entry.text
+        label_entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries,
+                                                                       'Izoliuoto kėbulo: markė, modelis, serijos numeris, mėnuo ir pagaminimo metai / Isulated box: mark, model, serial number, month and year of manufacture')
+        if label_entry is not None:
+            text_entry = GetTextEntryToTheBottomOfQuery.execute(page_entries, label_entry)
+            if text_entry is None:
+                return None
+            date = text_entry.text.split(",")[-1].strip()
+            return date
+        return None
