@@ -8,4 +8,5 @@ class GetDnvDateFromTextEntriesQuery:
         entry = GetBestMatchingPrefixTextEntryFromEntriesQuery.execute(page_entries, "10. Datum/on ")
         if entry is None:
             return None
-        return entry.text.split(" ")[-1].strip()
+        date = entry.text.split(" ")[-1].strip()
+        return date

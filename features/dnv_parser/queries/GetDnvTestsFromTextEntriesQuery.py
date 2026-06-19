@@ -32,7 +32,7 @@ class GetDnvTestsFromTextEntriesQuery:
             text_entries = GetTextEntriesToTheBottomOfQuery.execute(page_entries, number_label)
             text_entry = None
             for entry in text_entries:
-                if entry.text.startswith("1. GL") and text_entry is None:
+                if entry.text.startswith("1. ") and text_entry is None:
                     text_entry = entry
             if text_entry is not None:
                 for report_number in GetDnvTestsFromTextEntriesQuery._split_report_entries(text_entry.text):
