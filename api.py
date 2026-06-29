@@ -1,4 +1,3 @@
-import json
 import logging
 import os
 import tempfile
@@ -12,11 +11,10 @@ import uvicorn
 from fastapi import FastAPI, UploadFile, File, HTTPException, Security
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
-from features.atp_parser.queries.GetCertificateFromPageEntriesQuery import GetCertificateFromPageEntriesQuery
 from features.ocr.queries.GetPageEntriesForPdfFileQuery import GetPageEntriesForPdfFileQuery
-from utils.CustomEncoder import CustomEncoder
 
 API_KEY = os.getenv("API_KEY")
+MAX_PAGES = int(os.getenv("MAX_PAGES", "3"))
 
 os.makedirs("logs", exist_ok=True)
 app_logger = logging.getLogger("app")
@@ -38,44 +36,36 @@ def verify_token(credentials: HTTPAuthorizationCredentials = Security(bearer)):
         raise HTTPException(status_code=401, detail="Invalid or missing API key")
 
 
-@app.post("/ocr/api/certificate")
-async def parse_certificate(
+@app.post("/ocr/pages")
+async def ocr_pages(
         file: UploadFile = File(...),
         credentials: HTTPAuthorizationCredentials = Security(bearer),
 ):
-    app_logger.info("POST /ocr/api/certificate - request received")
+    app_logger.info("POST /ocr/pages - request received")
     verify_token(credentials)
 
     with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
         tmp.write(await file.read())
         tmp_path = tmp.name
     try:
-        app_logger.info(f"Parsing started for {tmp_path}")
         pdf = pdfium.PdfDocument(tmp_path)
         try:
             page_count = len(pdf)
         finally:
             pdf.close()
-        if page_count > 3:
-            app_logger.warning("POST /ocr/api/certificate - File contains too many pages")
-            raise HTTPException(status_code=400, detail="File contains too many pages: " + str(page_count))
+        if page_count > MAX_PAGES:
+            app_logger.warning(f"POST /ocr/pages - file has {page_count} pages, limit is {MAX_PAGES}")
+            raise HTTPException(status_code=400, detail=f"File contains too many pages: {page_count}")
 
         app_logger.info(f"OCR started for {tmp_path}")
         page_entries = GetPageEntriesForPdfFileQuery.execute(tmp_path)
         app_logger.info(f"OCR complete: {len(page_entries)} page(s)")
 
-        certificate = GetCertificateFromPageEntriesQuery.execute(page_entries)
-        app_logger.info(f"Parsing complete: certificate={'found' if certificate else 'not found'}")
-
-        if certificate is None:
-            app_logger.warning("POST /ocr/api/certificate - file does not match any template")
-            raise HTTPException(status_code=400, detail="File does not match any template")
-
-        return json.loads(json.dumps(certificate, cls=CustomEncoder, ensure_ascii=False))
+        return [p.to_dict() for p in page_entries]
     except HTTPException:
         raise
     except Exception as e:
-        app_logger.error(f"POST /ocr/api/certificate - processing failed: {e}")
+        app_logger.error(f"POST /ocr/pages - processing failed: {e}")
         raise HTTPException(status_code=500, detail=str(e))
     finally:
         os.unlink(tmp_path)
