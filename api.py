@@ -3,7 +3,7 @@ import logging
 import os
 import tempfile
 
-import fitz
+import pypdfium2 as pdfium
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -51,8 +51,11 @@ async def parse_certificate(
         tmp_path = tmp.name
     try:
         app_logger.info(f"Parsing started for {tmp_path}")
-        with fitz.open(tmp_path) as doc:
-            page_count = doc.page_count
+        pdf = pdfium.PdfDocument(tmp_path)
+        try:
+            page_count = len(pdf)
+        finally:
+            pdf.close()
         if page_count > 3:
             app_logger.warning("POST /ocr/api/certificate - File contains too many pages")
             raise HTTPException(status_code=400, detail="File contains too many pages: " + str(page_count))

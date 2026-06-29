@@ -9,4 +9,6 @@ class GetTuvKCoefficientFromTextEntriesQuery:
     def execute(page_entries: list[TextEntry]) -> str | None:
         label_entry = GetBestMatchingTextEntryFromEntriesQuery.execute(page_entries, 'Der k-Wert / The k-coefficient:')
         text_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, label_entry)
-        return ParseKCoefficientFromTextQuery.execute(text_entry.text)
+        coefficient = ParseKCoefficientFromTextQuery.execute(text_entry.text)
+
+        return coefficient

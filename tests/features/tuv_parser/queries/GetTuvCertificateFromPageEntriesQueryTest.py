@@ -102,7 +102,8 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
                     TextEntry(
                         text=entry['text'],
                         confidence=entry['confidence'],
-                        bbox=entry['bbox']
+                        bbox=entry['bbox'],
+                        angle=entry.get('angle', 0.0)
                     )
                     for entry in page['page_entries']
                 ]
@@ -128,6 +129,29 @@ class GetTuvCertificateFromPageEntriesQueryTest(unittest.TestCase):
         self.assertEqual("Schmitz Cargobull AG", certificate.assigned_by)
         self.assertEqual("61339740", certificate.insulated_box)
         self.assertEqual(1, len(certificate.tests))
+        self.assertIn("0.39", certificate.k_coefficient)
+        self.assertEqual("03.2031", certificate.valid_until)
+        self.assertEqual("10.03.2025", certificate.date)
+        self.assertEqual("03.2025", certificate.insulated_box_production_date)
+
+    def test_get_certificate_out_of_range(self):
+        with open('test-data/TUV36-37490450.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        page_entries = self.deserializeJson(data)
+
+        certificate = GetTuvCertificateFromPageEntriesQuery.execute(page_entries)
+
+        self.assertIsNotNone(certificate)
+
+        self.assertEqual("TÜV 36-37490450", certificate.number)
+        self.assertEqual("TÜV SÜD Industrie Service GmbH, ATP-INCERT-Stelle", certificate.issuing_authority)
+        self.assertEqual("WSM000006TV074515", certificate.vin)
+        self.assertEqual("FRC", certificate.clazz)
+        self.assertEqual("Schmitz Cargobull AG", certificate.assigned_by)
+        self.assertEqual("61426578", certificate.insulated_box)
+
+        self.assertEqual(3, len(certificate.tests))
         self.assertIn("0.39", certificate.k_coefficient)
         self.assertEqual("03.2031", certificate.valid_until)
         self.assertEqual("10.03.2025", certificate.date)

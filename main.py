@@ -33,7 +33,7 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         pdf_path = sys.argv[1]
     else:
-        pdf_path = "/home/gawi/Downloads/atp/dnv/4TV080040.pdf"
+        pdf_path = "/home/gawi/Downloads/atp/tuv/6TV074515-37490450.pdf"
 
     print(f"Path: {pdf_path}')")
     page_entries = GetPageEntriesForPdfFileQuery.execute(pdf_path)

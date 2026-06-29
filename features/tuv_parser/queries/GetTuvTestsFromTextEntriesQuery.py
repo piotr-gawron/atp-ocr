@@ -21,7 +21,7 @@ class GetTuvTestsFromTextEntriesQuery:
             for i in range(3):
                 station_entries = GetTuvTestingStationFromTextEntriesQuery.execute(page_entries, station_entries[0], label_nature)
                 report_entry = GetTextEntryToTheRightOfQuery.execute(page_entries, report_entry)
-                if station_entries is not None and report_entry is not None:
+                if len(station_entries) > 0 and report_entry is not None:
                     station_text = ' '.join(entry.text for entry in station_entries)
                     tests.append(CertificateTest(station_text, report_entry.text))
                 else:
