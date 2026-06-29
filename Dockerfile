@@ -10,8 +10,6 @@ RUN apt-get update && apt-get install -y \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-ENV TORCH_DEVICE=cpu
-
 # Pre-download surya models into the image
 RUN python -c "\
 from surya.foundation import FoundationPredictor; \
