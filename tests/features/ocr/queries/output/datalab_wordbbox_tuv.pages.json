@@ -1,0 +1,2174 @@
+[
+  {
+    "page_number": 0,
+    "page_entries": [
+      {
+        "text": "TÜV 36-37490450",
+        "confidence": 1.0,
+        "bbox": [
+          268,
+          147,
+          555,
+          192
+        ],
+        "angle": -0.9677420765110459
+      },
+      {
+        "text": "Beförderungsmittel mit",
+        "confidence": 1.0,
+        "bbox": [
+          761,
+          127,
+          1016,
+          159
+        ],
+        "angle": -0.4373638675207325
+      },
+      {
+        "text": "Equipment",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          159,
+          941,
+          183
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Industrie Service",
+        "confidence": 1.0,
+        "bbox": [
+          1295,
+          241,
+          1428,
+          266
+        ],
+        "angle": -2.060111023723124
+      },
+      {
+        "text": "ATP-INCERT-Stelle",
+        "confidence": 1.0,
+        "bbox": [
+          1272,
+          277,
+          1428,
+          300
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Geiselbullacher Straße 2",
+        "confidence": 0.9996666666666667,
+        "bbox": [
+          1272,
+          300,
+          1458,
+          327
+        ],
+        "angle": -1.6637250042915919
+      },
+      {
+        "text": "82140 Olching",
+        "confidence": 1.0,
+        "bbox": [
+          1278,
+          327,
+          1383,
+          347
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Telefon +49 8142 4461-511",
+        "confidence": 1.0,
+        "bbox": [
+          1272,
+          358,
+          1477,
+          383
+        ],
+        "angle": -0.613859863109328
+      },
+      {
+        "text": "Telefax +49 89 5155-1071",
+        "confidence": 1.0,
+        "bbox": [
+          1278,
+          383,
+          1471,
+          407
+        ],
+        "angle": -1.3803540734444517
+      },
+      {
+        "text": "2604675, pa",
+        "confidence": 0.9995,
+        "bbox": [
+          1278,
+          407,
+          1370,
+          427
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Wärmedämmung",
+        "confidence": 1.0,
+        "bbox": [
+          151,
+          226,
+          300,
+          246
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Insulated",
+        "confidence": 1.0,
+        "bbox": [
+          154,
+          246,
+          228,
+          264
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältespeicher",
+        "confidence": 0.996,
+        "bbox": [
+          333,
+          224,
+          448,
+          239
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Refrigerated",
+        "confidence": 1.0,
+        "bbox": [
+          331,
+          241,
+          430,
+          259
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältemaschine",
+        "confidence": 1.0,
+        "bbox": [
+          477,
+          219,
+          601,
+          239
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Mechanically Refrigerated",
+        "confidence": 1.0,
+        "bbox": [
+          477,
+          235,
+          679,
+          255
+        ],
+        "angle": -1.1178245823861193
+      },
+      {
+        "text": "Heizanlage",
+        "confidence": 1.0,
+        "bbox": [
+          707,
+          212,
+          798,
+          232
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Heated",
+        "confidence": 1.0,
+        "bbox": [
+          710,
+          232,
+          766,
+          253
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältemaschine",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          210,
+          960,
+          230
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "und Heizanlage",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          230,
+          965,
+          248
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Mechanically",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          248,
+          935,
+          268
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Refrigerated and",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          266,
+          965,
+          288
+        ],
+        "angle": -1.6723943610892666
+      },
+      {
+        "text": "Heated",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          291,
+          892,
+          311
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Multitemperatur-System",
+        "confidence": 0.998,
+        "bbox": [
+          1010,
+          203,
+          1216,
+          226
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Multitemperature",
+        "confidence": 1.0,
+        "bbox": [
+          1016,
+          226,
+          1147,
+          246
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Bescheinigung / Certificate",
+        "confidence": 1.0,
+        "bbox": [
+          501,
+          315,
+          879,
+          353
+        ],
+        "angle": -1.2857243323588214
+      },
+      {
+        "text": "Sonderausrüstung, Erstellt Carriage gemäß of Perishable dem Übereinkommen die Foodstuffs für eine solche and über on Beförderung the die Special grenzüberschreitende zu Equipment verwenden to ist be Beförderung (ATP) Used / for Issued such von pursuant leichtverderblichen Carriage to (ATP) the Agreement Nahrungsmitteln on the International sowie über die",
+        "confidence": 0.9902857142857142,
+        "bbox": [
+          145,
+          358,
+          1222,
+          441
+        ],
+        "angle": -1.1623635735027378
+      },
+      {
+        "text": "Ausstellende Behörde / Issuing authority:",
+        "confidence": 0.9996,
+        "bbox": [
+          220,
+          452,
+          542,
+          477
+        ],
+        "angle": -0.4907441406011179
+      },
+      {
+        "text": "TÜV SÜD Industrie Service GmbH, ATP-INCERT-Stelle",
+        "confidence": 1.0,
+        "bbox": [
+          604,
+          441,
+          1040,
+          468
+        ],
+        "angle": -0.926762659901782
+      },
+      {
+        "text": "Das Beförderungsmittel / Equipment:",
+        "confidence": 1.0,
+        "bbox": [
+          221,
+          472,
+          507,
+          497
+        ],
+        "angle": -0.8833451077889394
+      },
+      {
+        "text": "Sattelaufleger",
+        "confidence": 0.998,
+        "bbox": [
+          601,
+          468,
+          716,
+          490
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Amtliches Kennzeichen / Registration number: -/-",
+        "confidence": 0.9998333333333335,
+        "bbox": [
+          220,
+          483,
+          620,
+          515
+        ],
+        "angle": -1.4012000915092768
+      },
+      {
+        "text": "Fahrgestellnummer / Vehicle identification number: WSM000006TV074515",
+        "confidence": 1.0,
+        "bbox": [
+          798,
+          474,
+          1396,
+          506
+        ],
+        "angle": -1.073331654413985
+      },
+      {
+        "text": "Zugeteilt durch / Allotted by:",
+        "confidence": 0.9998000000000001,
+        "bbox": [
+          221,
+          512,
+          438,
+          535
+        ],
+        "angle": 0.33802427593754336
+      },
+      {
+        "text": "Schmitz Cargobull AG",
+        "confidence": 1.0,
+        "bbox": [
+          601,
+          506,
+          778,
+          528
+        ],
+        "angle": -0.878027499472894
+      },
+      {
+        "text": "Wärmedämmter Aufbau / Insulated box:",
+        "confidence": 0.9992000000000001,
+        "bbox": [
+          287,
+          526,
+          555,
+          555
+        ],
+        "angle": 0.7588401242685469
+      },
+      {
+        "text": "SCB.S3B, 61426578, 04-2026",
+        "confidence": 1.0,
+        "bbox": [
+          604,
+          521,
+          841,
+          548
+        ],
+        "angle": -1.5813836464250208
+      },
+      {
+        "text": "igentümer oder Verfügungsberechtigter",
+        "confidence": 0.9983333333333334,
+        "bbox": [
+          237,
+          551,
+          542,
+          577
+        ],
+        "angle": -1.3056606572690832
+      },
+      {
+        "text": "Owner or operated by:",
+        "confidence": 1.0,
+        "bbox": [
+          226,
+          573,
+          397,
+          595
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "E /",
+        "confidence": 0.999,
+        "bbox": [
+          539,
+          544,
+          561,
+          573
+        ],
+        "angle": -75.96375653207353
+      },
+      {
+        "text": "EWT Truck & Trailer Handels GmbH",
+        "confidence": 1.0,
+        "bbox": [
+          604,
+          544,
+          892,
+          573
+        ],
+        "angle": -1.5353955253360199
+      },
+      {
+        "text": "Marktgasse 6; A-6330 KUFSTEIN",
+        "confidence": 1.0,
+        "bbox": [
+          608,
+          568,
+          873,
+          591
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Vorgeführt durch / Submitted by:",
+        "confidence": 0.9998000000000001,
+        "bbox": [
+          223,
+          591,
+          477,
+          616
+        ],
+        "angle": -1.282527082710176
+      },
+      {
+        "text": "Schmitz Cargobull AG",
+        "confidence": 1.0,
+        "bbox": [
+          608,
+          591,
+          782,
+          611
+        ],
+        "angle": -0.8882354952397712
+      },
+      {
+        "text": "Wird anerkannt als / Is approved as:",
+        "confidence": 1.0,
+        "bbox": [
+          234,
+          611,
+          507,
+          638
+        ],
+        "angle": -1.1550003680447756
+      },
+      {
+        "text": "Wärmedämmter Aufbau mit der Gültigkeitsklasse /",
+        "confidence": 1.0,
+        "bbox": [
+          608,
+          604,
+          1023,
+          629
+        ],
+        "angle": -1.010997052330402
+      },
+      {
+        "text": "FRC",
+        "confidence": 1.0,
+        "bbox": [
+          1053,
+          600,
+          1091,
+          620
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Insulated body with the distinguishing mark",
+        "confidence": 0.9998333333333332,
+        "bbox": [
+          608,
+          624,
+          948,
+          651
+        ],
+        "angle": -1.4219436584424132
+      },
+      {
+        "text": "mit einem oder mehreren Thermogeräten, welche(s) ist/sind / with one or more thermal appliances which (is) (are)",
+        "confidence": 1.0,
+        "bbox": [
+          228,
+          638,
+          1115,
+          678
+        ],
+        "angle": -1.067085538297861
+      },
+      {
+        "text": "6.1.1. unabhängig / independent",
+        "confidence": 1.0,
+        "bbox": [
+          161,
+          672,
+          430,
+          698
+        ],
+        "angle": 0.8702487108087805
+      },
+      {
+        "text": "6.1.2.",
+        "confidence": 1.0,
+        "bbox": [
+          161,
+          698,
+          207,
+          719
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "abhängig / dependent",
+        "confidence": 1.0,
+        "bbox": [
+          229,
+          696,
+          391,
+          716
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "6.1.3. abnehmbar / removable",
+        "confidence": 1.0,
+        "bbox": [
+          161,
+          716,
+          427,
+          739
+        ],
+        "angle": -0.7108292790711747
+      },
+      {
+        "text": "6.1.4. nicht abnehmbar / not removable",
+        "confidence": 0.9998333333333335,
+        "bbox": [
+          164,
+          734,
+          497,
+          761
+        ],
+        "angle": -0.4212849041685975
+      },
+      {
+        "text": "kälte- oder wärme erzeugender(en) Anlage(n) /",
+        "confidence": 0.9993333333333334,
+        "bbox": [
+          397,
+          683,
+          1003,
+          707
+        ],
+        "angle": -0.4960549603952499
+      },
+      {
+        "text": "cooling or heating generating system(s)",
+        "confidence": 1.0,
+        "bbox": [
+          630,
+          703,
+          941,
+          730
+        ],
+        "angle": -1.653439652087851
+      },
+      {
+        "text": "Carrier Transicold Industries",
+        "confidence": 1.0,
+        "bbox": [
+          1053,
+          665,
+          1278,
+          692
+        ],
+        "angle": -1.6470286612587413
+      },
+      {
+        "text": "Vector HE 19",
+        "confidence": 1.0,
+        "bbox": [
+          1053,
+          687,
+          1160,
+          712
+        ],
+        "angle": -2.8829634525395402
+      },
+      {
+        "text": "R 452 A",
+        "confidence": 1.0,
+        "bbox": [
+          1059,
+          707,
+          1121,
+          730
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Grundlage für die Ausstellung der Bescheinigung / Basis of issue of certificate",
+        "confidence": 0.9996666666666667,
+        "bbox": [
+          226,
+          743,
+          834,
+          779
+        ],
+        "angle": -1.471594540183936
+      },
+      {
+        "text": "7.1.",
+        "confidence": 1.0,
+        "bbox": [
+          161,
+          777,
+          191,
+          795
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Diese Bescheinigung wird ausgestellt aufgrund / This certificate is issued based on:",
+        "confidence": 1.0,
+        "bbox": [
+          226,
+          766,
+          879,
+          799
+        ],
+        "angle": -1.1133001181249926
+      },
+      {
+        "text": "7.1.1.",
+        "confidence": 1.0,
+        "bbox": [
+          164,
+          799,
+          205,
+          819
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "der Prüfung des Beförderungsmittels / tests of the equipment",
+        "confidence": 0.9997777777777779,
+        "bbox": [
+          229,
+          792,
+          707,
+          817
+        ],
+        "angle": -1.0822000630163484
+      },
+      {
+        "text": "7.1.2. der Übereinstimmung mit einem geprüften Muster / conformity with a reference equipment",
+        "confidence": 0.9998461538461539,
+        "bbox": [
+          164,
+          804,
+          935,
+          848
+        ],
+        "angle": -1.7861074544650533
+      },
+      {
+        "text": "7.1.3. einer wiederkehrenden Prüfung / a periodic inspection",
+        "confidence": 0.9986250000000001,
+        "bbox": [
+          164,
+          831,
+          647,
+          862
+        ],
+        "angle": -1.0847608719641937
+      },
+      {
+        "text": "7.2.",
+        "confidence": 1.0,
+        "bbox": [
+          161,
+          862,
+          189,
+          884
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Detaillierte Angabe / Specify:",
+        "confidence": 1.0,
+        "bbox": [
+          228,
+          857,
+          451,
+          880
+        ],
+        "angle": -0.9391909457355799
+      },
+      {
+        "text": "7.2.1.",
+        "confidence": 1.0,
+        "bbox": [
+          164,
+          880,
+          209,
+          900
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Die Prüfstelle / The testing station:",
+        "confidence": 1.0,
+        "bbox": [
+          231,
+          875,
+          497,
+          909
+        ],
+        "angle": -3.172793919541865
+      },
+      {
+        "text": "TÜV SÜD Industrie Service GmbH",
+        "confidence": 1.0,
+        "bbox": [
+          614,
+          866,
+          885,
+          891
+        ],
+        "angle": -1.1483139659846773
+      },
+      {
+        "text": "Cemafroid SNC",
+        "confidence": 1.0,
+        "bbox": [
+          916,
+          866,
+          1040,
+          887
+        ],
+        "angle": -1.3219756595369827
+      },
+      {
+        "text": "TÜV SÜD Industrie Service",
+        "confidence": 1.0,
+        "bbox": [
+          1222,
+          857,
+          1439,
+          880
+        ],
+        "angle": -0.8550973962667232
+      },
+      {
+        "text": "GmbH",
+        "confidence": 1.0,
+        "bbox": [
+          1222,
+          880,
+          1278,
+          900
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.2. Die Art der Prüfung / The nature of the tests:",
+        "confidence": 1.0,
+        "bbox": [
+          164,
+          913,
+          576,
+          940
+        ],
+        "angle": -0.7005928200369368
+      },
+      {
+        "text": "Innenheizung",
+        "confidence": 1.0,
+        "bbox": [
+          614,
+          909,
+          719,
+          931
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.3. Die Nummer(n) der Prüfberichte /",
+        "confidence": 0.9993333333333334,
+        "bbox": [
+          164,
+          936,
+          493,
+          963
+        ],
+        "angle": -0.8480663766047426
+      },
+      {
+        "text": "The number(s) of the report(s):",
+        "confidence": 1.0,
+        "bbox": [
+          228,
+          958,
+          470,
+          981
+        ],
+        "angle": -0.7518699559605047
+      },
+      {
+        "text": "3749T, 16.03.2022,",
+        "confidence": 1.0,
+        "bbox": [
+          614,
+          931,
+          766,
+          954
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "M1128, 12.06.2023",
+        "confidence": 1.0,
+        "bbox": [
+          916,
+          922,
+          1072,
+          945
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "1128TS Rev4, 03.05.2022",
+        "confidence": 1.0,
+        "bbox": [
+          1222,
+          918,
+          1428,
+          940
+        ],
+        "angle": -0.8746767711213187
+      },
+      {
+        "text": "7.2.4. Der k-Wert / The k-coefficient:",
+        "confidence": 1.0,
+        "bbox": [
+          165,
+          981,
+          464,
+          1001
+        ],
+        "angle": -0.6295986084102668
+      },
+      {
+        "text": "0.39 W/m²K",
+        "confidence": 0.995,
+        "bbox": [
+          614,
+          972,
+          707,
+          992
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.5. temperature Effektive Kühlleistung of +30°C vom and an Hersteller inside temperature für eine Außentemperatur of:",
+        "confidence": 1.0,
+        "bbox": [
+          164,
+          992,
+          722,
+          1041
+        ],
+        "angle": -1.104064645625867
+      },
+      {
+        "text": "von +30°C und einer Innentemperatur von: / The effective refrigerating capacity at an outside",
+        "confidence": 1.0,
+        "bbox": [
+          726,
+          976,
+          1458,
+          1010
+        ],
+        "angle": -1.2544516226815356
+      },
+      {
+        "text": "7.2.6. 51,45 m³ Luftwechsel / Stunde / Air changes / Hour",
+        "confidence": 1.0,
+        "bbox": [
+          167,
+          1037,
+          630,
+          1064
+        ],
+        "angle": -0.8814039965821377
+      },
+      {
+        "text": "Typ / Type",
+        "confidence": 1.0,
+        "bbox": [
+          244,
+          1079,
+          328,
+          1102
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Vector HE 19",
+        "confidence": 1.0,
+        "bbox": [
+          384,
+          1075,
+          489,
+          1097
+        ],
+        "angle": -1.6365770416167182
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1075,
+          611,
+          1093
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          735,
+          1072,
+          758,
+          1093
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          896,
+          1064,
+          922,
+          1088
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1040,
+          1059,
+          1091,
+          1088
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1040,
+          1055,
+          1171,
+          1093
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1370,
+          1064,
+          1402,
+          1084
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "s/n",
+        "confidence": 1.0,
+        "bbox": [
+          306,
+          1097,
+          330,
+          1120
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "HD545128B",
+        "confidence": 0.999,
+        "bbox": [
+          386,
+          1097,
+          486,
+          1120
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1093,
+          611,
+          1115
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          738,
+          1102,
+          761,
+          1128
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          885,
+          1102,
+          941,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1040,
+          1093,
+          1102,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1240,
+          1084,
+          1396,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1370,
+          1088,
+          1402,
+          1120
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Bj. / Md.",
+        "confidence": 1.0,
+        "bbox": [
+          264,
+          1120,
+          330,
+          1146
+        ],
+        "angle": -6.34019174590991
+      },
+      {
+        "text": "2025",
+        "confidence": 1.0,
+        "bbox": [
+          418,
+          1120,
+          458,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1115,
+          611,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          738,
+          1111,
+          761,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          892,
+          1115,
+          984,
+          1164
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1023,
+          1106,
+          1109,
+          1155
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1353,
+          1102,
+          1415,
+          1146
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/-",
+        "confidence": 1.0,
+        "bbox": [
+          1364,
+          1102,
+          1439,
+          1155
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Luftstrom / Air flow",
+        "confidence": 1.0,
+        "bbox": [
+          181,
+          1137,
+          330,
+          1164
+        ],
+        "angle": -2.7263109939062655
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 0.9995,
+        "bbox": [
+          408,
+          1137,
+          467,
+          1160
+        ],
+        "angle": -4.6106493186606095
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 1.0,
+        "bbox": [
+          572,
+          1133,
+          632,
+          1155
+        ],
+        "angle": -3.632950739488207
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 1.0,
+        "bbox": [
+          716,
+          1128,
+          785,
+          1155
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 1.0,
+        "bbox": [
+          896,
+          1120,
+          1034,
+          1164
+        ],
+        "angle": 26.56505117707799
+      },
+      {
+        "text": "m³ 0,00",
+        "confidence": 1.0,
+        "bbox": [
+          960,
+          1115,
+          1171,
+          1164
+        ],
+        "angle": -1.3169124057932626
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 1.0,
+        "bbox": [
+          1109,
+          1111,
+          1428,
+          1164
+        ],
+        "angle": -1.9305874411669917
+      },
+      {
+        "text": "0,00 m³",
+        "confidence": 1.0,
+        "bbox": [
+          1252,
+          1106,
+          1439,
+          1167
+        ],
+        "angle": -4.727987818842203
+      },
+      {
+        "text": "0°C",
+        "confidence": 1.0,
+        "bbox": [
+          300,
+          1164,
+          330,
+          1180
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "18122 W",
+        "confidence": 1.0,
+        "bbox": [
+          430,
+          1155,
+          501,
+          1180
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          598,
+          1155,
+          635,
+          1171
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          742,
+          1155,
+          798,
+          1171
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          853,
+          1146,
+          954,
+          1189
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          984,
+          1155,
+          1128,
+          1198
+        ],
+        "angle": -8.820379552021057
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1370,
+          1146,
+          1439,
+          1189
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1396,
+          1155,
+          1439,
+          1180
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-10°C",
+        "confidence": 1.0,
+        "bbox": [
+          284,
+          1180,
+          330,
+          1198
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "13935 W",
+        "confidence": 1.0,
+        "bbox": [
+          430,
+          1180,
+          501,
+          1198
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1171,
+          635,
+          1198
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          754,
+          1180,
+          794,
+          1207
+        ],
+        "angle": 11.821488340607255
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          892,
+          1171,
+          978,
+          1216
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1040,
+          1171,
+          1177,
+          1225
+        ],
+        "angle": -56.309932474020215
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1390,
+          1171,
+          1439,
+          1198
+        ],
+        "angle": 10.407711312490058
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1396,
+          1171,
+          1433,
+          1198
+        ],
+        "angle": 13.671307132195833
+      },
+      {
+        "text": "-20°C",
+        "confidence": 1.0,
+        "bbox": [
+          284,
+          1198,
+          330,
+          1225
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "9749 W",
+        "confidence": 1.0,
+        "bbox": [
+          438,
+          1198,
+          501,
+          1220
+        ],
+        "angle": -3.3177811683348435
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          595,
+          1198,
+          638,
+          1225
+        ],
+        "angle": -11.07020257793936
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          751,
+          1189,
+          798,
+          1225
+        ],
+        "angle": 19.798876354524932
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          903,
+          1189,
+          1098,
+          1243
+        ],
+        "angle": -4.398705354995532
+      },
+      {
+        "text": "W -/-",
+        "confidence": 1.0,
+        "bbox": [
+          1134,
+          1189,
+          1252,
+          1234
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1390,
+          1180,
+          1433,
+          1216
+        ],
+        "angle": -16.69924423399362
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1396,
+          1180,
+          1439,
+          1216
+        ],
+        "angle": -13.671307132195833
+      },
+      {
+        "text": "-25°C",
+        "confidence": 1.0,
+        "bbox": [
+          282,
+          1225,
+          330,
+          1243
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7820 W",
+        "confidence": 1.0,
+        "bbox": [
+          442,
+          1216,
+          501,
+          1243
+        ],
+        "angle": 8.259437979878806
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1207,
+          641,
+          1243
+        ],
+        "angle": -10.407711312490058
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          751,
+          1207,
+          798,
+          1243
+        ],
+        "angle": -11.821488340607255
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          941,
+          1207,
+          1115,
+          1267
+        ],
+        "angle": -9.101124285235146
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1115,
+          1198,
+          1240,
+          1258
+        ],
+        "angle": 19.17900802581072
+      },
+      {
+        "text": "W -/-",
+        "confidence": 1.0,
+        "bbox": [
+          1359,
+          1198,
+          1428,
+          1243
+        ],
+        "angle": -19.798876354524932
+      },
+      {
+        "text": "-/- W",
+        "confidence": 1.0,
+        "bbox": [
+          1390,
+          1189,
+          1452,
+          1234
+        ],
+        "angle": -20.1706534118504
+      },
+      {
+        "text": "7.3.",
+        "confidence": 1.0,
+        "bbox": [
+          167,
+          1258,
+          199,
+          1276
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Anzahl der Öffnungen und Spezialausrüstung / Number of openings and special equipment",
+        "confidence": 0.9451666666666666,
+        "bbox": [
+          233,
+          1243,
+          954,
+          1276
+        ],
+        "angle": -1.1898182061157483
+      },
+      {
+        "text": "7.3.1. Anzahl der Türen / Number of doors:",
+        "confidence": 1.0,
+        "bbox": [
+          180,
+          1267,
+          520,
+          1294
+        ],
+        "angle": -0.863690044599587
+      },
+      {
+        "text": "1 x 2-flügelig Hecktür / Rear door",
+        "confidence": 1.0,
+        "bbox": [
+          555,
+          1258,
+          817,
+          1285
+        ],
+        "angle": -1.0877638403840888
+      },
+      {
+        "text": "-/- x -/- -/- x rechts -/- / right",
+        "confidence": 1.0,
+        "bbox": [
+          873,
+          1258,
+          1040,
+          1303
+        ],
+        "angle": -1.9233891775196486
+      },
+      {
+        "text": "links / left",
+        "confidence": 1.0,
+        "bbox": [
+          1209,
+          1252,
+          1295,
+          1276
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.3.2. Anzahl der Entlüftungsöffnungen / Number of vents:",
+        "confidence": 1.0,
+        "bbox": [
+          170,
+          1285,
+          641,
+          1317
+        ],
+        "angle": -0.9436098705697213
+      },
+      {
+        "text": "1 hinten 1 / rear",
+        "confidence": 1.0,
+        "bbox": [
+          879,
+          1276,
+          1016,
+          1330
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "vorne / front",
+        "confidence": 1.0,
+        "bbox": [
+          1165,
+          1276,
+          1284,
+          1303
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.3.3. Fleischhang / Meat hanging:",
+        "confidence": 1.0,
+        "bbox": [
+          170,
+          1312,
+          458,
+          1339
+        ],
+        "angle": -1.1160103914072725
+      },
+      {
+        "text": "nein / no",
+        "confidence": 1.0,
+        "bbox": [
+          501,
+          1312,
+          572,
+          1330
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Etagenbeladung / Double deck:",
+        "confidence": 1.0,
+        "bbox": [
+          879,
+          1294,
+          1128,
+          1321
+        ],
+        "angle": -1.5911402711945872
+      },
+      {
+        "text": "nein / no",
+        "confidence": 1.0,
+        "bbox": [
+          1165,
+          1294,
+          1233,
+          1321
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.4.",
+        "confidence": 1.0,
+        "bbox": [
+          170,
+          1339,
+          201,
+          1364
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Sonstiges / Others:",
+        "confidence": 1.0,
+        "bbox": [
+          233,
+          1339,
+          386,
+          1364
+        ],
+        "angle": -3.0848123304975923
+      },
+      {
+        "text": "Befestigungsschiene / Fixation rail: -/- 5 Deckenlampe Kältemittelle / Shiner itungskanal /",
+        "confidence": 0.9963333333333333,
+        "bbox": [
+          233,
+          1355,
+          916,
+          1426
+        ],
+        "angle": 2.0474959949712344
+      },
+      {
+        "text": "Refrigerant duct",
+        "confidence": 1.0,
+        "bbox": [
+          1147,
+          1339,
+          1490,
+          1373
+        ],
+        "angle": 1.5343414997007687
+      },
+      {
+        "text": "1 je Seitenwand / each side wall -/- /- Kabelkanal / Zurröse Cable - channel",
+        "confidence": 0.9998666666666666,
+        "bbox": [
+          261,
+          1348,
+          971,
+          1435
+        ],
+        "angle": -0.8133725724845053
+      },
+      {
+        "text": "/ -/- Lashing ring",
+        "confidence": 1.0,
+        "bbox": [
+          909,
+          1355,
+          1184,
+          1417
+        ],
+        "angle": -0.21299448171142213
+      },
+      {
+        "text": "Steckdose / Schalter / Socket / Switch",
+        "confidence": 1.0,
+        "bbox": [
+          1115,
+          1364,
+          1415,
+          1391
+        ],
+        "angle": -1.1184306239925221
+      },
+      {
+        "text": "-/- Dach / Roof 1",
+        "confidence": 0.9997999999999999,
+        "bbox": [
+          260,
+          1408,
+          395,
+          1426
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Luftkanal / Air channel",
+        "confidence": 1.0,
+        "bbox": [
+          545,
+          1400,
+          732,
+          1426
+        ],
+        "angle": -2.270449670665093
+      },
+      {
+        "text": "-/- Regal / Shelf -/- Wasserablassöffnung / Drain in the floor",
+        "confidence": 1.0,
+        "bbox": [
+          785,
+          1382,
+          1433,
+          1444
+        ],
+        "angle": -2.2845244580078736
+      },
+      {
+        "text": "-/- Boden / Bottom",
+        "confidence": 0.9995,
+        "bbox": [
+          245,
+          1417,
+          408,
+          1444
+        ],
+        "angle": 2.1124112702291
+      },
+      {
+        "text": "-/- Entlüftung / Venting valve",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          1408,
+          1059,
+          1478
+        ],
+        "angle": -4.661287290751309
+      },
+      {
+        "text": "-/- Nische / Recess:",
+        "confidence": 1.0,
+        "bbox": [
+          236,
+          1444,
+          392,
+          1469
+        ],
+        "angle": -1.7979318569005232
+      },
+      {
+        "text": "-/- Trennwand / Partition wall -/- Kammern / Chambers",
+        "confidence": 1.0,
+        "bbox": [
+          810,
+          1417,
+          1272,
+          1460
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "* = Anzahl nicht angegeben / * = Numbers not specified",
+        "confidence": 0.9983636363636365,
+        "bbox": [
+          229,
+          1444,
+          549,
+          1487
+        ],
+        "angle": 1.58563741109692
+      },
+      {
+        "text": "Dieses Zertifikat ist gültig bis / This certificate is valid until:",
+        "confidence": 0.9998181818181817,
+        "bbox": [
+          236,
+          1496,
+          692,
+          1523
+        ],
+        "angle": -1.2605838858953395
+      },
+      {
+        "text": "04-2032",
+        "confidence": 0.998,
+        "bbox": [
+          834,
+          1487,
+          896,
+          1514
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Mit der Maßgabe, dass / Provided that:",
+        "confidence": 1.0,
+        "bbox": [
+          237,
+          1514,
+          542,
+          1541
+        ],
+        "angle": -0.9340875539691632
+      },
+      {
+        "text": "8.1.1. dass der wärmedämmte Kasten und ggf. die kälte- oder wärmeerzeugende Anlage in gutem Betriebszustand gehalten wird, und",
+        "confidence": 0.9998333333333334,
+        "bbox": [
+          175,
+          1523,
+          1259,
+          1565
+        ],
+        "angle": -1.040631076094992
+      },
+      {
+        "text": "the insulated body and, where applicable, the thermal appliance is maintained in good condition; and",
+        "confidence": 1.0,
+        "bbox": [
+          236,
+          1547,
+          1029,
+          1583
+        ],
+        "angle": -1.3487685029199556
+      },
+      {
+        "text": "8.1.2. dass keine wesentlichen Änderungen an den kälte- oder wärmeerzeugenden Anlagen vorgenommen werden,",
+        "confidence": 1.0,
+        "bbox": [
+          175,
+          1565,
+          1102,
+          1606
+        ],
+        "angle": -1.052991681662841
+      },
+      {
+        "text": "no material alteration is made to the thermal appliances,",
+        "confidence": 1.0,
+        "bbox": [
+          237,
+          1592,
+          679,
+          1628
+        ],
+        "angle": -1.3322198538696388
+      },
+      {
+        "text": "usgestellt durch / Done by:",
+        "confidence": 1.0,
+        "bbox": [
+          248,
+          1619,
+          461,
+          1644
+        ],
+        "angle": -1.5960638579757207
+      },
+      {
+        "text": "ATP-INCERT-Stelle A",
+        "confidence": 1.0,
+        "bbox": [
+          513,
+          1619,
+          673,
+          1644
+        ],
+        "angle": -3.678238721993387
+      },
+      {
+        "text": "Geiselbullacher Straße 2",
+        "confidence": 1.0,
+        "bbox": [
+          517,
+          1635,
+          713,
+          1662
+        ],
+        "angle": -1.9978798564766747
+      },
+      {
+        "text": "82140 Olching",
+        "confidence": 1.0,
+        "bbox": [
+          517,
+          1653,
+          635,
+          1680
+        ],
+        "angle": 2.309062789025683
+      },
+      {
+        "text": "m / On: 16.04.2026",
+        "confidence": 1.0,
+        "bbox": [
+          253,
+          1706,
+          402,
+          1731
+        ],
+        "angle": -2.0664769856442358
+      },
+      {
+        "text": "A",
+        "confidence": 1.0,
+        "bbox": [
+          592,
+          1688,
+          614,
+          1715
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "TÜV SÜD Industrie Service GmbH",
+        "confidence": 1.0,
+        "bbox": [
+          769,
+          1688,
+          1040,
+          1724
+        ],
+        "angle": -1.1406944336137668
+      },
+      {
+        "text": "ATP-INCERT-Stelle",
+        "confidence": 1.0,
+        "bbox": [
+          769,
+          1715,
+          928,
+          1740
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "[Signature]",
+        "confidence": 0.999,
+        "bbox": [
+          764,
+          1803,
+          879,
+          1854
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Palavuz",
+        "confidence": 1.0,
+        "bbox": [
+          772,
+          1836,
+          834,
+          1863
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Zeichnungsberechtigte(r) / Signatory authority",
+        "confidence": 1.0,
+        "bbox": [
+          772,
+          1854,
+          1134,
+          1881
+        ],
+        "angle": -1.1282174318119669
+      },
+      {
+        "text": "TÜV ®",
+        "confidence": 0.9995,
+        "bbox": [
+          1422,
+          2004,
+          1490,
+          2065
+        ],
+        "angle": -38.01894259317021
+      }
+    ]
+  }
+]

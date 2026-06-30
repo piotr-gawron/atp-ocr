@@ -3,7 +3,9 @@ import logging
 import os
 import sys
 
-from features.ocr.queries.GetPageEntriesForPdfFileQuery import GetPageEntriesForPdfFileQuery
+from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import (
+    GetPageEntriesForPdfFileViaDatalabQuery as GetPageEntriesForPdfFileQuery,
+)
 from utils.CustomEncoder import CustomEncoder
 
 os.makedirs("logs", exist_ok=True)
@@ -20,8 +22,9 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         pdf_path = sys.argv[1]
     else:
-        print("Usage: python main.py path/to/file.pdf")
-        sys.exit(1)
+        pdf_path = "/home/gawi/Downloads/atp/tuv/6TV074515-37490450.pdf"
+        # print("Usage: python main.py path/to/file.pdf")
+        # sys.exit(1)
 
     print(f"Path: {pdf_path}")
     page_entries = GetPageEntriesForPdfFileQuery.execute(pdf_path)

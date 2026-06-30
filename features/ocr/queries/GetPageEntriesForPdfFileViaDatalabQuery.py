@@ -1,0 +1,285 @@
+"""OCR via the hosted Datalab `/convert` API with per-word bounding boxes.
+
+Drop-in alternative to GetPageEntriesForPdfFileQuery: same
+`execute(pdf_path) -> list[PageEntry]` contract, but instead of running surya
+locally it submits the PDF to Datalab's cloud and reconstructs line-level
+entries from the HTML output.
+
+Why HTML + word_bboxes (not json): the hosted json output only exposes
+layout-level blocks (Text, Table, ...), not lines. With `word_bboxes=true` the
+HTML inlines every word as `<span data-bbox="x1 y1 x2 y2" data-confidence="..">`.
+Datalab also marks visual line breaks with `<br/>` and separates structural
+regions (paragraphs, table cells) with block tags, and pages with
+`<div class="page" data-page-id="N">`. We rebuild line-level TextEntry objects
+by grouping words between those boundaries — using Datalab's own segmentation
+rather than geometric clustering (so columns/cells don't merge).
+
+Config (environment / .env):
+  DATALAB_API_KEY   required  - your Datalab API key (X-API-Key header)
+  DATALAB_API_URL   optional  - convert endpoint (default www.datalab.to/...)
+  DATALAB_MODE      optional  - fast | balanced | accurate (default accurate)
+  DATALAB_TIMEOUT   optional  - max seconds to wait for completion (default 300)
+"""
+import logging
+import math
+import os
+import time
+from html.parser import HTMLParser
+
+import requests
+from dotenv import load_dotenv
+
+from features.ocr.dtos.PageEntry import PageEntry
+from features.ocr.dtos.TextEntry import TextEntry
+
+load_dotenv()
+
+logger = logging.getLogger("app")
+
+_DEFAULT_URL = "https://www.datalab.to/api/v1/convert"
+
+# A row can hold several logical cells separated by a wide "tab" gap that
+# Datalab keeps on one line (no <br/>). Split a reconstructed line wherever the
+# horizontal gap between consecutive words exceeds this multiple of the line's
+# median word height. Intra-phrase gaps are ~<1x height; tab gaps are several x.
+_GAP_FACTOR = float(os.environ.get("DATALAB_LINE_GAP_FACTOR", "1"))
+
+# Datalab sometimes stacks two visual rows in one block with no <br/> (e.g.
+# bilingual German/English labels). Such a merged line, sorted by x, would
+# interleave the rows. So we first separate words whose vertical centers differ
+# by more than this multiple of the median word height into distinct rows.
+_ROW_FACTOR = float(os.environ.get("DATALAB_ROW_GAP_FACTOR", "0.5"))
+
+# Tags that end the current visual line when opened or closed.
+_BLOCK_TAGS = {
+    "p", "div", "td", "th", "tr", "li", "ol", "ul", "table",
+    "h1", "h2", "h3", "h4", "h5", "h6", "caption", "section", "header", "footer",
+}
+
+
+def _bbox_union(boxes: list) -> list:
+    return [
+        min(b[0] for b in boxes), min(b[1] for b in boxes),
+        max(b[2] for b in boxes), max(b[3] for b in boxes),
+    ]
+
+
+def _cluster_rows(words: list) -> list:
+    """Group words of one structural line into visual rows by vertical position.
+
+    Handles stacked rows that share a block with no <br/> between them: words
+    are split into a new row wherever the next word's vertical center is more
+    than _ROW_FACTOR x the median word height below the previous one.
+    """
+    if len(words) < 2:
+        return [words]
+    ordered = sorted(words, key=lambda w: (w["bbox"][1] + w["bbox"][3]) / 2)
+    heights = sorted(w["bbox"][3] - w["bbox"][1] for w in ordered)
+    med_h = heights[len(heights) // 2] or 1
+    tol = _ROW_FACTOR * med_h
+    rows = [[ordered[0]]]
+    prev_center = (ordered[0]["bbox"][1] + ordered[0]["bbox"][3]) / 2
+    for word in ordered[1:]:
+        center = (word["bbox"][1] + word["bbox"][3]) / 2
+        if center - prev_center > tol:
+            rows.append([word])
+        else:
+            rows[-1].append(word)
+        prev_center = center
+    return rows
+
+
+def _split_line_by_gaps(words: list) -> list:
+    """Split words (one structural line) into cells on wide horizontal gaps."""
+    if len(words) < 2:
+        return [words]
+    ordered = sorted(words, key=lambda w: w["bbox"][0])
+    heights = sorted(w["bbox"][3] - w["bbox"][1] for w in ordered)
+    med_h = heights[len(heights) // 2] or 1
+    threshold = _GAP_FACTOR * med_h
+    groups = [[ordered[0]]]
+    for prev, word in zip(ordered, ordered[1:]):
+        if word["bbox"][0] - prev["bbox"][2] > threshold:
+            groups.append([word])
+        else:
+            groups[-1].append(word)
+    return groups
+
+
+def _line_angle(words: list) -> float:
+    """Baseline angle (deg) from leftmost to rightmost word center."""
+    if len(words) < 2:
+        return 0.0
+    ordered = sorted(words, key=lambda w: (w["bbox"][0] + w["bbox"][2]) / 2)
+    (x1a, y1a, x2a, y2a) = ordered[0]["bbox"]
+    (x1b, y1b, x2b, y2b) = ordered[-1]["bbox"]
+    fcx, fcy = (x1a + x2a) / 2, (y1a + y2a) / 2
+    lcx, lcy = (x1b + x2b) / 2, (y1b + y2b) / 2
+    return math.degrees(math.atan2(lcy - fcy, lcx - fcx))
+
+
+class _WordBoxParser(HTMLParser):
+    """Reconstructs pages -> lines -> words from word_bboxes HTML output."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pages: list[list[list[dict]]] = []  # page -> lines -> words
+        self._page_lines: list[list[dict]] | None = None
+        self._line: list[dict] = []
+        self._word: dict | None = None
+
+    # --- line/page boundary helpers ---
+    def _flush_line(self):
+        if self._line:
+            if self._page_lines is None:
+                self._page_lines = []
+            self._page_lines.append(self._line)
+            self._line = []
+
+    def _start_page(self):
+        self._flush_line()
+        if self._page_lines is not None:
+            self.pages.append(self._page_lines)
+        self._page_lines = []
+
+    # --- HTMLParser hooks ---
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "div" and "page" in (attrs.get("class") or ""):
+            self._start_page()
+        elif tag == "br":
+            self._flush_line()
+        elif tag in _BLOCK_TAGS:
+            self._flush_line()
+        elif tag == "span" and "data-bbox" in attrs:
+            try:
+                bbox = [int(round(float(v))) for v in attrs["data-bbox"].split()]
+            except (ValueError, KeyError):
+                return
+            conf = attrs.get("data-confidence")
+            self._word = {
+                "bbox": bbox,
+                "conf": float(conf) if conf is not None else 1.0,
+                "text": [],
+            }
+
+    def handle_startendtag(self, tag, attrs):
+        # <br/> arrives here (self-closing)
+        if tag == "br":
+            self._flush_line()
+        else:
+            self.handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        if tag == "span" and self._word is not None:
+            text = "".join(self._word["text"]).replace("\xa0", " ").strip()
+            if text:
+                self._line.append(
+                    {"text": text, "bbox": self._word["bbox"], "conf": self._word["conf"]}
+                )
+            self._word = None
+        elif tag in _BLOCK_TAGS:
+            self._flush_line()
+
+    def handle_data(self, data):
+        if self._word is not None:
+            self._word["text"].append(data)
+
+    def finish(self):
+        self._flush_line()
+        if self._page_lines is not None:
+            self.pages.append(self._page_lines)
+
+
+def _parse_word_bbox_html(html: str) -> list[PageEntry]:
+    parser = _WordBoxParser()
+    parser.feed(html or "")
+    parser.finish()
+
+    pages_layout: list[PageEntry] = []
+    for page_num, lines in enumerate(parser.pages):
+        entries = []
+        for words in lines:
+            # Split columns by x-gaps first, then rows by y within each column.
+            # Doing columns first isolates side-by-side blocks (e.g. footer
+            # stamps) so a wrapped second line in one column can't be bridged by
+            # the other column's words at an intermediate y.
+            for column in _split_line_by_gaps(words):
+                for row in _cluster_rows(column):
+                    ordered = sorted(row, key=lambda w: w["bbox"][0])
+                    boxes = [w["bbox"] for w in ordered]
+                    confs = [w["conf"] for w in ordered]
+                    entries.append(
+                        TextEntry(
+                            text=" ".join(w["text"] for w in ordered),
+                            confidence=sum(confs) / len(confs),
+                            bbox=_bbox_union(boxes),
+                            angle=_line_angle(ordered),
+                        )
+                    )
+        pages_layout.append(PageEntry(page_number=page_num, page_entries=entries))
+    return pages_layout
+
+
+class GetPageEntriesForPdfFileViaDatalabQuery:
+    @staticmethod
+    def execute(pdf_path: str) -> list[PageEntry]:
+        api_key = os.environ.get("DATALAB_API_KEY")
+        if not api_key:
+            raise RuntimeError("DATALAB_API_KEY is not set (env or .env).")
+
+        url = os.environ.get("DATALAB_API_URL", _DEFAULT_URL)
+        mode = os.environ.get("DATALAB_MODE", "accurate")
+        timeout_s = float(os.environ.get("DATALAB_TIMEOUT", "300"))
+        headers = {"X-API-Key": api_key}
+
+        result = GetPageEntriesForPdfFileViaDatalabQuery._convert(
+            pdf_path, url, mode, headers, timeout_s
+        )
+
+        html = result.get("html")
+        if not html:
+            raise RuntimeError("Datalab response missing 'html' output.")
+
+        pages_layout = _parse_word_bbox_html(html)
+        logger.info(f"Datalab OCR complete: {len(pages_layout)} page(s)")
+        return pages_layout
+
+    @staticmethod
+    def _convert(pdf_path, url, mode, headers, timeout_s) -> dict:
+        """Submit the PDF, poll until complete, return the completed result."""
+        with open(pdf_path, "rb") as f:
+            submit = requests.post(
+                url,
+                headers=headers,
+                files={"file": (os.path.basename(pdf_path), f, "application/pdf")},
+                data={
+                    "output_format": "html",
+                    "word_bboxes": "true",
+                    "paginate": "true",
+                    "mode": mode,
+                },
+            )
+        submit.raise_for_status()
+        submitted = submit.json()
+        if not submitted.get("success"):
+            raise RuntimeError(f"Datalab submit failed: {submitted.get('error')}")
+
+        check_url = submitted["request_check_url"]
+        logger.info(f"Datalab request submitted: {submitted.get('request_id')}")
+
+        deadline = time.monotonic() + timeout_s
+        while True:
+            poll = requests.get(check_url, headers=headers)
+            poll.raise_for_status()
+            result = poll.json()
+            status = result.get("status")
+            if status == "complete":
+                if not result.get("success"):
+                    raise RuntimeError(f"Datalab conversion failed: {result.get('error')}")
+                return result
+            if status == "failed":
+                raise RuntimeError(f"Datalab conversion failed: {result.get('error')}")
+            if time.monotonic() > deadline:
+                raise TimeoutError(f"Datalab conversion timed out after {timeout_s}s")
+            time.sleep(2)
