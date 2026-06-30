@@ -89,11 +89,31 @@ def _cluster_rows(words: list) -> list:
     return rows
 
 
+def _sort_words_left_to_right(words: list) -> list:
+    """Sort words by x1, but re-insert by x2 when a word contains its x1-successor
+    (x1 < next.x1 and x2 > next.x2) — handles corrupt wide bboxes (e.g. TÜV with bad x1)."""
+    ordered = sorted(words, key=lambda w: w["bbox"][0])
+    i = 0
+    while i < len(ordered) - 1:
+        x1, _, x2, _ = ordered[i]["bbox"]
+        nx1, _, nx2, _ = ordered[i + 1]["bbox"]
+        if x1 < nx1 and x2 > nx2:
+            word = ordered.pop(i)
+            insert_at = next(
+                (j for j in range(i, len(ordered)) if x2 <= ordered[j]["bbox"][2]),
+                len(ordered),
+            )
+            ordered.insert(insert_at, word)
+        else:
+            i += 1
+    return ordered
+
+
 def _split_line_by_gaps(words: list) -> list:
     """Split words (one structural line) into cells on wide horizontal gaps."""
     if len(words) < 2:
         return [words]
-    ordered = sorted(words, key=lambda w: w["bbox"][0])
+    ordered = _sort_words_left_to_right(words)
     heights = sorted(w["bbox"][3] - w["bbox"][1] for w in ordered)
     med_h = heights[len(heights) // 2] or 1
     threshold = _GAP_FACTOR * med_h
@@ -206,7 +226,7 @@ def _parse_word_bbox_html(html: str) -> list[PageEntry]:
             # the other column's words at an intermediate y.
             for column in _split_line_by_gaps(words):
                 for row in _cluster_rows(column):
-                    ordered = sorted(row, key=lambda w: w["bbox"][0])
+                    ordered = _sort_words_left_to_right(row)
                     boxes = [w["bbox"] for w in ordered]
                     confs = [w["conf"] for w in ordered]
                     entries.append(

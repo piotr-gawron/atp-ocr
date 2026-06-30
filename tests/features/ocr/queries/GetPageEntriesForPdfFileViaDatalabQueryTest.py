@@ -9,6 +9,7 @@ from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import (
     GetPageEntriesForPdfFileViaDatalabQuery,
     _cluster_rows,
     _parse_word_bbox_html,
+    _sort_words_left_to_right,
     _split_line_by_gaps,
 )
 from utils.CustomEncoder import CustomEncoder
@@ -67,6 +68,62 @@ class GetPageEntriesForPdfFileViaDatalabQueryTest(unittest.TestCase):
         words = [_word("Vehicle", 605, 670), _word("Amtliches", 10, 90)]
         # far apart -> two cells, ordered left-to-right
         self.assertEqual(_texts(_split_line_by_gaps(words)), ["Amtliches", "Vehicle"])
+
+    # --- _sort_words_left_to_right (pure, synthetic) ---
+    def test_corrupt_x1_bbox_reordered_by_x2(self):
+        # Reproduces the TÜV case: "TÜV" has a corrupt x1 (226) that puts it
+        # before "Ausstellende", but its x2 (647) correctly places it after
+        # "authority:" and before "SÜD".
+        words = [
+            _word("1.", 164, 180),
+            _word("Ausstellende", 228, 328),
+            _word("Behörde", 331, 402),
+            _word("/", 405, 411),
+            _word("Issuing", 414, 470),
+            _word("authority:", 477, 549),
+            _word("TÜV", 226, 647),   # corrupt x1
+            _word("SÜD", 654, 689),
+            _word("Industrie", 695, 764),
+        ]
+        ordered = _sort_words_left_to_right(words)
+        texts = [w["text"] for w in ordered]
+        tuv_idx = texts.index("TÜV")
+        self.assertGreater(tuv_idx, texts.index("authority:"))
+        self.assertLess(tuv_idx, texts.index("SÜD"))
+
+    def test_colon_with_shared_x2_not_reordered(self):
+        # ":" shares x2 with "number" (both 1216) and has x1 inside it, but
+        # its x2 is not greater than the next word's x2 ("WSM..." x2=1422),
+        # so it must NOT be reordered — it should stay after "number".
+        words = [
+            _word("identification", 1046, 1147),
+            _word("number", 1153, 1216),
+            _word(":", 1209, 1216),
+            _word("WSM000003SV018983", 1233, 1422),
+        ]
+        ordered = _sort_words_left_to_right(words)
+        texts = [w["text"] for w in ordered]
+        self.assertLess(texts.index("number"), texts.index(":"))
+
+    def test_corrupt_bbox_does_not_cause_spurious_split(self):
+        # The same TÜV words must not be split into two columns: without the
+        # overlap fix, TÜV's wide bbox makes the authority:/SÜD gap look large.
+        words = [
+            _word("1.", 164, 180),
+            _word("Ausstellende", 228, 328),
+            _word("Behörde", 331, 402),
+            _word("/", 405, 411),
+            _word("Issuing", 414, 470),
+            _word("authority:", 477, 549),
+            _word("TÜV", 226, 647),   # corrupt x1
+            _word("SÜD", 654, 689),
+            _word("Industrie", 695, 764),
+        ]
+        groups = _split_line_by_gaps(words)
+        all_texts = {w["text"] for g in groups for w in g}
+        tuv_group = next(g for g in groups if any(w["text"] == "TÜV" for w in g))
+        sud_group = next(g for g in groups if any(w["text"] == "SÜD" for w in g))
+        self.assertIs(tuv_group, sud_group, "TÜV and SÜD must be in the same column")
 
     # --- _cluster_rows (pure, synthetic) ---
     def test_single_row_not_clustered(self):
