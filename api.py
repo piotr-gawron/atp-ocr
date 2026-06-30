@@ -11,7 +11,7 @@ import uvicorn
 from fastapi import FastAPI, UploadFile, File, HTTPException, Security
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
-from features.ocr.queries.GetPageEntriesForPdfFileQuery import GetPageEntriesForPdfFileQuery
+from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import GetPageEntriesForPdfFileViaDatalabQuery
 
 API_KEY = os.getenv("API_KEY")
 MAX_PAGES = int(os.getenv("MAX_PAGES", "3"))
@@ -58,7 +58,7 @@ async def ocr_pages(
             raise HTTPException(status_code=400, detail=f"File contains too many pages: {page_count}")
 
         app_logger.info(f"OCR started for {tmp_path}")
-        page_entries = GetPageEntriesForPdfFileQuery.execute(tmp_path)
+        page_entries = GetPageEntriesForPdfFileViaDatalabQuery.execute(tmp_path)
         app_logger.info(f"OCR complete: {len(page_entries)} page(s)")
 
         return [p.to_dict() for p in page_entries]
