@@ -37,7 +37,7 @@ if __name__ == "__main__":
         result = GetPageEntriesForPdfFileViaDatalabQuery._convert(
             pdf_path,
             url=os.environ.get("DATALAB_API_URL", "https://www.datalab.to/api/v1/convert"),
-            mode=os.environ.get("DATALAB_MODE", "balanced"),
+            mode=os.environ.get("DATALAB_MODE", "accurate"),
             headers={"X-API-Key": os.environ.get("DATALAB_API_KEY", "")},
             timeout_s=float(os.environ.get("DATALAB_TIMEOUT", "300")),
         )
