@@ -1,0 +1,1827 @@
+[
+  {
+    "page_number": 0,
+    "page_entries": [
+      {
+        "text": "Beförderungsmittel mit / Equipment",
+        "confidence": 1.0,
+        "bbox": [
+          617,
+          259,
+          984,
+          288
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "D",
+        "confidence": 1.0,
+        "bbox": [
+          143,
+          349,
+          189,
+          430
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "GL-25 2241 079",
+        "confidence": 1.0,
+        "bbox": [
+          260,
+          369,
+          454,
+          405
+        ],
+        "angle": 0.43078721700862843
+      },
+      {
+        "text": "Wärmedämmung",
+        "confidence": 1.0,
+        "bbox": [
+          477,
+          362,
+          614,
+          385
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "insulated",
+        "confidence": 1.0,
+        "bbox": [
+          510,
+          387,
+          582,
+          412
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältespeicher",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          362,
+          766,
+          385
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "refrigerated",
+        "confidence": 1.0,
+        "bbox": [
+          670,
+          387,
+          758,
+          412
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältemaschine",
+        "confidence": 1.0,
+        "bbox": [
+          823,
+          351,
+          935,
+          374
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "mechanically",
+        "confidence": 1.0,
+        "bbox": [
+          829,
+          376,
+          935,
+          398
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "refrigerated",
+        "confidence": 1.0,
+        "bbox": [
+          834,
+          400,
+          928,
+          421
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Heizanlage",
+        "confidence": 1.0,
+        "bbox": [
+          984,
+          362,
+          1072,
+          385
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "heated",
+        "confidence": 1.0,
+        "bbox": [
+          1003,
+          387,
+          1053,
+          412
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Kältemaschine und",
+        "confidence": 1.0,
+        "bbox": [
+          1115,
+          329,
+          1265,
+          349
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Heizanlage",
+        "confidence": 1.0,
+        "bbox": [
+          1147,
+          351,
+          1233,
+          376
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "mechanically",
+        "confidence": 0.999,
+        "bbox": [
+          1141,
+          376,
+          1240,
+          398
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "refrigerated and",
+        "confidence": 0.9964999999999999,
+        "bbox": [
+          1128,
+          400,
+          1252,
+          421
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "heated",
+        "confidence": 1.0,
+        "bbox": [
+          1160,
+          423,
+          1216,
+          445
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Mehr Temp.-System",
+        "confidence": 0.9755,
+        "bbox": [
+          1295,
+          362,
+          1458,
+          385
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "multi-temperature",
+        "confidence": 1.0,
+        "bbox": [
+          1308,
+          387,
+          1445,
+          412
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Bescheinigung / Certificate",
+        "confidence": 1.0,
+        "bbox": [
+          663,
+          488,
+          941,
+          515
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "ausgestellt entsprechend dem Übereinkommen über internationale Beförderungen leicht verderblicher Lebensmittel und über die besonderen Beförderungsmittel, die für diese",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          555,
+          1439,
+          577
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Beförderungen zu verwenden sind (ATP) / Issued pursuant to the Agreement on the International Carriage of Perishable Foodstuffs and on the Special Equipment to be used for such",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          577,
+          1501,
+          604
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Carriage (ATP)",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          604,
+          199,
+          629
+        ],
+        "angle": -2.4059705166453
+      },
+      {
+        "text": "1. Ausstellende Behörde",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          638,
+          300,
+          665
+        ],
+        "angle": -0.8351562922208998
+      },
+      {
+        "text": "/ Issuing Authority",
+        "confidence": 1.0,
+        "bbox": [
+          97,
+          669,
+          237,
+          696
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "DNV SE, ATP-Certification, Brooktorkai 18, 20457 Hamburg /D",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          636,
+          1265,
+          665
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "2. Beförderungsmittel",
+        "confidence": 0.9995,
+        "bbox": [
+          82,
+          696,
+          271,
+          725
+        ],
+        "angle": 2.36137465817562
+      },
+      {
+        "text": "/ equipment",
+        "confidence": 1.0,
+        "bbox": [
+          97,
+          730,
+          191,
+          757
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Sattelanhänger / semi trailer",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          698,
+          916,
+          725
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "3. Zulassungsnummer",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          761,
+          279,
+          786
+        ],
+        "angle": -0.5729386976834859
+      },
+      {
+        "text": "/ registration no",
+        "confidence": 1.0,
+        "bbox": [
+          95,
+          792,
+          220,
+          817
+        ],
+        "angle": 1.0230301886678357
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          627,
+          757,
+          641,
+          792
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Fahrzeugidentifikationsnummer",
+        "confidence": 1.0,
+        "bbox": [
+          98,
+          822,
+          375,
+          848
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ vehicle identification number",
+        "confidence": 1.0,
+        "bbox": [
+          97,
+          853,
+          330,
+          880
+        ],
+        "angle": -0.2850512775838264
+      },
+      {
+        "text": "WKESD000201253520",
+        "confidence": 0.999,
+        "bbox": [
+          624,
+          822,
+          853,
+          848
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Zugewiesen von",
+        "confidence": 1.0,
+        "bbox": [
+          97,
+          884,
+          242,
+          904
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ allotted by",
+        "confidence": 0.8546666666666667,
+        "bbox": [
+          95,
+          913,
+          181,
+          936
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "KRONE Commercial Vehicle SE",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          880,
+          954,
+          909
+        ],
+        "angle": -0.41517954114486444
+      },
+      {
+        "text": "Unterscheidungsnummer, Marke, Modell, Baujahr",
+        "confidence": 1.0,
+        "bbox": [
+          98,
+          940,
+          533,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ insulated box: serial number, mark, model, month/year of",
+        "confidence": 1.0,
+        "bbox": [
+          95,
+          972,
+          555,
+          996
+        ],
+        "angle": -0.25578303073926417
+      },
+      {
+        "text": "manufacturer",
+        "confidence": 1.0,
+        "bbox": [
+          98,
+          996,
+          205,
+          1019
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "103611, Krone, TKS, 06/2026",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          945,
+          922,
+          972
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "4. Eigentümer/Verfugungsberechtigter",
+        "confidence": 0.9915,
+        "bbox": [
+          82,
+          1019,
+          418,
+          1046
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ Owner or operated by",
+        "confidence": 1.0,
+        "bbox": [
+          94,
+          1050,
+          279,
+          1075
+        ],
+        "angle": -0.8351562922208998
+      },
+      {
+        "text": "Pozkrone S.A., ul. Poznanska 37, 62-080, Tarnowo Podgorne",
+        "confidence": 0.99975,
+        "bbox": [
+          624,
+          1023,
+          1252,
+          1050
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "5. Vorgeführt durch",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          1079,
+          252,
+          1106
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ submitted by",
+        "confidence": 1.0,
+        "bbox": [
+          95,
+          1111,
+          207,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "KRONE Commercial Vehicle SE",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          1084,
+          954,
+          1111
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "6. Wird anerkannt als",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1137,
+          269,
+          1171
+        ],
+        "angle": -0.8654293372805257
+      },
+      {
+        "text": "/ is approved as",
+        "confidence": 0.99875,
+        "bbox": [
+          95,
+          1171,
+          226,
+          1198
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Beförderungsmittel mit verstärkter Wärmedämmung IR",
+        "confidence": 0.9976,
+        "bbox": [
+          624,
+          1146,
+          1197,
+          1171
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "equipment with heavy insulation IR",
+        "confidence": 0.9997999999999999,
+        "bbox": [
+          624,
+          1171,
+          896,
+          1198
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "6.1 mit einer oder mehreren Kälte- oder wärmeerzeugenden Anlage(n), die / with one or more thermal appliances which is (are)",
+        "confidence": 0.9716000000000001,
+        "bbox": [
+          84,
+          1198,
+          1147,
+          1234
+        ],
+        "angle": 0.2509288169146651
+      },
+      {
+        "text": "6.1.1 unabhängig / independent",
+        "confidence": 0.9995,
+        "bbox": [
+          84,
+          1243,
+          349,
+          1267
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "6.1.2 abhängig / not independent",
+        "confidence": 0.9998000000000001,
+        "bbox": [
+          381,
+          1243,
+          654,
+          1267
+        ],
+        "angle": 1.2761800436674293
+      },
+      {
+        "text": "6.1.3 abnehmbar / removable",
+        "confidence": 1.0,
+        "bbox": [
+          689,
+          1243,
+          935,
+          1267
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "6.1.4 nicht abnehmbar ist/sind / not removable",
+        "confidence": 0.9692857142857143,
+        "bbox": [
+          965,
+          1243,
+          1364,
+          1267
+        ],
+        "angle": 0.7730595560292991
+      },
+      {
+        "text": "7. Grundlage der Ausstellung der Bescheinigung / Basis of issue of certificate.",
+        "confidence": 0.9999166666666667,
+        "bbox": [
+          81,
+          1312,
+          738,
+          1339
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.1 Diese Bescheinigung wird ausgestellt aufgrund / This certificate is issued on the basis of",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1348,
+          847,
+          1373
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.1.1 der Prüfung des Beförderungsmittels / tests of the equipment",
+        "confidence": 0.9998000000000001,
+        "bbox": [
+          84,
+          1382,
+          641,
+          1408
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.1.2 der Übereinstimmung mit einem geprüften Muster / conformity with a reference item of equipment",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1408,
+          941,
+          1435
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.1.3 einer wiederkehrenden Prüfung / a periodic inspection",
+        "confidence": 0.9994999999999999,
+        "bbox": [
+          84,
+          1435,
+          585,
+          1460
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2 Anzugeben sind 7.2.1 die Prüfstelle / Specify the testing station DNV SE /D",
+        "confidence": 0.9999285714285715,
+        "bbox": [
+          82,
+          1469,
+          748,
+          1496
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.2 die Art der Prüfung",
+        "confidence": 1.0,
+        "bbox": [
+          81,
+          1532,
+          300,
+          1556
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "the nature of the tests",
+        "confidence": 1.0,
+        "bbox": [
+          97,
+          1556,
+          268,
+          1583
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "1. Wirksamkeit der Wärmedämmung",
+        "confidence": 0.9984999999999999,
+        "bbox": [
+          620,
+          1532,
+          1003,
+          1556
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ Measurement of insulating capacity",
+        "confidence": 1.0,
+        "bbox": [
+          624,
+          1556,
+          909,
+          1583
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.3 die Nummer(n) des(r) Prüfberichts(e)",
+        "confidence": 0.9974000000000001,
+        "bbox": [
+          82,
+          1671,
+          458,
+          1697
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ L 252241, 2025-12-12",
+        "confidence": 0.9924999999999999,
+        "bbox": [
+          100,
+          1697,
+          357,
+          1731
+        ],
+        "angle": -1.0230301886678357
+      },
+      {
+        "text": "the number(s) of the report(s)",
+        "confidence": 1.0,
+        "bbox": [
+          632,
+          1662,
+          866,
+          1688
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "G 1.",
+        "confidence": 0.8445,
+        "bbox": [
+          873,
+          1648,
+          984,
+          1702
+        ],
+        "angle": 9.130176482278692
+      },
+      {
+        "text": "7.2.4 der k-Wert/ the k-coefficient",
+        "confidence": 0.9998000000000001,
+        "bbox": [
+          82,
+          1749,
+          357,
+          1776
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "0,40 W/m².°C",
+        "confidence": 0.9984999999999999,
+        "bbox": [
+          624,
+          1749,
+          758,
+          1785
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.2.6 Luftwechsel / air changes per hour",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1794,
+          414,
+          1827
+        ],
+        "angle": 0.8859465938542406
+      },
+      {
+        "text": "S1920E",
+        "confidence": 0.999,
+        "bbox": [
+          82,
+          1872,
+          199,
+          1908
+        ],
+        "angle": 0.0
+      }
+    ]
+  },
+  {
+    "page_number": 1,
+    "page_entries": [
+      {
+        "text": "7.3 Anzahl der Öffnungen und besonderen Einrichtungen / number of openings and special equipment",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          297,
+          935,
+          327
+        ],
+        "angle": 0.10756391527201324
+      },
+      {
+        "text": "7.3.1 Anzahl der Türen",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          342,
+          284,
+          371
+        ],
+        "angle": -1.123302714075429
+      },
+      {
+        "text": "/ number of doors",
+        "confidence": 1.0,
+        "bbox": [
+          124,
+          378,
+          264,
+          403
+        ],
+        "angle": -0.5025816667210311
+      },
+      {
+        "text": "Hecktür / rear door",
+        "confidence": 1.0,
+        "bbox": [
+          317,
+          344,
+          477,
+          371
+        ],
+        "angle": -1.0809241866606887
+      },
+      {
+        "text": "double wing door",
+        "confidence": 1.0,
+        "bbox": [
+          501,
+          342,
+          686,
+          371
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 1.0,
+        "bbox": [
+          847,
+          342,
+          1023,
+          371
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "with roller shutter: -",
+        "confidence": 1.0,
+        "bbox": [
+          1190,
+          342,
+          1377,
+          371
+        ],
+        "angle": 0.3482983206587489
+      },
+      {
+        "text": "Seitentür links",
+        "confidence": 1.0,
+        "bbox": [
+          319,
+          421,
+          442,
+          445
+        ],
+        "angle": 0.8951737102110744
+      },
+      {
+        "text": "/ side door(s) left",
+        "confidence": 1.0,
+        "bbox": [
+          489,
+          421,
+          617,
+          445
+        ],
+        "angle": -0.5115558665870411
+      },
+      {
+        "text": "0",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          421,
+          673,
+          445
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          699,
+          421,
+          703,
+          445
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 1.0,
+        "bbox": [
+          1272,
+          421,
+          1445,
+          445
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Seitentür rechts / side door(s) right",
+        "confidence": 1.0,
+        "bbox": [
+          319,
+          456,
+          630,
+          483
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "0",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          456,
+          673,
+          483
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          699,
+          456,
+          703,
+          483
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "with strip curtain: -",
+        "confidence": 1.0,
+        "bbox": [
+          1272,
+          456,
+          1445,
+          483
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.3.2 Lüftungsklappen",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          497,
+          276,
+          519
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ vents",
+        "confidence": 1.0,
+        "bbox": [
+          124,
+          528,
+          177,
+          555
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "vorn / front",
+        "confidence": 1.0,
+        "bbox": [
+          319,
+          497,
+          427,
+          519
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "1",
+        "confidence": 0.998,
+        "bbox": [
+          458,
+          497,
+          470,
+          519
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "110 x 450",
+        "confidence": 1.0,
+        "bbox": [
+          493,
+          492,
+          588,
+          521
+        ],
+        "angle": 3.3949235421182786
+      },
+      {
+        "text": "hinten / rear",
+        "confidence": 1.0,
+        "bbox": [
+          317,
+          533,
+          421,
+          557
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "1",
+        "confidence": 0.947,
+        "bbox": [
+          430,
+          526,
+          480,
+          560
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "110 x 450",
+        "confidence": 1.0,
+        "bbox": [
+          493,
+          528,
+          588,
+          557
+        ],
+        "angle": 2.4263358316023576
+      },
+      {
+        "text": "7.3.3 Fleischaufhängevorrichtungen",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          568,
+          397,
+          595
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ hanging meat equipment",
+        "confidence": 1.0,
+        "bbox": [
+          418,
+          568,
+          620,
+          595
+        ],
+        "angle": 0.9036439875129543
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          654,
+          568,
+          660,
+          595
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          692,
+          568,
+          699,
+          591
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "7.3.4 Sonstiges / others",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          611,
+          287,
+          638
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Lampen / lights",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          669,
+          458,
+          696
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Anzahl / number: 4",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          669,
+          860,
+          696
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "aufgesetzt / affixed: -",
+        "confidence": 1.0,
+        "bbox": [
+          922,
+          669,
+          1121,
+          696
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Doppelstock / double deck",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          707,
+          558,
+          734
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Anzahl / number: 12",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          707,
+          873,
+          734
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Ladebordwand / lifting platform",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          748,
+          595,
+          775
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          748,
+          667,
+          775
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          748,
+          700,
+          775
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Bodenmulden / wheel gaps",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          788,
+          564,
+          813
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Anzahl / number: 6",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          788,
+          860,
+          813
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Luftkanal / air duct",
+        "confidence": 1.0,
+        "bbox": [
+          322,
+          826,
+          486,
+          853
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          657,
+          822,
+          667,
+          848
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Ladungssicherung / load securing",
+        "confidence": 1.0,
+        "bbox": [
+          322,
+          866,
+          620,
+          891
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Anzahl / number: 1",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          866,
+          866,
+          891
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Aufgesetzt / affixed",
+        "confidence": 1.0,
+        "bbox": [
+          922,
+          866,
+          1091,
+          891
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "- Horizontal:",
+        "confidence": 1.0,
+        "bbox": [
+          1121,
+          866,
+          1252,
+          891
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Vertical:",
+        "confidence": 1.0,
+        "bbox": [
+          1334,
+          866,
+          1409,
+          891
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          657,
+          900,
+          663,
+          927
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Trennwand quer / partition wall",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          940,
+          595,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "transverse:",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          972,
+          421,
+          992
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          940,
+          670,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "fest / fixed:",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          940,
+          791,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          873,
+          940,
+          879,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "verschiebbar /",
+        "confidence": 1.0,
+        "bbox": [
+          909,
+          940,
+          1034,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "moveable:",
+        "confidence": 1.0,
+        "bbox": [
+          909,
+          967,
+          1003,
+          992
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "- klappbar /",
+        "confidence": 0.9976666666666666,
+        "bbox": [
+          1085,
+          940,
+          1209,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "foldable:",
+        "confidence": 1.0,
+        "bbox": [
+          1121,
+          967,
+          1197,
+          992
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "- Anzahl /",
+        "confidence": 0.9979999999999999,
+        "bbox": [
+          1295,
+          940,
+          1409,
+          967
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "number:",
+        "confidence": 1.0,
+        "bbox": [
+          1334,
+          967,
+          1409,
+          992
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          1501,
+          945,
+          1514,
+          972
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Trennwand längs / partition wall",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          1005,
+          604,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "longitudinal:",
+        "confidence": 1.0,
+        "bbox": [
+          322,
+          1032,
+          430,
+          1059
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          660,
+          1005,
+          667,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "fest / fixed:",
+        "confidence": 1.0,
+        "bbox": [
+          695,
+          1005,
+          791,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          873,
+          1005,
+          885,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "verschiebbar /",
+        "confidence": 1.0,
+        "bbox": [
+          909,
+          1005,
+          1034,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "moveable:",
+        "confidence": 1.0,
+        "bbox": [
+          909,
+          1032,
+          1003,
+          1059
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "- Anzahl / number: -",
+        "confidence": 1.0,
+        "bbox": [
+          1085,
+          1005,
+          1308,
+          1032
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          657,
+          1072,
+          667,
+          1097
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Hinweis / note:",
+        "confidence": 1.0,
+        "bbox": [
+          323,
+          1111,
+          454,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "-",
+        "confidence": 1.0,
+        "bbox": [
+          657,
+          1111,
+          667,
+          1137
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "8. Diese Bescheinigung gilt bis zum 06/2032",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          1216,
+          489,
+          1252
+        ],
+        "angle": 0.40519677739471055
+      },
+      {
+        "text": "/ this certificate is valid until",
+        "confidence": 0.9983333333333334,
+        "bbox": [
+          113,
+          1252,
+          325,
+          1276
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "8.1 unter dem Vorbehalt, dass",
+        "confidence": 1.0,
+        "bbox": [
+          84,
+          1285,
+          351,
+          1312
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ provided that",
+        "confidence": 1.0,
+        "bbox": [
+          113,
+          1312,
+          226,
+          1339
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "8.1.1 der wärmegeämmte Kasten und ggf. die kälte- oder wärmeerzeugende Anlage in gutem Betriebszustand gehalten wird; und",
+        "confidence": 0.9990588235294119,
+        "bbox": [
+          82,
+          1348,
+          1228,
+          1373
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ the insulated body and, where applicable, the thermal appliance is maintained in good condition; and",
+        "confidence": 1.0,
+        "bbox": [
+          113,
+          1373,
+          909,
+          1400
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "8.1.2 keine wesentlichen Änderungen an den kälte- oder wärmeerzeugenden Anlagen vorgenommen werden.",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1408,
+          1046,
+          1435
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "/ no material alteration is made to the thermal appliances",
+        "confidence": 1.0,
+        "bbox": [
+          113,
+          1444,
+          558,
+          1464
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "9. Ausgestellt durch / Done by",
+        "confidence": 1.0,
+        "bbox": [
+          82,
+          1547,
+          338,
+          1574
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "DNV SE",
+        "confidence": 1.0,
+        "bbox": [
+          285,
+          1592,
+          360,
+          1619
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Brooktorkai 18, 20457 Hamburg / Germany",
+        "confidence": 1.0,
+        "bbox": [
+          134,
+          1619,
+          510,
+          1644
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Phone: +49 40 36149-0",
+        "confidence": 0.99975,
+        "bbox": [
+          218,
+          1644,
+          427,
+          1671
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "E-Mail: atp@dnv.com, www.atp-pruefstelle.de",
+        "confidence": 1.0,
+        "bbox": [
+          121,
+          1671,
+          523,
+          1697
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Die zuständige Behörde / the competent authority",
+        "confidence": 0.9994285714285714,
+        "bbox": [
+          1066,
+          1592,
+          1497,
+          1619
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "DNV SE ATP-Certification",
+        "confidence": 1.0,
+        "bbox": [
+          1153,
+          1619,
+          1409,
+          1653
+        ],
+        "angle": 1.7593854222619643
+      },
+      {
+        "text": "A. Sabour",
+        "confidence": 0.6685,
+        "bbox": [
+          1059,
+          1610,
+          1308,
+          1693
+        ],
+        "angle": 2.6698897620076245
+      },
+      {
+        "text": "Sabour",
+        "confidence": 1.0,
+        "bbox": [
+          1240,
+          1731,
+          1321,
+          1767
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "Name der befugten Person / Officer name",
+        "confidence": 0.9994285714285714,
+        "bbox": [
+          1109,
+          1767,
+          1458,
+          1794
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "10. Datum / on 2026-06-16",
+        "confidence": 0.9952,
+        "bbox": [
+          90,
+          1731,
+          360,
+          1767
+        ],
+        "angle": 0.0
+      },
+      {
+        "text": "REV4_BS 18/06/2024",
+        "confidence": 1.0,
+        "bbox": [
+          113,
+          1818,
+          306,
+          1845
+        ],
+        "angle": 0.0
+      }
+    ]
+  }
+]
