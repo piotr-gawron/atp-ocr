@@ -44,6 +44,31 @@ logger = logging.getLogger("app")
 
 _DEFAULT_OCR_URL = "https://www.datalab.to/api/v1/ocr"
 
+# surya sometimes stacks several visual rows into one text line, marking the
+# breaks with <br> (any variant). Such a line's bbox spans all the rows.
+_BR_RE = re.compile(r"<br\s*/?>", re.IGNORECASE)
+
+
+def _split_br_rows(text: str, bbox: list) -> list:
+    """Split a <br>-joined text line into per-row (text, bbox) pairs.
+
+    The block's height is divided equally among the rows (top to bottom); each
+    row keeps the full x-range. Returns [(text, bbox)] unchanged when there is
+    no <br>. Empty segments are dropped.
+    """
+    parts = [p.strip() for p in _BR_RE.split(text)]
+    parts = [p for p in parts if p]
+    if len(parts) <= 1:
+        return [(parts[0], bbox)] if parts else []
+    x1, y1, x2, y2 = bbox
+    height = (y2 - y1) / len(parts)
+    rows = []
+    for i, part in enumerate(parts):
+        top = y1 + i * height
+        bottom = y1 + (i + 1) * height
+        rows.append((part, [x1, top, x2, bottom]))
+    return rows
+
 
 def _polygon_angle(polygon: list) -> float:
     """Baseline angle (deg) from the polygon's top edge (top-left -> top-right).
@@ -89,15 +114,18 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
                 text = (line.get("text") or "").strip()
                 if not text:
                     continue
-                bbox = [int(round(float(v))) for v in line["bbox"]]
-                entries.append(
-                    TextEntry(
-                        text=text,
-                        confidence=float(line.get("confidence", 1.0)),
-                        bbox=bbox,
-                        angle=_polygon_angle(line.get("polygon")),
+                float_bbox = [float(v) for v in line["bbox"]]
+                confidence = float(line.get("confidence", 1.0))
+                angle = _polygon_angle(line.get("polygon"))
+                for row_text, row_bbox in _split_br_rows(text, float_bbox):
+                    entries.append(
+                        TextEntry(
+                            text=row_text,
+                            confidence=confidence,
+                            bbox=[int(round(v)) for v in row_bbox],
+                            angle=angle,
+                        )
                     )
-                )
             pages_layout.append(PageEntry(page_number=page_num, page_entries=entries))
         return pages_layout
 
