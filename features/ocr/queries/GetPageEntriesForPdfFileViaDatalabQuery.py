@@ -92,7 +92,10 @@ def _cluster_rows(words: list) -> list:
 def _sort_words_left_to_right(words: list) -> list:
     """Sort words by x1, but re-insert by x2 when a word contains its x1-successor
     (x1 < next.x1 and x2 > next.x2) — handles corrupt wide bboxes (e.g. TÜV with bad x1)."""
-    ordered = sorted(words, key=lambda w: w["bbox"][0])
+    # Secondary key x2 makes the tie-break deterministic: when two words share
+    # x1, the narrower one comes first, so a wide box is never stuck ahead of a
+    # word it contains (which would defeat the containment check below).
+    ordered = sorted(words, key=lambda w: (w["bbox"][0], w["bbox"][2]))
     i = 0
     while i < len(ordered) - 1:
         x1, _, x2, _ = ordered[i]["bbox"]
@@ -266,7 +269,27 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
         return pages_layout
 
     @staticmethod
-    def _convert(pdf_path, url, mode, headers, timeout_s) -> dict:
+    def get_html(pdf_path: str) -> str:
+        api_key = os.environ.get("DATALAB_API_KEY")
+        if not api_key:
+            raise RuntimeError("DATALAB_API_KEY is not set (env or .env).")
+
+        url = os.environ.get("DATALAB_API_URL", _DEFAULT_URL)
+        mode = os.environ.get("DATALAB_MODE", "accurate")
+        timeout_s = float(os.environ.get("DATALAB_TIMEOUT", "300"))
+        headers = {"X-API-Key": api_key}
+
+        result = GetPageEntriesForPdfFileViaDatalabQuery._convert(
+            pdf_path, url, mode, headers, timeout_s, word_bboxes=False
+        )
+
+        html = result.get("html")
+        if not html:
+            raise RuntimeError("Datalab response missing 'html' output.")
+        return html
+
+    @staticmethod
+    def _convert(pdf_path, url, mode, headers, timeout_s, word_bboxes=True) -> dict:
         """Submit the PDF, poll until complete, return the completed result."""
         with open(pdf_path, "rb") as f:
             submit = requests.post(
@@ -275,7 +298,7 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
                 files={"file": (os.path.basename(pdf_path), f, "application/pdf")},
                 data={
                     "output_format": "html",
-                    "word_bboxes": "true",
+                    "word_bboxes": "true" if word_bboxes else "false",
                     "paginate": "true",
                     "mode": mode,
                 },

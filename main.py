@@ -19,8 +19,7 @@ for _h in app_logger.handlers:
     _h.setFormatter(_formatter)
 
 PDF_FILES = [
-    "/home/gawi/Downloads/atp/tuv/9TV058597-37300294.pdf",
-    "/home/gawi/Downloads/atp/tuv/XTV060648-37300322.pdf",
+    "/home/gawi/Downloads/atp/tuv/1TV067634-37300766.pdf",
 ]
 
 if __name__ == "__main__":
@@ -38,7 +37,7 @@ if __name__ == "__main__":
         result = GetPageEntriesForPdfFileViaDatalabQuery._convert(
             pdf_path,
             url=os.environ.get("DATALAB_API_URL", "https://www.datalab.to/api/v1/convert"),
-            mode=os.environ.get("DATALAB_MODE", "accurate"),
+            mode=os.environ.get("DATALAB_MODE", "balanced"),
             headers={"X-API-Key": os.environ.get("DATALAB_API_KEY", "")},
             timeout_s=float(os.environ.get("DATALAB_TIMEOUT", "300")),
         )

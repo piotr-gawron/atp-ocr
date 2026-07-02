@@ -9,6 +9,7 @@ load_dotenv()
 
 import uvicorn
 from fastapi import FastAPI, UploadFile, File, HTTPException, Security
+from fastapi.responses import HTMLResponse
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
 from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import GetPageEntriesForPdfFileViaDatalabQuery
@@ -66,6 +67,41 @@ async def ocr_pages(
         raise
     except Exception as e:
         app_logger.error(f"POST /ocr/pages - processing failed: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        os.unlink(tmp_path)
+
+
+@app.post("/ocr/html", response_class=HTMLResponse)
+async def ocr_html(
+        file: UploadFile = File(...),
+        credentials: HTTPAuthorizationCredentials = Security(bearer),
+):
+    app_logger.info("POST /ocr/html - request received")
+    verify_token(credentials)
+
+    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
+        tmp.write(await file.read())
+        tmp_path = tmp.name
+    try:
+        pdf = pdfium.PdfDocument(tmp_path)
+        try:
+            page_count = len(pdf)
+        finally:
+            pdf.close()
+        if page_count > MAX_PAGES:
+            app_logger.warning(f"POST /ocr/html - file has {page_count} pages, limit is {MAX_PAGES}")
+            raise HTTPException(status_code=400, detail=f"File contains too many pages: {page_count}")
+
+        app_logger.info(f"HTML conversion started for {tmp_path}")
+        html = GetPageEntriesForPdfFileViaDatalabQuery.get_html(tmp_path)
+        app_logger.info("HTML conversion complete")
+
+        return HTMLResponse(content=html)
+    except HTTPException:
+        raise
+    except Exception as e:
+        app_logger.error(f"POST /ocr/html - processing failed: {e}")
         raise HTTPException(status_code=500, detail=str(e))
     finally:
         os.unlink(tmp_path)

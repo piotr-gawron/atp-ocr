@@ -91,6 +91,23 @@ class GetPageEntriesForPdfFileViaDatalabQueryTest(unittest.TestCase):
         self.assertGreater(tuv_idx, texts.index("authority:"))
         self.assertLess(tuv_idx, texts.index("SÜD"))
 
+    def test_corrupt_bbox_shares_x1_with_successor(self):
+        # Variant of the TÜV case where the corrupt wide box shares x1 (229)
+        # exactly with the word it should follow. The x2 tie-break must still
+        # place the narrow "Ausstellende" first so TÜV can be reordered.
+        words = [
+            _word("Ausstellende", 229, 330),
+            _word("Behörde", 333, 402),
+            _word("authority:", 480, 549),
+            _word("TÜV", 229, 651),   # corrupt x1, equal to Ausstellende
+            _word("SÜD", 654, 692),
+        ]
+        ordered = _sort_words_left_to_right(words)
+        texts = [w["text"] for w in ordered]
+        self.assertEqual(texts[0], "Ausstellende")
+        self.assertGreater(texts.index("TÜV"), texts.index("authority:"))
+        self.assertLess(texts.index("TÜV"), texts.index("SÜD"))
+
     def test_colon_with_shared_x2_not_reordered(self):
         # ":" shares x2 with "number" (both 1216) and has x1 inside it, but
         # its x2 is not greater than the next word's x2 ("WSM..." x2=1422),
