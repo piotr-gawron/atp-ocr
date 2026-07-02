@@ -19,6 +19,7 @@ Config (environment / .env):
   DATALAB_API_URL   optional  - convert endpoint (default www.datalab.to/...)
   DATALAB_MODE      optional  - fast | balanced | accurate (default accurate)
   DATALAB_TIMEOUT   optional  - max seconds to wait for completion (default 300)
+  DATALAB_RESIDENCY_REGION  optional  - data residency region (default eu)
 """
 import logging
 import math
@@ -301,6 +302,7 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
                     "word_bboxes": "true" if word_bboxes else "false",
                     "paginate": "true",
                     "mode": mode,
+                    "residency_region": os.environ.get("DATALAB_RESIDENCY_REGION", "eu"),
                 },
             )
         submit.raise_for_status()
