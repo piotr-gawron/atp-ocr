@@ -19,7 +19,9 @@ Config (environment / .env):
   DATALAB_API_URL   optional  - convert endpoint (default www.datalab.to/...)
   DATALAB_MODE      optional  - fast | balanced | accurate (default accurate)
   DATALAB_TIMEOUT   optional  - max seconds to wait for completion (default 300)
-  DATALAB_RESIDENCY_REGION  optional  - data residency region (default eu)
+  DATALAB_PROCESSING_LOCATION  optional  - eu | us, where the file is stored and
+                    processed (default eu). Sent with Datalab's direct-upload
+                    flow, since processing_location rejects multipart uploads.
 """
 import logging
 import math
@@ -71,6 +73,64 @@ def _delete_result(api_url: str, request_id: str | None, headers: dict) -> None:
         requests.delete(delete_url, headers=headers).raise_for_status()
     except requests.RequestException as e:
         logger.warning(f"Datalab result delete failed for {request_id}: {e}")
+
+
+def _upload_file(pdf_path: str, api_url: str, headers: dict, location: str) -> dict:
+    """Upload the PDF to Datalab storage in `location` (direct-upload flow).
+
+    `processing_location` rejects multipart uploads, so the file goes up via a
+    presigned URL first and convert then references it as `datalab://file-N`.
+    Returns the upload response (`file_id`, `reference`).
+    """
+    base = api_url.rsplit("/", 1)[0]
+    upload = requests.post(
+        f"{base}/files/upload",
+        headers=headers,
+        json={
+            "filename": os.path.basename(pdf_path),
+            "content_type": "application/pdf",
+            "processing_location": location,
+        },
+    )
+    upload.raise_for_status()
+    uploaded = upload.json()
+
+    with open(pdf_path, "rb") as f:
+        put = requests.put(
+            uploaded["upload_url"], data=f, headers={"Content-Type": "application/pdf"}
+        )
+    put.raise_for_status()
+
+    confirm = requests.get(f"{base}/files/{uploaded['file_id']}/confirm", headers=headers)
+    confirm.raise_for_status()
+    if not confirm.json().get("success"):
+        raise RuntimeError(f"Datalab upload confirm failed: {confirm.json().get('message')}")
+    return uploaded
+
+
+def _delete_file(api_url: str, file_id: int, headers: dict) -> None:
+    """Delete an uploaded source file from Datalab storage (best effort)."""
+    delete_url = f"{api_url.rsplit('/', 1)[0]}/files/{file_id}"
+    try:
+        requests.delete(delete_url, headers=headers).raise_for_status()
+    except requests.RequestException as e:
+        logger.warning(f"Datalab file delete failed for {file_id}: {e}")
+
+
+def _download_result(result: dict) -> dict:
+    """Fetch the content of a result that comes back as a signed `result_url`.
+
+    EU requests return the document via `result_url` instead of inline. The
+    URL authorizes itself, so no API key is sent. Non-null polling fields are
+    kept on top of the download, as Datalab's docs recommend.
+    """
+    if not result.get("result_url"):
+        logger.info("Datalab result returned inline (no result_url)")
+        return result
+    logger.info("Datalab result downloaded from signed result_url")
+    download = requests.get(result["result_url"], timeout=60)
+    download.raise_for_status()
+    return {**download.json(), **{k: v for k, v in result.items() if v is not None}}
 
 
 def _bbox_union(boxes: list) -> list:
@@ -306,21 +366,34 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
 
     @staticmethod
     def _convert(pdf_path, url, mode, headers, timeout_s, word_bboxes=True) -> dict:
-        """Submit the PDF, poll until complete, return the completed result."""
-        with open(pdf_path, "rb") as f:
-            submit = requests.post(
-                url,
-                headers=headers,
-                files={"file": (os.path.basename(pdf_path), f, "application/pdf")},
-                data={
-                    "output_format": "html",
-                    "word_bboxes": "true" if word_bboxes else "false",
-                    "paginate": "true",
-                    "mode": mode,
-                    "skip_cache": "true",
-                    "residency_region": os.environ.get("DATALAB_RESIDENCY_REGION", "eu"),
-                },
+        """Upload the PDF, convert it, poll until complete, return the result.
+
+        The uploaded file is deleted afterwards, whatever the outcome.
+        """
+        location = os.environ.get("DATALAB_PROCESSING_LOCATION", "eu")
+        uploaded = _upload_file(pdf_path, url, headers, location)
+        try:
+            return GetPageEntriesForPdfFileViaDatalabQuery._submit_and_poll(
+                uploaded["reference"], location, url, mode, headers, timeout_s, word_bboxes
             )
+        finally:
+            _delete_file(url, uploaded["file_id"], headers)
+
+    @staticmethod
+    def _submit_and_poll(reference, location, url, mode, headers, timeout_s, word_bboxes) -> dict:
+        submit = requests.post(
+            url,
+            headers=headers,
+            data={
+                "file_url": reference,
+                "processing_location": location,
+                "output_format": "html",
+                "word_bboxes": "true" if word_bboxes else "false",
+                "paginate": "true",
+                "mode": mode,
+                "skip_cache": "true",
+            },
+        )
         submit.raise_for_status()
         submitted = submit.json()
         if not submitted.get("success"):
@@ -335,13 +408,17 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
             poll.raise_for_status()
             result = poll.json()
             status = result.get("status")
-            if status in ("complete", "failed"):
-                _delete_result(url, submitted.get("request_id"), headers)
             if status == "complete":
+                # Download before deleting: the delete removes what result_url points to.
+                try:
+                    result = _download_result(result)
+                finally:
+                    _delete_result(url, submitted.get("request_id"), headers)
                 if not result.get("success"):
                     raise RuntimeError(f"Datalab conversion failed: {result.get('error')}")
                 return result
             if status == "failed":
+                _delete_result(url, submitted.get("request_id"), headers)
                 raise RuntimeError(f"Datalab conversion failed: {result.get('error')}")
             if time.monotonic() > deadline:
                 raise TimeoutError(f"Datalab conversion timed out after {timeout_s}s")

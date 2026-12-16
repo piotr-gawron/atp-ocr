@@ -24,7 +24,8 @@ Config (environment / .env):
   DATALAB_API_KEY   required  - your Datalab API key (X-API-Key header)
   DATALAB_OCR_API_URL  optional  - ocr endpoint (default www.datalab.to/...)
   DATALAB_TIMEOUT   optional  - max seconds to wait for completion (default 300)
-  DATALAB_RESIDENCY_REGION  optional  - data residency region (default eu)
+  DATALAB_PROCESSING_LOCATION  optional  - eu | us (default eu). Datalab's spec
+                    says it rejects multipart uploads, which /ocr requires.
 """
 import logging
 import math
@@ -37,7 +38,12 @@ from dotenv import load_dotenv
 
 from features.ocr.dtos.PageEntry import PageEntry
 from features.ocr.dtos.TextEntry import TextEntry
-from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import _delete_result
+from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import (
+    _delete_file,
+    _delete_result,
+    _download_result,
+    _upload_file,
+)
 
 load_dotenv()
 
@@ -132,18 +138,36 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
 
     @staticmethod
     def _ocr(pdf_path, url, headers, timeout_s) -> dict:
-        """Submit the PDF to the /ocr endpoint, poll until complete, return result."""
-        with open(pdf_path, "rb") as f:
-            submit = requests.post(
-                url,
-                headers=headers,
-                files={"file": (os.path.basename(pdf_path), f, "application/pdf")},
-                data={
-                    "skip_cache": "true",
-                    "residency_region": os.environ.get("DATALAB_RESIDENCY_REGION", "eu"),
-                },
+        """Upload the PDF, run /ocr on it, poll until complete, return result.
+
+        `processing_location` rejects multipart uploads, so the file goes up via
+        the direct-upload flow and /ocr gets its `datalab://` reference as
+        `file_url` (not in Datalab's /ocr spec, but its error message points
+        there). The uploaded file is deleted afterwards, whatever the outcome.
+        """
+        location = os.environ.get("DATALAB_PROCESSING_LOCATION", "eu")
+        uploaded = _upload_file(pdf_path, url, headers, location)
+        try:
+            return GetPageEntriesForPdfFileViaDatalabOcrQuery._submit_and_poll(
+                uploaded["reference"], location, url, headers, timeout_s
             )
-        submit.raise_for_status()
+        finally:
+            _delete_file(url, uploaded["file_id"], headers)
+
+    @staticmethod
+    def _submit_and_poll(reference, location, url, headers, timeout_s) -> dict:
+        submit = requests.post(
+            url,
+            headers=headers,
+            data={
+                "file_url": reference,
+                "processing_location": location,
+                "skip_cache": "true",
+            },
+        )
+        if not submit.ok:
+            # Keep Datalab's error body: it says why, e.g. a rejected region.
+            raise RuntimeError(f"Datalab OCR submit failed ({submit.status_code}): {submit.text}")
         submitted = submit.json()
         if not submitted.get("success"):
             raise RuntimeError(f"Datalab OCR submit failed: {submitted.get('error')}")
@@ -157,13 +181,17 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
             poll.raise_for_status()
             result = poll.json()
             status = result.get("status")
-            if status in ("complete", "failed"):
-                _delete_result(url, submitted.get("request_id"), headers)
             if status == "complete":
+                # Download before deleting: the delete removes what result_url points to.
+                try:
+                    result = _download_result(result)
+                finally:
+                    _delete_result(url, submitted.get("request_id"), headers)
                 if result.get("success") is False:
                     raise RuntimeError(f"Datalab OCR failed: {result.get('error')}")
                 return result
             if status == "failed":
+                _delete_result(url, submitted.get("request_id"), headers)
                 raise RuntimeError(f"Datalab OCR failed: {result.get('error')}")
             if time.monotonic() > deadline:
                 raise TimeoutError(f"Datalab OCR timed out after {timeout_s}s")
