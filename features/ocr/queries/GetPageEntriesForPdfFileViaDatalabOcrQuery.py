@@ -24,8 +24,9 @@ Config (environment / .env):
   DATALAB_API_KEY   required  - your Datalab API key (X-API-Key header)
   DATALAB_OCR_API_URL  optional  - ocr endpoint (default www.datalab.to/...)
   DATALAB_TIMEOUT   optional  - max seconds to wait for completion (default 300)
-  DATALAB_PROCESSING_LOCATION  optional  - eu | us (default eu). Datalab's spec
-                    says it rejects multipart uploads, which /ocr requires.
+  DATALAB_PROCESSING_LOCATION  optional  - eu | us (default eu). Datalab runs
+                    /ocr only in the US, so with eu this query fails before
+                    uploading anything.
 """
 import logging
 import math
@@ -146,6 +147,12 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
         there). The uploaded file is deleted afterwards, whatever the outcome.
         """
         location = os.environ.get("DATALAB_PROCESSING_LOCATION", "eu")
+        if location == "eu":
+            # Fail before uploading: the file must not leave the EU for nothing.
+            raise RuntimeError(
+                "Datalab legacy /ocr runs only in the US and is not available with "
+                "DATALAB_PROCESSING_LOCATION=eu; use GetPageEntriesForPdfFileViaDatalabQuery (/convert)."
+            )
         uploaded = _upload_file(pdf_path, url, headers, location)
         try:
             return GetPageEntriesForPdfFileViaDatalabOcrQuery._submit_and_poll(
