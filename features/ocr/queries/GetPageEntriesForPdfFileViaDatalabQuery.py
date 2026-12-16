@@ -58,6 +58,21 @@ _BLOCK_TAGS = {
 }
 
 
+def _delete_result(api_url: str, request_id: str | None, headers: dict) -> None:
+    """Delete a finished request's stored result from Datalab (best effort).
+
+    Datalab otherwise keeps results for about a day. A failed delete only logs
+    a warning: the result is already in hand, so OCR should not fail over it.
+    """
+    if not request_id:
+        return
+    delete_url = f"{api_url.rsplit('/', 1)[0]}/results/{request_id}"
+    try:
+        requests.delete(delete_url, headers=headers).raise_for_status()
+    except requests.RequestException as e:
+        logger.warning(f"Datalab result delete failed for {request_id}: {e}")
+
+
 def _bbox_union(boxes: list) -> list:
     return [
         min(b[0] for b in boxes), min(b[1] for b in boxes),
@@ -302,6 +317,7 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
                     "word_bboxes": "true" if word_bboxes else "false",
                     "paginate": "true",
                     "mode": mode,
+                    "skip_cache": "true",
                     "residency_region": os.environ.get("DATALAB_RESIDENCY_REGION", "eu"),
                 },
             )
@@ -319,6 +335,8 @@ class GetPageEntriesForPdfFileViaDatalabQuery:
             poll.raise_for_status()
             result = poll.json()
             status = result.get("status")
+            if status in ("complete", "failed"):
+                _delete_result(url, submitted.get("request_id"), headers)
             if status == "complete":
                 if not result.get("success"):
                     raise RuntimeError(f"Datalab conversion failed: {result.get('error')}")

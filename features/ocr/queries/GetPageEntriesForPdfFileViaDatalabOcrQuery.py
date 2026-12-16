@@ -37,6 +37,7 @@ from dotenv import load_dotenv
 
 from features.ocr.dtos.PageEntry import PageEntry
 from features.ocr.dtos.TextEntry import TextEntry
+from features.ocr.queries.GetPageEntriesForPdfFileViaDatalabQuery import _delete_result
 
 load_dotenv()
 
@@ -138,6 +139,7 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
                 headers=headers,
                 files={"file": (os.path.basename(pdf_path), f, "application/pdf")},
                 data={
+                    "skip_cache": "true",
                     "residency_region": os.environ.get("DATALAB_RESIDENCY_REGION", "eu"),
                 },
             )
@@ -155,6 +157,8 @@ class GetPageEntriesForPdfFileViaDatalabOcrQuery:
             poll.raise_for_status()
             result = poll.json()
             status = result.get("status")
+            if status in ("complete", "failed"):
+                _delete_result(url, submitted.get("request_id"), headers)
             if status == "complete":
                 if result.get("success") is False:
                     raise RuntimeError(f"Datalab OCR failed: {result.get('error')}")
